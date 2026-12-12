@@ -98,3 +98,39 @@ Actual CSV inspection will be completed after obtaining an approved sample datas
 
 This document records the initial research for the AWS Billing Ingestion task. The dataset structure and data quality will be inspected once the sample CSV is available.
 
+
+## Day 2 - AWS Billing Ingestion
+
+### Implementation Status
+
+Created the reusable Python ingestion module:
+
+backend/ingestion/aws_ingestion.py
+
+### Features Implemented
+
+- Reads AWS billing CSV files.
+- Automatically detects common CSV delimiters.
+- Reads CSV headers and records.
+- Checks for required columns.
+- Reports file size and row count.
+- Includes basic logging and error handling.
+
+### Test Results
+
+Test file: synthetic_aws_cur_sample.csv
+
+Total data rows: 5
+Total columns: 7
+
+Status: Successful
+
+### Dataset Limitation
+
+The test dataset is synthetic and was created
+only for testing the ingestion module.
+
+An original AWS Cost and Usage Report (CUR)
+dataset has not yet been obtained.
+
+Actual AWS CUR validation is pending.

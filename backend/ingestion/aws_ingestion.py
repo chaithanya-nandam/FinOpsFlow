@@ -15,7 +15,7 @@ DEFAULT_FILE = (
     / "data"
     / "raw"
     / "aws"
-    / "synthetic_aws_cur_sample.csv"
+    / "Dec2018-WorkshopCUR-00001.csv"
 )
 
 REQUIRED_COLUMNS = [
@@ -40,11 +40,16 @@ def read_aws_cur(file_path):
     if file_path.stat().st_size == 0:
         raise ValueError("The CSV file is empty.")
 
-    logging.info("Reading AWS CUR CSV: %s", file_path.name)
+    logging.info("Reading AWS CUR file: %s", file_path.name)
+
+    total_rows = 0
+    valid_rows = 0
+    invalid_rows = 0
 
     with file_path.open(
         "r",
         encoding="utf-8-sig",
+        errors="replace",
         newline=""
     ) as file:
 
@@ -76,26 +81,41 @@ def read_aws_cur(file_path):
         reader.fieldnames = headers
 
         missing_columns = [
-            column
-            for column in REQUIRED_COLUMNS
+            column for column in REQUIRED_COLUMNS
             if column not in headers
         ]
 
-        rows = []
+        if missing_columns:
+            raise ValueError(
+                f"Missing required columns: {missing_columns}"
+            )
+
         for row in reader:
-            rows.append(row)
+            if not row or all(value is None or not value.strip()
+                              for value in row.values()):
+                continue
 
-        result = {
-            "file_name": file_path.name,
-            "file_size_bytes": file_path.stat().st_size,
-            "delimiter": delimiter,
-            "columns": headers,
-            "total_rows": len(rows),
-            "missing_required_columns": missing_columns,
-            "rows": rows
-        }
+            total_rows += 1
 
-    logging.info("CSV reading completed successfully.")
+            if any(row.get(column) is None
+                   for column in REQUIRED_COLUMNS):
+                invalid_rows += 1
+            else:
+                valid_rows += 1
+
+    result = {
+        "file_name": file_path.name,
+        "file_size_bytes": file_path.stat().st_size,
+        "delimiter": delimiter,
+        "columns": headers,
+        "total_columns": len(headers),
+        "total_rows": total_rows,
+        "valid_rows": valid_rows,
+        "invalid_rows": invalid_rows,
+        "missing_required_columns": missing_columns
+    }
+
+    logging.info("AWS CUR ingestion completed.")
 
     return result
 
@@ -105,25 +125,21 @@ def main():
         result = read_aws_cur(DEFAULT_FILE)
 
         print("\nAWS BILLING INGESTION SUMMARY")
-        print("--------------------------------")
+        print("=" * 40)
         print("File:", result["file_name"])
-        print("File size:", result["file_size_bytes"], "bytes")
+        print("File size:", round(
+            result["file_size_bytes"] / (1024 * 1024), 2
+        ), "MB")
         print("Delimiter:", repr(result["delimiter"]))
-        print("Total columns:", len(result["columns"]))
-        print("Total data rows:", result["total_rows"])
+        print("Total columns:", result["total_columns"])
+        print("Total rows:", result["total_rows"])
+        print("Valid rows:", result["valid_rows"])
+        print("Invalid rows:", result["invalid_rows"])
 
-        print("\nColumn names:")
-        for column in result["columns"]:
-            print("-", column)
+        print("\nMissing required columns:",
+              result["missing_required_columns"])
 
-        if result["missing_required_columns"]:
-            print("\nMissing required columns:")
-            for column in result["missing_required_columns"]:
-                print("-", column)
-        else:
-            print("\nAll expected columns are present.")
-
-        print("\nAWS CUR ingestion test completed.")
+        print("\nAWS CUR ingestion test completed successfully.")
 
     except (FileNotFoundError, ValueError, OSError) as error:
         logging.error("Ingestion failed: %s", error)

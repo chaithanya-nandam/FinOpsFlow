@@ -134,3 +134,55 @@ An original AWS Cost and Usage Report (CUR)
 dataset has not yet been obtained.
 
 Actual AWS CUR validation is pending.
+
+
+## Real AWS CUR Dataset – Inspection Results
+
+### Dataset Source
+
+- Source: AWS Well-Architected Labs GitHub repository
+- Repository: https://github.com/awslabs/aws-well-architected-labs
+- Dataset file: Dec2018-WorkshopCUR-00001.csv
+- Dataset type: Historical AWS Cost and Usage Report sample
+- Dataset period: December 2018
+
+### Dataset Statistics
+
+- File size: 101.39 MB
+- Total records: 91,264
+- Total columns: 127
+- Delimiter: Comma (,)
+
+### Required Billing Columns
+
+The following seven required billing columns were found:
+
+1. line_item_usage_start_date
+2. line_item_usage_end_date
+3. line_item_product_code
+4. line_item_usage_account_id
+5. line_item_usage_amount
+6. line_item_unblended_cost
+7. line_item_currency_code
+
+### Ingestion Test Results
+
+- CSV file read successfully.
+- All seven required columns were detected.
+- Total rows processed: 91,264
+- Rows with required fields present: 91,264
+- Rows with missing required fields: 0
+
+### Implementation
+
+The AWS ingestion module is available at:
+
+backend/ingestion/aws_ingestion.py
+
+The module reads the CSV row by row and generates an ingestion summary without storing the entire dataset in memory.
+
+### Important Note
+
+This is a historical public AWS CUR sample dataset, not a live billing export from our own AWS account.
+
+The large raw CSV is kept locally and should not be committed to GitHub.

@@ -74,3 +74,27 @@ def inspect_csv():
 
 if __name__ == "__main__":
     inspect_csv()
+from decimal import Decimal, InvalidOperation
+from datetime import datetime
+
+print("\nAWS CUR DATA FORMAT INSPECTION")
+print("=" * 50)
+
+sample_count = 0
+
+with open(CSV_FILE, "r", encoding="utf-8-sig", newline="") as file:
+    reader = csv.DictReader(file)
+
+    for row in reader:
+        if sample_count < 5:
+            print("\nRecord:", sample_count + 1)
+
+            print("Usage start date:", row.get("line_item_usage_start_date"))
+            print("Usage end date:", row.get("line_item_usage_end_date"))
+            print("Usage amount:", row.get("line_item_usage_amount"))
+            print("Unblended cost:", row.get("line_item_unblended_cost"))
+            print("Currency:", row.get("line_item_currency_code"))
+
+            sample_count += 1
+        else:
+            break

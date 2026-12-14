@@ -5,3 +5,5 @@ data/raw/aws/Dec2018-WorkshopCUR-00001.csv
 # Python cache files
 __pycache__/
 *.pyc
+# Generated AWS Parquet output
+data/processed/aws/*.parquet

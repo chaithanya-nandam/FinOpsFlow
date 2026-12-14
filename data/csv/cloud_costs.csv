@@ -1,0 +1,9 @@
+
+id,cloud_provider,service_name,cost,usage_date
+1,AWS,EC2,120.50,2026-12-01
+2,AWS,S3,45.00,2026-12-01
+3,Azure,Virtual Machines,200.00,2026-12-02
+4,Azure,Storage,60.00,2026-12-02
+5,AWS,EC2,150.00,2026-12-03
+6,Azure,Virtual Machines,180.00,2026-12-03
+7,AWS,S3,55.00,2026-12-04

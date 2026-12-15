@@ -1,0 +1,99 @@
+
+FinOpsFlow - Azure Billing Validation Report
+=================================================
+
+Dataset Name: EA-Cost-Actual.csv
+
+Validation Date: Day 5 - Validation and Integration
+
+-------------------------------------------------
+DATASET SUMMARY
+-------------------------------------------------
+
+Total Records: 135253
+
+Total Columns: 55
+
+Cost Column: CostInBillingCurrency
+
+Total Cost:35445.859030004576
+
+-------------------------------------------------
+DATA QUALITY VALIDATION
+-------------------------------------------------
+
+Missing Values (All Columns):1699749
+
+Invalid Cost Values:0
+
+Missing Cost Values:0
+
+-------------------------------------------------
+TOP COLUMNS WITH MISSING VALUES
+-------------------------------------------------
+
+InvoiceSectionId      : 135253
+AvailabilityZone     : 135253
+ServiceInfo1         : 135253
+ReservationName      : 134635
+ReservationId        : 134635
+Term                 : 134611
+ProductOrderId       : 134569
+ProductOrderName     : 134569
+benefitId            : 134569
+benefitName          : 134569
+ServiceInfo2         : 131877
+MeterRegion          : 79140
+AdditionalInfo       : 76904
+CostAllocationRuleName : 52909
+MeterSubCategory     : 7311
+
+-------------------------------------------------
+VALIDATION ANALYSIS
+-------------------------------------------------
+
+1. Record count validation passed.
+2. Column count validation passed.
+3. Cost column identified successfully.
+4. Cost values converted successfully.
+5. Missing values are primarily found in optional
+   Azure billing fields such as Reservation,
+   Benefit, Availability Zone and Service Info.
+6. No missing values found in the cost column.
+7. No invalid cost values found.
+8. No billing records were removed during cleaning.
+
+-------------------------------------------------
+PIPELINE TEST RESULTS
+-------------------------------------------------
+
+Azure CSV Ingestion      : PASSED
+Data Cleaning           : PASSED
+Validation             : PASSED
+Record Count Check     : PASSED
+Cost Validation        : PASSED
+
+-------------------------------------------------
+PARQUET CONVERSION STATUS
+-------------------------------------------------
+
+Parquet conversion script implemented.
+
+Execution could not be completed because local
+Application Control Policy blocked the required
+PyArrow and FastParquet DLL files.
+
+-------------------------------------------------
+FINAL STATUS
+-------------------------------------------------
+
+VALIDATION STATUS: PASSED
+
+Dataset is ready for downstream analytics,
+visualization, and integration within the
+FinOpsFlow project.
+
+=================================================
+Prepared By: Chaithanya
+Project: FinOpsFlow
+=================================================

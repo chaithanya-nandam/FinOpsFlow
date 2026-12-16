@@ -20,7 +20,7 @@ DEFAULT_FILE = (
     / "data"
     / "raw"
     / "aws"
-    / "Dec2018-WorkshopCUR-00001.csv"
+    / "aws_cur_dataset.csv"
 )
 
 OUTPUT_DIR = PROJECT_ROOT / "data" / "processed" / "aws"

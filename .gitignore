@@ -7,3 +7,5 @@ __pycache__/
 *.pyc
 # Generated AWS Parquet output
 data/processed/aws/*.parquet
+data/raw/aws/aws_cur_dataset.csv
+data/raw/aws/AWS_CUR_Dataset.zip

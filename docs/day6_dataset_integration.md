@@ -1,52 +1,69 @@
+
 # Day 6 – AWS and Azure Dataset Integration
 
 ## Objective
-To inspect cloud billing datasets from AWS and Azure and prepare them for integration with DuckDB.
+To inspect AWS and Azure cloud billing datasets, load them into DuckDB, and perform cost aggregations.
 
-## 1. AWS Dataset Inspection
+## 1. AWS Dataset Integration
 
-Source branch: `Sahithi`
+Source branch: Sahithi
 
-Dataset: `synthetic_aws_cur_sample.csv`
+Dataset: synthetic_aws_cur_sample.csv
 
-Inspected fields:
-- line_item_usage_start_date
-- line_item_usage_end_date
-- line_item_product_code
-- line_item_usage_account_id
-- line_item_usage_amount
-- line_item_unblended_cost
-- line_item_currency_code
+Total records: 5
+Total columns: 7
+Total AWS cost: 14.00 USD
 
-The dataset follows an AWS Cost and Usage Report (CUR)-like structure.
+AWS cost by service:
+- AmazonEC2: 7.00 USD
+- AmazonRDS: 3.75 USD
+- AmazonS3: 3.25 USD
 
-## 2. Azure Dataset Investigation
+DuckDB table created: aws_costs
 
-Source branch: `chaithanya`
+## 2. Azure Dataset Integration
 
-Expected dataset: `EA-Cost-Actual.csv`
+Source branch: chaithanya
 
-The shared file was identified as a Git LFS pointer rather than the actual CSV dataset.
+Dataset: EA-Cost-Actual.csv
 
-Expected actual file size: 141,330,529 bytes.
+Total records: 135,253
+Total columns: 55
+Currency: USD
+Total Azure cost: 35,445.85903 USD
 
-The actual dataset download and schema inspection are pending.
+Top Azure services:
+- Microsoft Fabric: 20,730.480879 USD
+- Microsoft SQL: 4,576.321277 USD
+- Microsoft Compute: 3,938.949802 USD
+- Microsoft Web: 1,918.446073 USD
+- Microsoft Data Factory: 1,034.392507 USD
 
-## 3. DuckDB Integration Plan
+DuckDB table created: azure_costs
 
-1. Retrieve the actual Azure billing CSV.
-2. Inspect AWS and Azure column names and data types.
-3. Load both datasets using DuckDB.
-4. Perform cloud-provider-wise and service-wise cost aggregations.
-5. Document dataset differences and validation results.
+## 3. Database Verification
 
-## 4. Current Progress
+Database: data/finops.duckdb
 
-- AWS dataset structure inspected.
-- Azure dataset location investigated.
-- Git LFS pointer issue identified.
-- DuckDB integration plan prepared.
+Verified tables:
+- cloud_costs
+- aws_costs
+- azure_costs
 
-## 5. Next Steps
+AWS records verified: 5
+Azure records verified: 135,253
 
-Complete Azure dataset retrieval, inspect its schema, and perform cloud billing analytics using DuckDB.
+## 4. Scripts Created
+
+- backend/database/test_aws_dataset.py
+- backend/database/load_aws_dataset.py
+- backend/database/test_azure_dataset.py
+- backend/database/load_azure_dataset.py
+
+## 5. Conclusion
+
+Successfully inspected and loaded AWS and Azure billing datasets into DuckDB.
+
+Performed service-wise cost aggregations and verified record counts for both cloud providers.
+
+The database is ready for further cloud cost analytics.

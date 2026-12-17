@@ -1,0 +1,35 @@
+
+version: 2
+
+models:
+  - name: stg_aws_costs
+    description: "AWS staging model using common FOCUS cost fields."
+    columns:
+      - name: ProviderName
+        description: "Name of the cloud provider."
+      - name: ServiceName
+        description: "Name of the cloud service."
+      - name: ChargePeriodStart
+        description: "Start date and time of the charge period."
+      - name: ChargePeriodEnd
+        description: "End date and time of the charge period."
+      - name: BillingCurrency
+        description: "Currency used for billing."
+      - name: EffectiveCost
+        description: "Effective cost of cloud usage."
+
+  - name: stg_azure_costs
+    description: "Azure staging model using common FOCUS cost fields."
+    columns:
+      - name: ProviderName
+        description: "Name of the cloud provider."
+      - name: ServiceName
+        description: "Name of the cloud service."
+      - name: ChargePeriodStart
+        description: "Start date and time of the charge period."
+      - name: ChargePeriodEnd
+        description: "End date and time of the charge period."
+      - name: BillingCurrency
+        description: "Currency used for billing."
+      - name: EffectiveCost
+        description: "Effective cost of cloud usage."

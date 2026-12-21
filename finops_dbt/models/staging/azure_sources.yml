@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: azure_focus
+    description: "Azure FOCUS-aligned normalized cloud cost dataset."
+    tables:
+      - name: azure_costs_focus
+        description: "Azure normalized Parquet dataset containing 135,253 records."
+        config:
+          external_location: "C:/Users/harsh/OneDrive/Desktop/FinOpsFlow/data/processed/azure/azure_costs_focus.parquet"

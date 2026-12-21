@@ -1,0 +1,66 @@
+
+{{ config(materialized='view') }}
+
+SELECT
+    ProviderName,
+    BillingAccountId,
+    BillingCurrency,
+    BillingPeriodStart,
+    BillingPeriodEnd,
+    ChargeCategory,
+    ChargeDescription,
+    ChargePeriodStart,
+    ChargePeriodEnd,
+    BilledCost,
+    EffectiveCost,
+    ListCost,
+    InvoiceIssuer,
+    PricingQuantity,
+    PricingUnit,
+    ProviderName_Source,
+    Publisher,
+    ServiceName,
+    ServiceCategory,
+    SubAccountId,
+    ResourceId,
+    RegionId,
+    SkuId,
+    SkuPriceId,
+    AvailabilityZone,
+    CommitmentDiscountId,
+    CommitmentDiscountStatus,
+    NULL::VARCHAR AS PricingModel
+FROM {{ ref('stg_aws_costs') }}
+
+UNION ALL
+
+SELECT
+    ProviderName,
+    BillingAccountId,
+    BillingCurrency,
+    BillingPeriodStart,
+    BillingPeriodEnd,
+    ChargeCategory,
+    ChargeDescription,
+    ChargePeriodStart,
+    ChargePeriodEnd,
+    BilledCost,
+    EffectiveCost,
+    ListCost,
+    InvoiceIssuer,
+    PricingQuantity,
+    PricingUnit,
+    ProviderName_Source,
+    Publisher,
+    ServiceName,
+    ServiceCategory,
+    SubAccountId,
+    ResourceId,
+    RegionId,
+    SkuId,
+    SkuPriceId,
+    AvailabilityZone,
+    CommitmentDiscountId,
+    CommitmentDiscountStatus,
+    PricingModel
+FROM {{ ref('stg_azure_costs') }}

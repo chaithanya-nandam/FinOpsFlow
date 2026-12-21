@@ -1,0 +1,11 @@
+
+version: 2
+
+sources:
+  - name: aws_focus
+    description: "AWS FOCUS-aligned normalized cloud cost dataset."
+    tables:
+      - name: aws_cur_focus
+        description: "AWS normalized Parquet dataset containing 91,267 records."
+        config:
+          external_location: "C:/Users/harsh/OneDrive/Desktop/FinOpsFlow/data/processed/aws/aws_cur_focus.parquet"

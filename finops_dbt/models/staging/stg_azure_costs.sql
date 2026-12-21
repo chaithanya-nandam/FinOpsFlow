@@ -1,0 +1,32 @@
+
+SELECT
+    ProviderName,
+    BillingAccountId,
+    BillingCurrency,
+    BillingPeriodStart,
+    BillingPeriodEnd,
+    ChargeCategory,
+    ChargeDescription,
+    ChargePeriodStart,
+    ChargePeriodEnd,
+    BilledCost,
+    EffectiveCost,
+    ListCost,
+    InvoiceIssuer,
+    PricingQuantity,
+    PricingUnit,
+    ProviderName_Source,
+    Publisher,
+    ServiceName,
+    ServiceCategory,
+    SubAccountId,
+    ResourceId,
+    RegionId,
+    SkuId,
+    SkuPriceId,
+    AvailabilityZone,
+    CommitmentDiscountId,
+    CommitmentDiscountStatus,
+    PricingModel
+
+FROM {{ source('azure_focus', 'azure_costs_focus') }}

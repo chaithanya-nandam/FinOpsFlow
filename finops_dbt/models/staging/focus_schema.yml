@@ -3,33 +3,61 @@ version: 2
 
 models:
   - name: stg_aws_costs
-    description: "AWS staging model using common FOCUS cost fields."
+    description: "AWS FOCUS-aligned staging view."
     columns:
       - name: ProviderName
-        description: "Name of the cloud provider."
-      - name: ServiceName
-        description: "Name of the cloud service."
-      - name: ChargePeriodStart
-        description: "Start date and time of the charge period."
-      - name: ChargePeriodEnd
-        description: "End date and time of the charge period."
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['AWS']
+
       - name: BillingCurrency
-        description: "Currency used for billing."
+        data_tests:
+          - not_null
+
+      - name: ServiceName
+        data_tests:
+          - not_null
+
       - name: EffectiveCost
-        description: "Effective cost of cloud usage."
+        data_tests:
+          - not_null
+
+      - name: ChargePeriodStart
+        data_tests:
+          - not_null
+
+      - name: ChargePeriodEnd
+        data_tests:
+          - not_null
 
   - name: stg_azure_costs
-    description: "Azure staging model using common FOCUS cost fields."
+    description: "Azure FOCUS-aligned staging view."
     columns:
       - name: ProviderName
-        description: "Name of the cloud provider."
-      - name: ServiceName
-        description: "Name of the cloud service."
-      - name: ChargePeriodStart
-        description: "Start date and time of the charge period."
-      - name: ChargePeriodEnd
-        description: "End date and time of the charge period."
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['Azure']
+
       - name: BillingCurrency
-        description: "Currency used for billing."
+        data_tests:
+          - not_null
+
+      - name: ServiceName
+        data_tests:
+          - not_null
+
       - name: EffectiveCost
-        description: "Effective cost of cloud usage."
+        data_tests:
+          - not_null
+
+      - name: ChargePeriodStart
+        data_tests:
+          - not_null
+
+      - name: ChargePeriodEnd
+        data_tests:
+          - not_null

@@ -1,84 +1,66 @@
+# AWS FOCUS Validation Report
 
-# AWS Billing Ingestion – Validation Report
+## Dataset Summary
+- Source rows: 91264
+- Normalized rows: 91267
+- Normalized columns: 28
 
-## 1. Dataset Information
+## Validation Results
+- Required columns: PASSED – Missing columns: []
+- Required field missing values: PASSED – Total missing values: 0
+- Source exact duplicate records: PASSED – Source duplicate rows: 0; identical normalized projections: 373
+- Currency format: PASSED – Invalid currency values: 0
+- Currency consistency: PASSED – Observed currencies: ['USD']
+- Charge period dates: PASSED – Missing dates: 0; reversed periods: 0
+- Cost values: PASSED – Missing BilledCost: 0; Missing EffectiveCost: 0
+- BilledCost reconciliation: PASSED – Normalized: 408.3759924354; Source: 408.3759924354; Expected: 408.3759924354
+- EffectiveCost reconciliation: PASSED – Actual: 539.8499667354; Expected: 539.8499667354
+- Account-level cost reconciliation: PASSED – Accounts: 2; Total: 408.3759924354
+- Service-level cost reconciliation: PASSED – Services: 16; Total: 408.3759924354
 
-- **Dataset:** AWS Cost and Usage Report (CUR)
-- **Source file:** Dec2018-WorkshopCUR-00001.csv
-- **Source:** AWS Well-Architected Labs public sample
-- **Format:** CSV
-- **Processed format:** Parquet
-- **Original file size:** 101.39 MB
-- **Processed file size:** 5.35 MB
-- **Total source records:** 91,264
+## Cost Summary
+- Source BilledCost: 408.3759924354
+- Normalized BilledCost: 408.3759924354
+- Normalized EffectiveCost: 539.8499667354
+- Expected EffectiveCost: 539.8499667354
+- Negative BilledCost rows: 0
+- Negative EffectiveCost rows: 0
 
-## 2. Row Count Validation
+## Duplicate Analysis
+- Exact duplicates in source: 0
+- Identical normalized projections: 373
+- Normalized projections are not automatically treated as source duplicates.
 
-| Metric | Count |
-|---|---:|
-| Total CSV rows | 91,264 |
-| Valid rows | 91,264 |
-| Invalid rows | 0 |
-| Duplicate rows | 0 |
-| Parquet rows | 91,264 |
+## Account-Level Costs
+- 011254002932: 38.2834714741
+- 836060457634: 370.0925209613
 
-**Result:** CSV and Parquet row counts match.
+## Service-Level Costs
+- AWS Budgets: 0E-10
+- AWS CloudTrail: 0E-10
+- AWS Config: 2.1110000000
+- AWS Glue: 0E-10
+- AWS Key Management Service: 0E-10
+- Amazon Athena: 0.0029500000
+- Amazon Elastic Compute Cloud: 364.6915250225
+- Amazon Glacier: 0E-10
+- Amazon GuardDuty: 0.4934634276
+- Amazon QuickSight: 40.5806452668
+- Amazon Relational Database Service: 0.2245117185
+- Amazon Simple Notification Service: 0E-10
+- Amazon Simple Queue Service: 0E-10
+- Amazon Simple Storage Service: 0.2713200000
+- AmazonCloudWatch: 0E-10
+- CloudWatch Events: 0.0005770000
 
-## 3. Required Column Validation
+## Overall Status
+- Passed checks: 11
+- Failed checks: 0
+- Result: PASSED
 
-The following required columns were checked:
-
-- line_item_usage_start_date
-- line_item_usage_end_date
-- line_item_product_code
-- line_item_usage_account_id
-- line_item_usage_amount
-- line_item_unblended_cost
-- line_item_currency_code
-
-- Missing required columns: 0
-- Required column null values in Parquet: 0
-
-**Result:** All required columns are present.
-
-## 4. Data Quality Validation
-
-| Validation | Invalid Records |
-|---|---:|
-| Blank required values | 0 |
-| Invalid dates | 0 |
-| Invalid numeric values | 0 |
-| Malformed rows | 0 |
-| Exact duplicate rows | 0 |
-
-**Result:** All 91,264 records passed the implemented validation checks.
-
-## 5. Cost Reconciliation
-
-- **CSV validated unblended cost total:** 408.3759924354
-- **Parquet unblended cost total:** 408.3759924354
-- **Difference:** 0
-
-**Result:** Cost totals match exactly.
-
-## 6. Parquet Verification
-
-- Output file: data/processed/aws/aws_cur_processed.parquet
-- Output format: Apache Parquet
-- Compression: Snappy
-- Batch size: 1,000 records
-- Total rows read back: 91,264
-- Total columns: 127
-- Required column nulls: 0
-
-**Read-back verification:** PASSED
-
-## 7. Conclusion
-
-The AWS CUR ingestion pipeline successfully processed the historical public AWS billing dataset.
-
-All 91,264 records passed the implemented validation checks. The Parquet output was successfully generated and read back. Row counts and unblended cost totals matched the source validation results.
-
-The original CSV file remains unchanged.
-
-**Overall status: PASSED**
+## Notes
+- Negative costs are reported separately, not automatically rejected.
+- Duplicate validation compares complete original AWS source records.
+- Different source records can become identical after normalization.
+- Account and service totals are reconciled against BilledCost.
+- This validation does not establish strict FOCUS 1.0 compliance.

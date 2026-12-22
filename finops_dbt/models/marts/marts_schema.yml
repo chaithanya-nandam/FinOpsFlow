@@ -1,0 +1,51 @@
+version: 2
+
+models:
+  - name: fct_daily_cloud_costs
+    description: "Daily cloud cost aggregation."
+    columns:
+      - name: ProviderName
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['AWS', 'Azure']
+      - name: usage_date
+        tests:
+          - not_null
+
+  - name: fct_monthly_cloud_costs
+    description: "Monthly cloud cost aggregation."
+    columns:
+      - name: ProviderName
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['AWS', 'Azure']
+      - name: month_start
+        tests:
+          - not_null
+
+  - name: fct_account_cloud_costs
+    description: "Account and subscription cost aggregation."
+    columns:
+      - name: ProviderName
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['AWS', 'Azure']
+
+  - name: fct_service_cloud_costs
+    description: "Service-level cloud cost aggregation."
+    columns:
+      - name: ProviderName
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['AWS', 'Azure']
+      - name: ServiceName
+        tests:
+          - not_null

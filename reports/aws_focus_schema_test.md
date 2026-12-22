@@ -1,6 +1,6 @@
 # AWS FOCUS Schema Compatibility Test
 
-Test date: 2026-12-21T14:18:31.403866+00:00
+Test date: 2026-12-22T15:41:35.067749+00:00
 
 ## Dataset Summary
 

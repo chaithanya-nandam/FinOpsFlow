@@ -1,0 +1,74 @@
+
+==========================================
+FINOPSFLOW AZURE FOCUS FINAL PIPELINE
+==========================================
+
+=== SOURCE DATA ===
+Actual Records: 135253
+Amortized Records: 135271
+Eligible Purchases: 1
+Combined Records: 135272
+Exact Source Duplicates: 0
+
+=== COST CALCULATION ===
+BilledCost: 35445.859030004576
+EffectiveCost: 36040.596124704825
+Cost Reconciliation: PASSED
+
+=== FOCUS MAPPING ===
+
+=== PRICING LOOKUP ===
+
+=== REGION LOOKUP ===
+
+=== RESOURCE TYPE LOOKUP ===
+
+=== SERVICE LOOKUP ===
+
+=== SKU AND INVOICE REVIEW ===
+
+=== TAG NORMALIZATION ===
+Unparsed Nonempty Tags: 133316
+
+=== FINAL VALIDATION ===
+Records: 135272
+Columns: 49
+BilledCost: 35445.859030004576
+EffectiveCost: 36040.596124704825
+Core Validation: PASSED
+
+=== EXPORTING FINAL PARQUET ===
+DuckDB Verification: PASSED
+
+==========================================
+FINOPSFLOW AZURE FINAL SUMMARY
+==========================================
+Records: 135272
+Columns: 49
+Source Duplicates: 0
+BilledCost: 35445.859030004576
+EffectiveCost: 36040.596124704825
+BilledCost Validation: PASSED
+EffectiveCost Validation: PASSED
+DuckDB Validation: PASSED
+
+=== REMAINING REVIEW ITEMS ===
+BilledCost: Unused-commitment adjustment requires invoice-level verification.
+PricingUnits.csv: Official lookup file is unavailable.
+Pricing calculations: PricingUnits.csv is required for verified block-size calculations.
+Regions.csv: Official lookup file is unavailable.
+ResourceTypes.csv: Official lookup file is unavailable.
+Services.csv: Official lookup file is unavailable.
+SkuId: EA source does not provide a verified ProductId.
+SkuPriceId: No verified SKU price identifier is available.
+InvoiceIssuer: Actual invoicing entity must be confirmed.
+Tags: Some tag formats could not be safely parsed. (133316)
+
+Review Items: 10
+Full FOCUS 1.0 Compliance: NOT VERIFIED
+
+Final Files:
+C:\Users\hp\OneDrive\Desktop\Finopsflow\data\processed\azure\azure_focus_final.parquet
+C:\Users\hp\OneDrive\Desktop\Finopsflow\data\processed\azure\azure_focus_final_validation_report.txt
+
+AZURE FOCUS PIPELINE COMPLETED

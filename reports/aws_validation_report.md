@@ -3,7 +3,7 @@
 ## Dataset Summary
 - Source rows: 91264
 - Normalized rows: 91267
-- Normalized columns: 28
+- Normalized columns: 30
 
 ## Validation Results
 - Required columns: PASSED – Missing columns: []

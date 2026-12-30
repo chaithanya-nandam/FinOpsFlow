@@ -1,0 +1,31 @@
+
+# Python virtual environments
+.venv/
+.venv-*/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# DuckDB database files
+data/*.duckdb
+data/*.duckdb.wal
+
+# Raw and processed datasets
+data/raw/
+data/processed/
+
+# Benchmark output
+data/benchmark_10m.parquet
+
+# Logs
+logs/
+*.log
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Temporary files
+*.tmp
+*.bak

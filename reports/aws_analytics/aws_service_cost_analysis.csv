@@ -1,0 +1,17 @@
+ServiceName,RecordCount,BilledCost,EffectiveCost
+Amazon Elastic Compute Cloud,39353,364.691525,496.165499
+Amazon QuickSight,2004,40.580645,40.580645
+AWS Config,8,2.111,2.111
+Amazon GuardDuty,8793,0.493463,0.493463
+Amazon Simple Storage Service,33672,0.27132,0.27132
+Amazon Relational Database Service,31,0.224512,0.224512
+Amazon Athena,5,0.00295,0.00295
+CloudWatch Events,283,0.000577,0.000577
+Amazon Glacier,15,0.0,0.0
+AWS Key Management Service,32,0.0,0.0
+AWS CloudTrail,4483,0.0,0.0
+AWS Glue,2237,0.0,0.0
+AWS Budgets,18,0.0,0.0
+Amazon Simple Notification Service,306,0.0,0.0
+Amazon Simple Queue Service,25,0.0,0.0
+AmazonCloudWatch,2,0.0,0.0

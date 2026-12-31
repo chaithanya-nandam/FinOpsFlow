@@ -26,6 +26,7 @@ if not DB_PATH.exists():
 try:
     con = duckdb.connect(str(DB_PATH), read_only=True)
 
+    # Cloud provider summary
     provider_data = con.execute("""
         SELECT
             cloud_provider,
@@ -37,6 +38,7 @@ try:
         ORDER BY billed_cost DESC
     """).fetchdf()
 
+    # Monthly spending
     monthly_data = con.execute("""
         SELECT
             cloud_provider,
@@ -47,6 +49,7 @@ try:
         ORDER BY usage_month
     """).fetchdf()
 
+    # Top services
     service_data = con.execute("""
         SELECT
             cloud_provider,
@@ -58,6 +61,7 @@ try:
         LIMIT 10
     """).fetchdf()
 
+    # Daily spending
     daily_data = con.execute("""
         SELECT
             cloud_provider,
@@ -68,6 +72,7 @@ try:
         ORDER BY usage_day
     """).fetchdf()
 
+    # Existing SQL anomaly detection
     anomaly_data = con.execute("""
         WITH daily_costs AS (
             SELECT
@@ -99,14 +104,33 @@ try:
         ORDER BY d.daily_cost DESC
     """).fetchdf()
 
+    # Isolation Forest results
+    ml_anomaly_data = con.execute("""
+        SELECT
+            ProviderName AS cloud_provider,
+            usage_date,
+            total_billed_cost,
+            total_effective_cost,
+            record_count,
+            anomaly_status
+        FROM isolation_forest_anomalies
+        ORDER BY usage_date
+    """).fetchdf()
+
     con.close()
 
+    # Summary calculations
     total_records = int(provider_data["total_records"].sum())
     total_billed = provider_data["billed_cost"].sum()
     total_effective = provider_data["effective_cost"].sum()
 
+    ml_anomalies = ml_anomaly_data[
+        ml_anomaly_data["anomaly_status"] == "Anomaly"
+    ]
+
     st.divider()
 
+    # Cloud spending overview
     st.header("Cloud Spending Overview")
 
     col1, col2, col3 = st.columns(3)
@@ -117,6 +141,7 @@ try:
 
     st.divider()
 
+    # Provider comparison
     st.header("Cloud Provider Comparison")
 
     st.dataframe(
@@ -142,6 +167,7 @@ try:
 
     st.divider()
 
+    # Monthly trends
     st.header("Monthly Cloud Spending Trends")
 
     fig_monthly = px.line(
@@ -166,6 +192,7 @@ try:
 
     st.divider()
 
+    # Service costs
     st.header("Top 10 Services by Cloud Cost")
 
     fig_services = px.bar(
@@ -191,6 +218,7 @@ try:
 
     st.divider()
 
+    # Daily spending
     st.header("Daily Cloud Spending")
 
     fig_daily = px.line(
@@ -210,6 +238,7 @@ try:
 
     st.divider()
 
+    # SQL anomaly detection
     st.header("Unusual Cloud Spending Detection")
 
     if anomaly_data.empty:
@@ -227,11 +256,115 @@ try:
 
     st.divider()
 
-    st.caption("FinOpsFlow | DuckDB-powered Cloud Cost Analytics")
+    # Machine learning anomaly detection
+    st.header("Machine Learning Anomaly Detection")
+
+    st.caption(
+        "Isolation Forest identifies unusual cloud spending patterns "
+        "using daily billed cost, effective cost and record count."
+    )
+
+    ml_col1, ml_col2, ml_col3 = st.columns(3)
+
+    ml_col1.metric(
+        "Records Analyzed",
+        f"{len(ml_anomaly_data)}"
+    )
+
+    ml_col2.metric(
+        "ML Anomalies",
+        f"{len(ml_anomalies)}"
+    )
+
+    ml_col3.metric(
+        "Normal Records",
+        f"{len(ml_anomaly_data) - len(ml_anomalies)}"
+    )
+
+    if ml_anomalies.empty:
+        st.success("No ML anomalies detected.")
+    else:
+        st.warning(
+            f"{len(ml_anomalies)} unusual spending pattern(s) "
+            "identified by Isolation Forest."
+        )
+
+        st.subheader("AWS and Azure ML Anomaly Comparison")
+
+        provider_anomalies = (
+            ml_anomalies.groupby("cloud_provider")
+            .size()
+            .reset_index(name="anomaly_count")
+        )
+
+        fig_ml_provider = px.bar(
+            provider_anomalies,
+            x="cloud_provider",
+            y="anomaly_count",
+            color="cloud_provider",
+            title="Anomalies Detected by Provider",
+            labels={
+                "cloud_provider": "Cloud Provider",
+                "anomaly_count": "Number of Anomalies"
+            },
+            text_auto=True
+        )
+
+        st.plotly_chart(
+            fig_ml_provider,
+            use_container_width=True
+        )
+
+        st.subheader("Detected Anomaly Details")
+
+        st.dataframe(
+            ml_anomalies,
+            use_container_width=True,
+            hide_index=True
+        )
+
+        st.subheader("Daily Spending with ML Anomalies")
+
+        fig_ml_daily = px.scatter(
+            ml_anomaly_data,
+            x="usage_date",
+            y="total_billed_cost",
+            color="anomaly_status",
+            symbol="anomaly_status",
+            facet_row="cloud_provider",
+            hover_data=[
+                "total_effective_cost",
+                "record_count"
+            ],
+            title="Isolation Forest Daily Spending Analysis",
+            labels={
+                "usage_date": "Date",
+                "total_billed_cost": "Billed Cost ($)",
+                "anomaly_status": "Detection Status"
+            }
+        )
+
+        st.plotly_chart(
+            fig_ml_daily,
+            use_container_width=True
+        )
+
+    st.caption(
+        "Note: Isolation Forest flags unusual observations, "
+        "not necessarily billing errors. Results should be "
+        "validated before taking action."
+    )
+
+    st.divider()
+
+    st.caption(
+        "FinOpsFlow | DuckDB-powered Cloud Cost Analytics "
+        "| Machine Learning Anomaly Detection"
+    )
 
 except Exception as error:
     st.error(f"Dashboard error: {error}")
     st.info(
-        "Check that the unified_cloud_costs view exists "
-        "and the Parquet files are accessible from the project."
+        "Check that the unified_cloud_costs view and "
+        "isolation_forest_anomalies table exist."
     )

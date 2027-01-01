@@ -1,0 +1,4 @@
+CommitmentDiscountType,CommitmentDiscountStatus,Records,BilledCost,EffectiveCost
+Reservation,Used,617,0.0,614.9290947002573
+Savings Plan,Unused,19,0.0,0.0009999999999999
+Savings Plan,Used,66,0.0,0.447

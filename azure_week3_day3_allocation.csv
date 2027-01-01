@@ -1,0 +1,1108 @@
+AllocationType,AllocationTarget,Records,AllocatedBilledCost,AllocatedEffectiveCost
+Subscription,c9965926-e1b7-4bb1-87f0-f0f62ccb9ebb,169,20551.87364374338,20551.87364374338
+Subscription,1caaa5a3-2b66-438e-8ab4-bce37d518c5d,6669,6870.523843913294,7104.422490532665
+Subscription,64e355d7-997c-491d-b0c1-8414dccfcf42,101874,3324.5240011406145,3324.5240011406145
+Subscription,ed570627-0265-4620-bb42-bae06bcfa914,8058,3245.6965629292117,3225.056562929212
+Subscription,73c0021f-a37d-433f-8baa-7450cb54eea6,2385,1178.3304033991628,1178.3304033991628
+Subscription,9ec51cfd-5ca7-4d76-8101-dd0a4abc5674,14762,-3.888451148721843e-15,381.47744808088623
+Subscription,299611fd-f57d-4591-a2ce-b485ba0021cd,173,203.98649338111883,203.98649338111883
+Subscription,018ff1c8-0bf8-4026-80e7-ce4a6f977f11,441,58.84788268735907,58.84788268735907
+Subscription,586f1d47-9dd9-43d5-b196-6e28f8405ff8,452,8.913155229632821,8.913155229632821
+Subscription,f3326bfd-5406-4136-a835-f64ccbfd9050,41,3.128227872,3.128227872
+Subscription,710625ca-2ae6-40da-90b9-2aa1eedd32d1,210,0.0232277088,0.0232277088
+Subscription,e98fff73-a41f-4746-a887-e0423ff6c2f4,19,0.011588,0.011588
+Subscription,Unassigned Subscription,19,0.0,0.0009999999999999
+Resource,/subscriptions/c9965926-e1b7-4bb1-87f0-f0f62ccb9ebb/resourceGroups/Haven/providers/Microsoft.Fabric/capacities/havencapacity,57,20551.68087914538,20551.68087914538
+Resource,/subscriptions/1CAAA5A3-2B66-438E-8AB4-BCE37D518C5D/resourceGroups/AHBTest/providers/Microsoft.Sql/servers/ahbtest2/databases/ahbtestfoo,99,1196.6669086021507,1196.6669086021507
+Resource,/subscriptions/1CAAA5A3-2B66-438E-8AB4-BCE37D518C5D/resourceGroups/AHBTest/providers/Microsoft.Sql/servers/ahbtest1/elasticPools/AHBEp,108,1179.8801586021505,1179.8801586021505
+Resource,/SUBSCRIPTIONS/1CAAA5A3-2B66-438E-8AB4-BCE37D518C5D/RESOURCEGROUPS/AHBTEST/PROVIDERS/MICROSOFT.DATAFACTORY/FACTORIES/AHBTEST02,33,1032.7001400000001,1032.7001400000001
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/AHBTEST/providers/Microsoft.Compute/virtualMachines/SQLAHBonVM,40,799.324052047,799.324052047
+Resource,/subscriptions/ed570627-0265-4620-bb42-bae06bcfa914/resourcegroups/watchdog/providers/microsoft.web/hostingenvironments/watchdogenv/monthlystampfee_for_watchdogenv,19,692.16,692.16
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourcegroups/webscreener/providers/microsoft.web/hostingenvironments/screenerenv/monthlystampfee_for_screenerenv,57,640.192,640.192
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/FinOpsHubsHack/providers/Microsoft.Synapse/workspaces/finopshubs-synpase/kustoPools/finopshack22,666,636.1946238670417,636.1946238670417
+Resource,/subscriptions/73c0021f-a37d-433f-8baa-7450cb54eea6/resourcegroups/celticqueen/providers/microsoft.network/virtualnetworkgateways/arcticring,19,560.0,560.0
+Resource,/subscriptions/1CAAA5A3-2B66-438E-8AB4-BCE37D518C5D/resourceGroups/AHBTest/providers/Microsoft.Sql/servers/ahbtest1/databases/foo,114,501.7856048387097,501.7856048387097
+Resource,/subscriptions/1CAAA5A3-2B66-438E-8AB4-BCE37D518C5D/resourceGroups/AHBTest/providers/Microsoft.Sql/servers/ahbtest1/databases/nonmanaged,104,496.2609131182796,496.2609131182796
+Resource,/subscriptions/1CAAA5A3-2B66-438E-8AB4-BCE37D518C5D/resourceGroups/AHBTest/providers/Microsoft.Sql/managedInstances/ahbfoo,105,432.5221505376344,432.5221505376344
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/AHBTEST/providers/Microsoft.Compute/virtualMachines/sqlvmstandard,38,310.453,310.453
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourcegroups/webscreener/providers/microsoft.web/serverfarms/screenerfarm,57,268.8,268.8
+Resource,/subscriptions/1CAAA5A3-2B66-438E-8AB4-BCE37D518C5D/resourceGroups/AHBTest/providers/Microsoft.Sql/servers/ahbtest2/databases/SSISDB,81,244.05304112903227,244.05304112903227
+Resource,/subscriptions/9EC51CFD-5CA7-4D76-8101-DD0A4ABC5674/resourceGroups/AnalyticsEngine/providers/Microsoft.Sql/servers/treyanalyticsengine/elasticPools/AEPool,207,226.17045806451614,226.17045806451614
+Resource,/subscriptions/9EC51CFD-5CA7-4D76-8101-DD0A4ABC5674/resourceGroups/AnalyticsEngine/providers/Microsoft.Sql/servers/treyanalyticsengine/databases/coreanalytics,207,226.05769784946236,226.05769784946236
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/FinOpsHubsHack/providers/Microsoft.Storage/storageAccounts/finopshubsadlsgen2,894,212.1758700195,212.1758700195
+Resource,/subscriptions/299611fd-f57d-4591-a2ce-b485ba0021cd/resourceGroups/CONTOSOCGITESTRG/providers/Microsoft.Compute/virtualMachines/cgivm1,21,198.453217464,198.453217464
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/MC_AKSCCMEXTENSIBILITYPOC_TEST-CLUSTER-2_EASTUS/providers/Microsoft.Compute/virtualMachineScaleSets/aks-agentpool-37660393-vmss,397,98.19476039199999,193.446046949548
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/FinOpsToolKitDev/providers/Microsoft.Fabric/capacities/minimumfabric,57,178.79999999999998,178.79999999999998
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/MC_ANALYTICSENGINE_ANALYTICSENGINE_EASTUS/providers/Microsoft.Compute/virtualMachineScaleSets/aks-agentpool-42850074-vmss,251,139.293769298,162.827392177448
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/mc_analyticsengine_analyticsengine_eastus/providers/microsoft.network/applicationgateways/ingress-appgateway,237,161.3000328859454,161.3000328859454
+Resource,/subscriptions/64E355D7-997C-491D-B0C1-8414DCCFCF42/resourceGroups/clancytest/providers/Microsoft.DBforMySQL/flexibleservers/kayotest,171,159.08381720430108,159.08381720430108
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/PREQUEL/providers/Microsoft.Compute/virtualMachines/plutolander,43,0.0,137.41831478324025
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourcegroups/webscreener/providers/microsoft.web/hostingenvironments/screenerenv/isolated_frontend_for_screenerenv,57,134.4,134.4
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/MC_AKSCCMEXTENSIBILITYPOC_TEST-CLUSTER-1_EASTUS/providers/Microsoft.Compute/virtualMachineScaleSets/aks-agentpool-35929937-vmss,183,111.2300881536,111.2300881536
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/FIREARROW/providers/Microsoft.Compute/virtualMachines/ramban,42,0.0,108.39799461316017
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/devtestlab/providers/Microsoft.MachineLearningServices/workspaces/zmltestplayground,18777,100.98907151100029,100.98907151100029
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/DEVOPS/providers/Microsoft.Compute/disks/Data1,57,98.11362624,98.11362624
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/mistytower/providers/microsoft.web/serverfarms/asp-mistytower-94ec,116,96.5629751346748,96.5729751346748
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/MC_FL_PETSUPPLY-RG_PETSUPPLY-FLEET_EASTUS/providers/Microsoft.Compute/virtualMachineScaleSets/aks-agentpool-26317796-vmss,69,85.68320486399999,85.68320486399999
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourcegroups/clancytest/providers/microsoft.network/virtualnetworkgateways/clancytest-vnet-2-gw,57,85.11999999999999,85.11999999999999
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/defaultresourcegroup-suk/providers/microsoft.operationalinsights/workspaces/defaultworkspace-9ec51cfd-5ca7-4d76-8101-dd0a4abc5674-suk,54,84.5939215999,84.5939215999
+Resource,/subscriptions/73c0021f-a37d-433f-8baa-7450cb54eea6/resourceGroups/LEAP/providers/Microsoft.Compute/disks/LeapV2_LeapV2_1_disk2_82365f5576e7478b86b9b960791a5f8e,19,84.11250623999999,84.11250623999999
+Resource,/subscriptions/73c0021f-a37d-433f-8baa-7450cb54eea6/resourceGroups/LEAP/providers/Microsoft.Compute/disks/LeapV2_LeapV2_3_disk2_d0ec0d9b58bf4aa1a5a7546393be83f7,19,84.11250623999999,84.11250623999999
+Resource,/subscriptions/73c0021f-a37d-433f-8baa-7450cb54eea6/resourceGroups/LEAP/providers/Microsoft.Compute/disks/LeapV2_LeapV2_0_disk2_86eee355c94d44b58f8a76e2a1d05cce,19,84.11250623999999,84.11250623999999
+Resource,/subscriptions/73c0021f-a37d-433f-8baa-7450cb54eea6/resourceGroups/LEAP/providers/Microsoft.Compute/disks/LeapV2_LeapV2_2_disk2_459dfb88f7144c1b84c47fc011f71d86,19,84.11250623999999,84.11250623999999
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/DEFAULT-ACTIVITYLOGALERTS/providers/Microsoft.Compute/virtualMachines/treyvirtualMachine,20,0.0,81.213910038902
+Resource,/subscriptions/ed570627-0265-4620-bb42-bae06bcfa914/resourcegroups/wan/providers/microsoft.network/expressroutecircuits/shortcircuit,19,78.21333333333308,78.21333333333308
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/AHBTEST/providers/Microsoft.Compute/disks/sqlvmstandard_DataDisk_0,19,76.46478336,76.46478336
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/AHBTEST/providers/Microsoft.Compute/disks/SQLAHBonVM_DataDisk_0,19,76.46478336,76.46478336
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/AHBTEST/providers/Microsoft.Compute/disks/SQLAHBonVM_DataDisk_1,19,76.46478336,76.46478336
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/AHBTEST/providers/Microsoft.Compute/disks/sqlvmstandard_DataDisk_1,19,76.46478336,76.46478336
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/TEST_AZURELIGHTHOUSE/providers/Microsoft.Compute/disks/AzureworkshopVMtest_DataDisk_1,57,76.29410304,76.29410304
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/TEST_AZURELIGHTHOUSE/providers/Microsoft.Compute/disks/AzureworkshopVMtest_DataDisk_0,57,76.29410304,76.29410304
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/MC_AKSCCMEXTENSIBILITYPOC_TEST-CLUSTER-1_EASTUS/providers/Microsoft.Compute/virtualMachineScaleSets/aks-nodepool1-22030218-vmss,66,74.179889464,74.179889464
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/MC_RG_NAME_CLUSTER_NAME_CENTRALUS/providers/Microsoft.Compute/virtualMachineScaleSets/aks-agentpool-41981281-vmss,61,65.25745359597101,65.25845359597102
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/FinOpsHubsHack/providers/Microsoft.Synapse/workspaces/finopshubs-synpase/bigDataPools/sparkpool,57,64.57055262,64.57055262
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/sapmon-rg-133913327cb44f/providers/microsoft.operationalinsights/workspaces/sapmon-log-133913327cb44f,111,55.71133430251436,55.71133430251436
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ADAMHOURLYEXPORTTEST/providers/Microsoft.Compute/disks/testAvi_lun_1_3_89aa0558cf1f4d40999e7749ccfcf7f1,57,55.250127989999996,55.250127989999996
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ADAMHOURLYEXPORTTEST/providers/Microsoft.Compute/disks/testAvi_lun_0_2_5df6b065f4ed40d5b929a41e32344e8c,57,55.250127989999996,55.250127989999996
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/MC_ANALYTICSENGINE_ANALYTICSENGINE_EASTUS/providers/Microsoft.Compute/virtualMachineScaleSets/aks-secretagent-37798712-vmss,272,54.679940844440644,55.114940844440646
+Resource,/subscriptions/018ff1c8-0bf8-4026-80e7-ce4a6f977f11/resourceGroups/BANDERSDOCSTEST_GROUP/providers/Microsoft.Compute/virtualMachines/bandersdocstest,58,50.6590952512,50.6590952512
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/AnalyticsEngine/providers/Microsoft.ContainerService/managedClusters/AnalyticsEngine,57,50.32468,50.32468
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/CapRes_Test/providers/Microsoft.Compute/capacityReservationGroups/OnDemadCapRes_Test_USSouthCentralZonal/capacityReservations/CR_Dv3_AZ3,26,45.6298535,45.781374918502
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/costmanagementexports/providers/Microsoft.Search/searchServices/costdata,19,45.248,45.248
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ZFinOps/providers/Microsoft.ContainerInstance/containerGroups/predict-rentals-Tf3HkEOgY0qyMrBghu9VqA,114,45.077271322659804,45.077271322659804
+Resource,/subscriptions/9EC51CFD-5CA7-4D76-8101-DD0A4ABC5674/resourcegroups/AnalyticsEngine/providers/Microsoft.ContainerService/managedClusters/AnalyticsEngine,57,44.80706646052983,44.80706646052983
+Resource,/subscriptions/9EC51CFD-5CA7-4D76-8101-DD0A4ABC5674/resourcegroups/akstestingrg/providers/Microsoft.ContainerService/managedClusters/eatestCluster3,57,44.78431702044908,44.78431702044908
+Resource,/subscriptions/9EC51CFD-5CA7-4D76-8101-DD0A4ABC5674/resourcegroups/aksccmextensibilitypoc/providers/Microsoft.ContainerService/managedClusters/test-cluster-2,57,44.78431697515441,44.78431697515441
+Resource,/subscriptions/9EC51CFD-5CA7-4D76-8101-DD0A4ABC5674/resourcegroups/FL_petsupply-rg_petsupply-fleet_eastus/providers/Microsoft.ContainerService/managedClusters/hub,57,44.76246514064261,44.76246514064261
+Resource,/subscriptions/73c0021f-a37d-433f-8baa-7450cb54eea6/resourceGroups/FISCALFUSION/providers/Microsoft.Compute/virtualMachines/FiscalFusion-3,21,42.907205663999996,42.907205663999996
+Resource,/subscriptions/73c0021f-a37d-433f-8baa-7450cb54eea6/resourceGroups/FISCALFUSION/providers/Microsoft.Compute/virtualMachines/FiscalFusion-1,20,42.718401887999995,42.718401887999995
+Resource,/subscriptions/73c0021f-a37d-433f-8baa-7450cb54eea6/resourceGroups/FISCALFUSION/providers/Microsoft.Compute/virtualMachines/FiscalFusion-2,22,42.712009439999996,42.712009439999996
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/aksccmextensibilitypoc/providers/Microsoft.ContainerService/managedClusters/test-cluster-2,57,41.8745,41.8745
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/aksccmextensibilitypoc/providers/Microsoft.ContainerService/managedClusters/test-cluster-1,57,41.7804,41.7804
+Resource,/subscriptions/64E355D7-997C-491D-B0C1-8414DCCFCF42/resourceGroups/example-dtl-dtlwebmysql-186455/providers/Microsoft.DBforMySQL/flexibleservers/umq-umqoi3-db,174,41.19564,41.19564
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/MC_AKSTESTINGRG_EATESTCLUSTER3_EASTUS/providers/Microsoft.Compute/virtualMachineScaleSets/aks-nodepool1-10340976-vmss,84,22.177415038,40.180541601004
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/SAPMON-RG-133913327CB44F/providers/Microsoft.Compute/virtualMachines/sapmon-vm-133913327cb44f,64,37.098056181333334,37.09905618133333
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/CAPRES_TEST/providers/Microsoft.Compute/virtualMachines/AZ2DemoVM1,62,0.0,29.688016328937998
+Resource,/subscriptions/73c0021f-a37d-433f-8baa-7450cb54eea6/resourceGroups/FiscalInsights/providers/Microsoft.ApiManagement/service/FiscalInsightsAPI,19,29.4784,29.4784
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/CapRes_Test/providers/Microsoft.Compute/capacityReservationGroups/OnDemadCapRes_Test_USSouthCentralZonal/capacityReservations/CR_Dv3_AZ1,22,3.3e-06,29.21992513564
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/ACM-DEMO01/providers/Microsoft.Compute/virtualMachines/venuslander,57,0.0,27.244572786852
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/ACM-DEMO01/providers/Microsoft.Compute/virtualMachines/jupiterlander,60,0.0,27.24128864392
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourcegroups/testakka-akkaweb-613139/providers/microsoft.web/serverfarms/tfs-tfs4sn-sp,57,26.88,26.88
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourcegroups/example-dtl-dtlweb-128359/providers/microsoft.web/serverfarms/a7q-a7q5gy-sp,57,26.82,26.82
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourcegroups/example-dtl-dtlwebmysql-186455/providers/microsoft.web/serverfarms/umq-umqoi3-sp,57,26.82,26.82
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/MAR-CCM/providers/Microsoft.Compute/virtualMachines/mar-ccm-vm01,20,26.75900112,26.75900112
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/ADAMHOURLYEXPORTTEST/providers/Microsoft.Compute/virtualMachines/SameerCATest,22,0.0,25.610187258744
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ClassicLab/providers/Microsoft.ClassicStorage/storageAccounts/classiclab5851,57,24.52996224,24.52996224
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/zfinops/providers/Microsoft.MachineLearningServices/workspaces/zfinopswkspace,4011,24.4564416,24.4564416
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/FL_petsupply-rg_petsupply-fleet_eastus/providers/Microsoft.ContainerService/managedClusters/hub,57,16.82508,16.82508
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/mc_aksccmextensibilitypoc_test-cluster-2_eastus/providers/microsoft.network/loadbalancers/kubernetes,171,16.718733010864817,16.718733010864817
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/mc_petsupply-rg_petsupply-1_eastus/providers/microsoft.network/loadbalancers/kubernetes,114,15.665,15.665
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/AWSCONNECTOS/providers/Microsoft.Compute/virtualMachines/justinwb-test,38,7.08,15.403168252460924
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ADAMHOURLYEXPORTTEST/providers/Microsoft.Compute/disks/testAvi_OsDisk_1_5acd7395d99f4a88b2817ac3dde91397,57,14.868078240000001,14.868078240000001
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/DEVOPS/providers/Microsoft.Compute/disks/Jenkins-001_OsDisk_1_8022226117f047b7a7723c8ec96616e7,57,14.801850720000001,14.801850720000001
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/CLANCYTEST/providers/Microsoft.Compute/disks/storsimplevol,57,13.54063872,13.54063872
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/mc_aksccmextensibilitypoc_test-cluster-1_eastus/providers/microsoft.network/loadbalancers/kubernetes,114,12.323815553896129,12.323815553896129
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/MC_AKSCCMEXTENSIBILITYPOC_TEST-CLUSTER-1_EASTUS/providers/Microsoft.Compute/disks/aks-nodepool1-220302aks-nodepool1-2203021OS__2_c1944decc9ee408887e8d02ccc84e67a,57,12.292358310000001,12.292358310000001
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/MC_AKSCCMEXTENSIBILITYPOC_TEST-CLUSTER-1_EASTUS/providers/Microsoft.Compute/disks/aks-agentpool-359299aks-agentpool-3592993OS__2_55eec778621a41f18db2e4e72f8a1002,57,12.26498112,12.26498112
+Resource,/subscriptions/73c0021f-a37d-433f-8baa-7450cb54eea6/resourceGroups/LEAP/providers/Microsoft.Compute/disks/LeapV2_LeapV2_3_OsDisk_1_78b4abc2122a4d7a85f1fa9f54c35d8d,19,12.26498112,12.26498112
+Resource,/subscriptions/73c0021f-a37d-433f-8baa-7450cb54eea6/resourceGroups/LEAP/providers/Microsoft.Compute/disks/LeapV2_LeapV2_0_OsDisk_1_7059b95121bc488d891cb178c606eae9,19,12.26498112,12.26498112
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/MC_AKSCCMEXTENSIBILITYPOC_TEST-CLUSTER-2_EASTUS/providers/Microsoft.Compute/disks/aks-agentpool-376603aks-agentpool-3766039OS__2_2b070c26a81743e48f3cfdc767bc54cb,57,12.26498112,12.26498112
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/MC_AKSCCMEXTENSIBILITYPOC_TEST-CLUSTER-2_EASTUS/providers/Microsoft.Compute/disks/aks-agentpool-376603aks-agentpool-3766039OS__2_17393d7f4a2d4c939d465ec8a0f189d4,57,12.26498112,12.26498112
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/ModernGTM/providers/Microsoft.Storage/storageAccounts/moderngtmdisks699,19,12.26498112,12.26498112
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/MYNEWRESOURCEGROUP/providers/Microsoft.Compute/disks/MytestVMDL_OsDisk_1_d4a07ceac0954f2e9e945dd392ad9746,19,12.26498112,12.26498112
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/MC_AKSCCMEXTENSIBILITYPOC_TEST-CLUSTER-1_EASTUS/providers/Microsoft.Compute/disks/aks-agentpool-359299aks-agentpool-3592993OS__2_2c9e76e497774fd6967fe8faeaf52a61,57,12.26498112,12.26498112
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/MC_ANALYTICSENGINE_ANALYTICSENGINE_EASTUS/providers/Microsoft.Compute/disks/aks-agentpool-428500aks-agentpool-4285007OS__2_a53c1ae63db542cea7655f449a50097e,57,12.26498112,12.26498112
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/APPSVC_RG_LINUX_CENTRALUS/providers/Microsoft.Compute/disks/JITTest_OsDisk_1_e9f6e068c5a3498f9980f5ad177aa77a,57,12.26498112,12.26498112
+Resource,/subscriptions/73c0021f-a37d-433f-8baa-7450cb54eea6/resourceGroups/LEAP/providers/Microsoft.Compute/disks/LeapV2_LeapV2_2_OsDisk_1_3fb8d9e392e940ab8d1c304fbf14da89,19,12.26498112,12.26498112
+Resource,/subscriptions/73c0021f-a37d-433f-8baa-7450cb54eea6/resourceGroups/LEAP/providers/Microsoft.Compute/disks/LeapV2_LeapV2_1_OsDisk_1_e6e1879419e54d3a804f5f40d4c64413,19,12.26498112,12.26498112
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/MC_RG_NAME_CLUSTER_NAME_CENTRALUS/providers/Microsoft.Compute/disks/aks-agentpool-419812aks-agentpool-4198128OS__2_4a4f539f45454485bf10c43878ed878e,57,12.26498112,12.26498112
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/MC_ANALYTICSENGINE_ANALYTICSENGINE_EASTUS/providers/Microsoft.Compute/disks/aks-secretagent-3779aks-secretagent-37798OS__2_032e8f3867794611b8865011acdf4452,57,12.26498112,12.26498112
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/MC_AKSCCMEXTENSIBILITYPOC_TEST-CLUSTER-2_EASTUS/providers/Microsoft.Compute/disks/aks-agentpool-376603aks-agentpool-3766039OS__2_457b0a41c3e441f8a8a7ab9b17131098,57,12.26498112,12.26498112
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/SYNTHLAB/providers/Microsoft.Compute/disks/SynthDriver1_OsDisk_1_d07b8e9b5eb94586908f62359102c4c3,57,12.23760393,12.23760393
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/MC_ANALYTICSENGINE_ANALYTICSENGINE_EASTUS/providers/Microsoft.Compute/disks/aks-agentpool-428500aks-agentpool-4285007OS__2_fe43c4e1ff8e4611b8cefcc73168b1bb,57,12.23760393,12.23760393
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/MC_AKSCCMEXTENSIBILITYPOC_TEST-CLUSTER-1_EASTUS/providers/Microsoft.Compute/disks/aks-agentpool-359299aks-agentpool-3592993OS__2_f8fa65825e7c4670941164a079f4f3de,57,12.23760393,12.23760393
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/MC_AKSTESTINGRG_EATESTCLUSTER3_EASTUS/providers/Microsoft.Compute/disks/aks-nodepool1-103409aks-nodepool1-1034097OS__1_88fff669af7d4ac786c61b488cc193b8,57,12.23760393,12.23760393
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/MC_AKSCCMEXTENSIBILITYPOC_TEST-CLUSTER-2_EASTUS/providers/Microsoft.Compute/disks/aks-agentpool-376603aks-agentpool-3766039OS__2_f8f26186afea4bdba00e9eec9b203af3,57,12.23760393,12.23760393
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/MC_AKSCCMEXTENSIBILITYPOC_TEST-CLUSTER-2_EASTUS/providers/Microsoft.Compute/disks/aks-agentpool-376603aks-agentpool-3766039OS__2_b9daf5bf575f409a997182bdaeca5cbb,57,12.23760393,12.23760393
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/MC_ANALYTICSENGINE_ANALYTICSENGINE_EASTUS/providers/Microsoft.Compute/disks/aks-secretagent-3779aks-secretagent-37798OS__2_5fcd319e4bee4f45be91764fae4548ec,57,12.23760393,12.23760393
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/MC_ANALYTICSENGINE_ANALYTICSENGINE_EASTUS/providers/Microsoft.Compute/disks/aks-agentpool-428500aks-agentpool-4285007OS__2_c661f409dd064f9fb0de6d962c16006c,57,12.23760393,12.23760393
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/MC_ANALYTICSENGINE_ANALYTICSENGINE_EASTUS/providers/Microsoft.Compute/disks/aks-secretagent-3779aks-secretagent-37798OS__2_6b4482b3b8bc4426932c1a9b466b83e8,57,12.23760393,12.23760393
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/mc_analyticsengine_analyticsengine_eastus/providers/microsoft.network/loadbalancers/kubernetes,114,11.68247469325043,11.68247469325043
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/mc_rg_name_cluster_name_centralus/providers/microsoft.network/loadbalancers/kubernetes,114,11.381825963915327,11.381825963915327
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/mc_fl_petsupply-rg_petsupply-fleet_eastus/providers/microsoft.network/loadbalancers/kubernetes,114,11.281651388076135,11.281651388076135
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/mc_akstestingrg_eatestcluster3_eastus/providers/microsoft.network/loadbalancers/kubernetes,114,11.252632315685043,11.252632315685043
+Resource,/subscriptions/73c0021f-a37d-433f-8baa-7450cb54eea6/resourcegroups/leap/providers/microsoft.network/loadbalancers/leapscaleset-lb,19,11.225,11.225
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/mc_petsupply-rg_petsupply-2_westus/providers/microsoft.network/loadbalancers/kubernetes,57,11.174999999999999,11.174999999999999
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/AHBTEST/providers/Microsoft.Compute/disks/sqlvmstandard_OsDisk_1_45d2477fec0e49c7a67ff1c91a8ecad5,19,11.15111424,11.15111424
+Resource,/subscriptions/73c0021f-a37d-433f-8baa-7450cb54eea6/resourceGroups/GEKKO/providers/Microsoft.Compute/disks/GekkoPower_disk1_508ab6a28c68435b85ae8b22852ce6dc,19,11.15111424,11.15111424
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/AHBTEST/providers/Microsoft.Compute/disks/SQLAHBonVM_OsDisk_1_7dc2ff6fb97948a4960574d65815d7d1,19,11.15111424,11.15111424
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/TEST_AZURELIGHTHOUSE/providers/Microsoft.Compute/disks/AzureworkshopVMtest_OsDisk_1_dd3c64bcdc5a452ca528cf7352184cc6,57,11.12622336,11.12622336
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ClancyTest/providers/Microsoft.Storage/storageAccounts/clancystore,837,10.4725679372,10.4725679372
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourcegroups/loadtests/providers/microsoft.loadtestservice/loadtests/treyloadtester,3,10.0,10.0
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/MC_FL_PETSUPPLY-RG_PETSUPPLY-FLEET_EASTUS/providers/Microsoft.Compute/disks/aks-agentpool-263177aks-agentpool-2631779OS__1_61eddeaf62f348e7b9a6c8ba22eac475,45,9.3082446,9.3082446
+Resource,/subscriptions/9EC51CFD-5CA7-4D76-8101-DD0A4ABC5674/resourceGroups/AnalyticsEngine/providers/Microsoft.Sql/servers/treyanalyticsengine,57,9.012096774193559,9.012096774193559
+Resource,/subscriptions/64E355D7-997C-491D-B0C1-8414DCCFCF42/resourceGroups/testakka-AkkaWeb-613139/providers/Microsoft.Sql/servers/tfs-tfs4sn-db,57,8.991935483870977,8.991935483870977
+Resource,/subscriptions/1CAAA5A3-2B66-438E-8AB4-BCE37D518C5D/resourceGroups/AHBTest/providers/Microsoft.Sql/servers/ahbtest1,19,8.991935483870977,8.991935483870977
+Resource,/subscriptions/64E355D7-997C-491D-B0C1-8414DCCFCF42/resourceGroups/fo-demo-220919-2136-Synpase/providers/Microsoft.Sql/servers/fo-demo-220919-2136-synapse,57,8.991935483870977,8.991935483870977
+Resource,/subscriptions/64E355D7-997C-491D-B0C1-8414DCCFCF42/resourceGroups/example-dtl-DTLWeb-128359/providers/Microsoft.Sql/servers/a7q-a7q5gy-db,57,8.991935483870977,8.991935483870977
+Resource,/subscriptions/1CAAA5A3-2B66-438E-8AB4-BCE37D518C5D/resourceGroups/AHBTest/providers/Microsoft.Sql/servers/ahbtest2,19,8.971774193548397,8.971774193548397
+Resource,/subscriptions/64E355D7-997C-491D-B0C1-8414DCCFCF42/resourceGroups/FinOpsHubs-Synpase/providers/Microsoft.Sql/servers/finopshubs-synpase,57,8.971774193548397,8.971774193548397
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/MistyTower/providers/Microsoft.Web/serverFarms/ASP-MistyTower-94ec,57,8.959999999999999,8.959999999999999
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/appsvc_rg_Linux_centralus/providers/Microsoft.Web/serverFarms/appsvc_asp_Linux_centralus,57,8.94,8.94
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/testakka-AkkaWeb-613139/providers/Microsoft.Web/serverFarms/tfs-tfs4sn-sp,57,8.94,8.94
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/example-dtl-DTLWeb-128359/providers/Microsoft.Web/serverFarms/a7q-a7q5gy-sp,57,8.94,8.94
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/example-dtl-DTLWebMySQL-186455/providers/Microsoft.Web/serverFarms/umq-umqoi3-sp,57,8.94,8.94
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/webscreener/providers/Microsoft.Web/serverFarms/ScreenerFarm,57,8.94,8.94
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourcegroups/defaultresourcegroup-eus/providers/microsoft.operationalinsights/workspaces/defaultworkspace-1caaa5a3-2b66-438e-8ab4-bce37d518c5d-eus,36,8.70967741935483,8.70967741935483
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/CapRes_Test/providers/Microsoft.Compute/virtualMachines/AZ1DemoVM3,19,8.54,8.54
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/RG_Name/providers/Microsoft.ContainerService/managedClusters/Cluster_Name,57,8.39372,8.39372
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/akstestingrg/providers/Microsoft.ContainerService/managedClusters/eatestCluster3,57,8.39372,8.39372
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/CapRes_Test/providers/Microsoft.Compute/virtualMachines/AZ1DemoVM2,19,8.2,8.2
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/CapRes_Test/providers/Microsoft.Compute/virtualMachines/AZ1-DemoVM1,19,8.2,8.2
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/MistyTower/providers/Microsoft.Storage/storageAccounts/storageaccountmisty9908,675,8.139388272,8.139388272
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/mar-ccm/providers/Microsoft.Compute/virtualMachines/mar-ccm-vm01,19,8.04,8.04
+Resource,/subscriptions/73c0021f-a37d-433f-8baa-7450cb54eea6/resourceGroups/FiscalFusion/providers/Microsoft.Compute/virtualMachines/FiscalFusion-1,19,7.9799999999999995,7.9799999999999995
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/acm-demo01/providers/Microsoft.Compute/virtualMachines/jupiterlander,19,7.88,7.88
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/Prequel/providers/Microsoft.Compute/virtualMachines/plutolander,57,7.5,7.5
+Resource,/subscriptions/73c0021f-a37d-433f-8baa-7450cb54eea6/resourceGroups/FiscalFusion/providers/Microsoft.Compute/virtualMachines/FiscalFusion-2,19,7.3999999999999995,7.3999999999999995
+Resource,/subscriptions/73c0021f-a37d-433f-8baa-7450cb54eea6/resourceGroups/FiscalFusion/providers/Microsoft.Compute/virtualMachines/FiscalFusion-3,19,7.3999999999999995,7.3999999999999995
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/acm-demo01/providers/Microsoft.Compute/virtualMachines/venuslander,19,7.359999999999999,7.359999999999999
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/CapRes_Test/providers/Microsoft.Compute/virtualMachines/AZ2DemoVM1,18,7.22,7.22
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/AZ2DemoVM2_group/providers/Microsoft.Compute/virtualMachines/AZ2DemoVM2,18,7.22,7.22
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/default-activitylogalerts/providers/Microsoft.Compute/virtualMachines/treyvirtualMachine,57,7.16,7.16
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/sapmon-rg-133913327cb44f/providers/Microsoft.Compute/virtualMachines/sapmon-vm-133913327cb44f,57,6.859999999999999,6.859999999999999
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/AHBTest/providers/Microsoft.Compute/virtualMachines/SQLAHBonVM,18,6.66,6.66
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/WIN-TEST/providers/Microsoft.Compute/disks/Windows-Test_OsDisk_1_8908aa0b37fe41d4861292d127e801e7,19,6.585860159999999,6.585860159999999
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/FireArrow/providers/Microsoft.Compute/virtualMachines/ramban,19,6.26,6.26
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/aksexportsrg/providers/Microsoft.Storage/storageAccounts/aksexportssa,840,6.1854146148572715,6.1854146148572715
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/Test_RG/providers/Microsoft.Storage/storageAccounts/teststoragekoavula,630,6.177952082,6.177952082
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/TreyNetwork/providers/Microsoft.Storage/storageAccounts/storshrew,906,6.064487334554371,6.064487334554371
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/MinorEnigma/providers/Microsoft.Storage/storageAccounts/minorenigma,615,6.0406324548,6.0406324548
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/Default-ActivityLogAlerts/providers/Microsoft.Storage/storageAccounts/defaultactivitylogale808,672,6.010513089,6.010513089
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/AnalyticsEngine/providers/Microsoft.Storage/storageAccounts/sqlvazrcgtstlsqjag,705,5.993870116369055,5.993870116369055
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/petsupply-rg/providers/Microsoft.Storage/storageAccounts/petsupplylogs,615,5.9917045313,5.9917045313
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/haven/providers/Microsoft.Storage/storageAccounts/havenfabric,558,5.9908618979999995,5.9908618979999995
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/Foothold/providers/Microsoft.Storage/storageAccounts/foothold9779,501,5.990067132,5.990067132
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/CLANCYTEST/providers/Microsoft.Compute/disks/ClancyVM1_OsDisk_1_bbab08329db04ee2ad28cc19e2948d01,57,5.9738112,5.9738112
+Resource,/subscriptions/586f1d47-9dd9-43d5-b196-6e28f8405ff8/resourcegroups/saturndemoa3cd/providers/microsoft.web/sites/saturndemo,39,5.811000087,5.811000087
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/AHBTest/providers/Microsoft.Compute/virtualMachines/sqlvmstandard,18,5.64,5.64
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/adamhourlyexporttest/providers/Microsoft.Compute/virtualMachines/SameerCATest,54,4.74,4.74
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourcegroups/clancytest/providers/microsoft.network/privateendpoints/clancytestsaendpoint,57,4.47,4.47
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourcegroups/clancytest/providers/microsoft.network/privateendpoints/clancytestsssprivateendpoint,57,4.47,4.47
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourcegroups/clancytest/providers/microsoft.network/privateendpoints/azurefilestesttcprivateendpoint,57,4.47,4.47
+Resource,/subscriptions/ed570627-0265-4620-bb42-bae06bcfa914/resourceGroups/DYNAMICDURANGO/providers/Microsoft.Compute/virtualMachines/dyndur-cap-prod-wus-001,22,4.4495005899999995,4.4495005899999995
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/SynthLab/providers/Microsoft.Storage/storageAccounts/synthlabdiag578,666,4.2897172226,4.2897172226
+Resource,/subscriptions/ed570627-0265-4620-bb42-bae06bcfa914/resourceGroups/MicroLab/providers/Microsoft.Storage/storageAccounts/microlabdiag629,148,4.2060215651999995,4.2060215651999995
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/ADAMHOURLYEXPORTTEST/providers/Microsoft.Compute/virtualMachines/SAMEERCATEST,54,4.2,4.2
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/COSTMANAGEMENT-REST-RG/providers/Microsoft.Compute/disks/MarketplaceBYOLTest2_OsDisk_1_8907aee9042745b785e8f4f98dad9e1f,19,3.9612335400000003,3.9612335400000003
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/EXAMPLE-DTL863876070002/providers/Microsoft.Compute/disks/micflan002,63,3.6590227,3.6590227
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/EXAMPLE-DTL808109929001/providers/Microsoft.Compute/disks/micflan001,57,3.65895936,3.65895936
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/CLANCYTEST/providers/Microsoft.Compute/disks/1200TestVM_OsDisk_1_87430710ea0546838cccfd81dcbbc097,57,3.65895936,3.65895936
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/DEFAULT-ACTIVITYLOGALERTS/providers/Microsoft.Compute/disks/treyvirtualMachine_OsDisk_1_30785ff10b444613811a0c8182f71ab6,57,3.6091775999999998,3.6091775999999998
+Resource,/subscriptions/ed570627-0265-4620-bb42-bae06bcfa914/resourcegroups/defaultresourcegroup/providers/microsoft.classicnetwork/ipv4vip/f7a678bb06f94516bdfcddac9871f1d2,19,3.584,3.584
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourcegroups/defaultresourcegroup/providers/microsoft.classicnetwork/ipv4vip/1f1ced89925b43509c6cf0b7717e818d,57,3.584,3.584
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/SynthLab/providers/Microsoft.RecoveryServices/vaults/SynthLabVault,114,3.57381555385484,3.57381555385484
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/AHBTEST/providers/Microsoft.Compute/virtualMachines/SQLVMSTANDARD,14,3.32,3.32
+Resource,/subscriptions/299611fd-f57d-4591-a2ce-b485ba0021cd/resourceGroups/CONTOSOCGITESTRG/providers/Microsoft.Compute/disks/cgivm1_OsDisk_1_1c3d3352d45f40e2ad8b9488a12f6f4e,19,3.2929300799999996,3.2929300799999996
+Resource,/subscriptions/73c0021f-a37d-433f-8baa-7450cb54eea6/resourceGroups/FISCALFUSION/providers/Microsoft.Compute/disks/FiscalFusion-3_OsDisk_1_10f99c3c2e9a470a8f9d305139390a21,19,3.2866934700000003,3.2866934700000003
+Resource,/subscriptions/73c0021f-a37d-433f-8baa-7450cb54eea6/resourceGroups/FISCALFUSION/providers/Microsoft.Compute/disks/FiscalFusion-2_OsDisk_1_7716b2fbde7b4b5595596dc900ba9c6b,19,3.2866934700000003,3.2866934700000003
+Resource,/subscriptions/018ff1c8-0bf8-4026-80e7-ce4a6f977f11/resourceGroups/BANDERSDOCSTEST_GROUP/providers/Microsoft.Compute/disks/bandersdocstest_disk1_cf3fdbfa1ab441bba6a3a9a0c2771849,19,3.2866934700000003,3.2866934700000003
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/SAPMON-RG-133913327CB44F/providers/Microsoft.Compute/disks/sapmon-osdisk-133913327cb44f,57,3.2866934700000003,3.2866934700000003
+Resource,/subscriptions/ed570627-0265-4620-bb42-bae06bcfa914/resourceGroups/MICROLAB/providers/Microsoft.Compute/disks/MicroAnalysisEngine_OsDisk_1_37f8c5a1894b4b3589c11fbc05d9cd29,19,3.27937344,3.27937344
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/FIREARROW/providers/Microsoft.Compute/disks/ramban_OsDisk_1_f6622e6580774923af8112b78f5d2b06,19,3.27937344,3.27937344
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/ADAMHOURLYEXPORTTEST/providers/Microsoft.Compute/disks/SameerCATest_disk1_56159b7433574daa8b3cca50017265b7,57,3.27937344,3.27937344
+Resource,/subscriptions/73c0021f-a37d-433f-8baa-7450cb54eea6/resourceGroups/FISCALFUSION/providers/Microsoft.Compute/disks/FiscalFusion-1_OsDisk_1_05f0dbecbc3646feae79eca939a13f94,19,3.27937344,3.27937344
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/AWSCONNECTOS/providers/Microsoft.Compute/disks/justinwb-test_OsDisk_1_4701e3600e6b4006ae69389fb69c699a,19,3.27937344,3.27937344
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/PREQUEL/providers/Microsoft.Compute/disks/plutolander_OsDisk_1_c68e8431de9746798028f0e6f4b87fd1,57,3.2720534100000003,3.2720534100000003
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/DYNDUR-PRICE-PROD-WUS-002_GROUP/providers/Microsoft.Compute/disks/dyndur-price-prod-wus-002_OsDisk_1_86c56c023d13466e9126b1a048a62638,57,3.2720534100000003,3.2720534100000003
+Resource,/subscriptions/ed570627-0265-4620-bb42-bae06bcfa914/resourceGroups/MicroLab/providers/Microsoft.RecoveryServices/vaults/MicroVault,38,3.174829480011407,3.174829480011407
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ZFinOps/providers/Microsoft.ContainerRegistry/registries/90c7fd4da0434a63b232b06086ef55a8,57,3.09798305491617,3.09798305491617
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/petsupply-rg/providers/Microsoft.ContainerRegistry/registries/petsupply,57,3.09798305491617,3.09798305491617
+Resource,/subscriptions/f3326bfd-5406-4136-a835-f64ccbfd9050/providers/Microsoft.Security/pricings/Arm,19,3.0843,3.0843
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/providers/Microsoft.Security/pricings/Arm,57,3.0843,3.0843
+Resource,/subscriptions/ed570627-0265-4620-bb42-bae06bcfa914/providers/Microsoft.Security/pricings/Arm,19,3.0774,3.0774
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/AZ2DEMOVM2_GROUP/providers/Microsoft.Compute/disks/AZ2DemoVM2_OsDisk_1_237a05dfe3524db3a420f02a834a4b57,19,2.9935728000000004,2.9935728000000004
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/TEST_AZURELIGHTHOUSE/providers/Microsoft.Compute/disks/linuxsqlvm_OsDisk_1_0a1b0f6816e043b2893b1d16f77982ee,57,2.9935728000000004,2.9935728000000004
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/CAPRES_TEST/providers/Microsoft.Compute/disks/AZ2DemoVM1_OsDisk_1_d8d4b800175e41448e025da75fbd2078,19,2.9935728000000004,2.9935728000000004
+Resource,/subscriptions/9EC51CFD-5CA7-4D76-8101-DD0A4ABC5674/resourceGroups/AnalyticsEngine/providers/Microsoft.Sql/servers/treyanalyticsengine/databases/Analytics,57,2.991916666666667,2.991916666666667
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/ACM-DEMO01/providers/Microsoft.Compute/disks/jupiterlander_disk1_9cc8ba8003fb4f0f94b22aef966aeaef,19,2.9869056,2.9869056
+Resource,/subscriptions/ed570627-0265-4620-bb42-bae06bcfa914/resourceGroups/PESKYPASSENGER/providers/Microsoft.Compute/disks/wvd_disk1_f38f9598408444fca2750c94c118c5de,19,2.9869056,2.9869056
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/ACM-DEMO01/providers/Microsoft.Compute/disks/venuslander_disk1_65e5acf423324b22bed06dd8077ec4e6,19,2.9869056,2.9869056
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ZFINOPS/providers/Microsoft.Compute/disks/spotveem_OsDisk_1_a6d14fcbad32462eacaf4c9537c9cf9a,57,2.9869056,2.9869056
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/CLANCYTEST/providers/Microsoft.Compute/disks/Datadisk,57,2.9869056,2.9869056
+Resource,/subscriptions/64E355D7-997C-491D-B0C1-8414DCCFCF42/resourceGroups/example-dtl-DTLWeb-128359/providers/Microsoft.Sql/servers/a7q-a7q5gy-db/databases/dbx3s35rfadd2ec,57,2.985208333333333,2.985208333333333
+Resource,/subscriptions/64E355D7-997C-491D-B0C1-8414DCCFCF42/resourceGroups/testakka-AkkaWeb-613139/providers/Microsoft.Sql/servers/tfs-tfs4sn-db/databases/dbjwzm4xubfvsje,57,2.985208333333333,2.985208333333333
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/CAPRES_TEST/providers/Microsoft.Compute/disks/AZ1DemoVM2_OsDisk_1_a54283b0695a49b0b2ee5731431e611e,19,2.9802384,2.9802384
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/CAPRES_TEST/providers/Microsoft.Compute/disks/AZ1-DemoVM1_OsDisk_1_ba4a8b928af0441f8b49d04f68bd52f9,19,2.9802384,2.9802384
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/CAPRES_TEST/providers/Microsoft.Compute/disks/AZ1DemoVM3_OsDisk_1_99c3516e9d0444da9dff72390bdd4b13,19,2.9802384,2.9802384
+Resource,/subscriptions/586f1d47-9dd9-43d5-b196-6e28f8405ff8/resourceGroups/CPX-FinOps-Hub/providers/Microsoft.Storage/storageAccounts/cpxhubxskyviencoxoa,55,2.9436926069999996,2.9436926069999996
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/formatica/providers/Microsoft.Storage/storageAccounts/formaticadiag319,98,2.792219076,2.792219076
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/FIREARROW/providers/Microsoft.Compute/virtualMachines/RAMBAN,11,2.6999999999999997,2.6999999999999997
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/MC_FL_PETSUPPLY-RG_PETSUPPLY-FLEET_EASTUS/providers/Microsoft.Compute/disks/aks-agentpool-263177aks-agentpool-2631779OS__1_99f6463e744b4e76825688e2b605e4b2,15,2.65558743,2.65558743
+Resource,/subscriptions/018ff1c8-0bf8-4026-80e7-ce4a6f977f11/resourceGroups/BANDERSDOCSTEST_GROUP/providers/Microsoft.Compute/virtualMachines/BANDERSDOCSTEST,20,2.62,2.62
+Resource,/subscriptions/64E355D7-997C-491D-B0C1-8414DCCFCF42/resourceGroups/ClancyTest/providers/Microsoft.DBforMySQL/servers/kayotest,21,2.334005376344087,2.334005376344087
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/AHBTEST/providers/Microsoft.Compute/virtualMachines/SQLAHBONVM,10,2.3,2.3
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourcegroups/capres_test/providers/microsoft.network/publicipaddresses/az1demovm2-ip,19,2.2399999999999998,2.2399999999999998
+Resource,/subscriptions/299611fd-f57d-4591-a2ce-b485ba0021cd/resourcegroups/contosocgitestrg/providers/microsoft.network/publicipaddresses/cgivm1-ip,19,2.2399999999999998,2.2399999999999998
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/mc_petsupply-rg_petsupply-2_westus/providers/microsoft.network/publicipaddresses/kubernetes-a573ac4159d0c4943989f716eec57701,57,2.2399999999999998,2.2399999999999998
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourcegroups/capres_test/providers/microsoft.network/publicipaddresses/az2demovm1-ip,19,2.2399999999999998,2.2399999999999998
+Resource,/subscriptions/018ff1c8-0bf8-4026-80e7-ce4a6f977f11/resourcegroups/bandersdocstest_group/providers/microsoft.network/publicipaddresses/bandersdocstest-ip,19,2.2399999999999998,2.2399999999999998
+Resource,/subscriptions/ed570627-0265-4620-bb42-bae06bcfa914/resourcegroups/dynamicdurango/providers/microsoft.network/publicipaddresses/dyndur-cap-prod-wus-001-ip,19,2.2399999999999998,2.2399999999999998
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/mc_petsupply-rg_petsupply-2_westus/providers/microsoft.network/publicipaddresses/kubernetes-a081ab9124bd24525ab32602055dc65b,57,2.2399999999999998,2.2399999999999998
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourcegroups/zfinops/providers/microsoft.network/publicipaddresses/spotveem-ip,57,2.2399999999999998,2.2399999999999998
+Resource,/subscriptions/73c0021f-a37d-433f-8baa-7450cb54eea6/resourcegroups/celticqueen/providers/microsoft.network/publicipaddresses/arcticip2,19,2.2399999999999998,2.2399999999999998
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourcegroups/capres_test/providers/microsoft.network/publicipaddresses/az1demovm3-ip,19,2.2399999999999998,2.2399999999999998
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/mc_petsupply-rg_petsupply-2_westus/providers/microsoft.network/publicipaddresses/c40d9ff5-d4ff-438d-8b52-ebd4b72c3a33,57,2.2399999999999998,2.2399999999999998
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourcegroups/capres_test/providers/microsoft.network/publicipaddresses/az1-demovm1-ip,19,2.2399999999999998,2.2399999999999998
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourcegroups/az2demovm2_group/providers/microsoft.network/publicipaddresses/az2demovm2-ip,19,2.2399999999999998,2.2399999999999998
+Resource,/subscriptions/73c0021f-a37d-433f-8baa-7450cb54eea6/resourcegroups/fiscalfusion/providers/microsoft.network/publicipaddresses/fiscalfusion-1-ip,19,2.235,2.235
+Resource,/subscriptions/73c0021f-a37d-433f-8baa-7450cb54eea6/resourcegroups/leap/providers/microsoft.network/publicipaddresses/leapscaleset-ip,19,2.235,2.235
+Resource,/subscriptions/73c0021f-a37d-433f-8baa-7450cb54eea6/resourcegroups/fiscalfusion/providers/microsoft.network/publicipaddresses/fiscalfusion-3-ip,19,2.235,2.235
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourcegroups/dyndur-price-prod-wus-002_group/providers/microsoft.network/publicipaddresses/dyndur-price-prod-wus-002-ip,57,2.235,2.235
+Resource,/subscriptions/73c0021f-a37d-433f-8baa-7450cb54eea6/resourcegroups/fiscalfusion/providers/microsoft.network/publicipaddresses/fiscalfusion-2-ip,19,2.235,2.235
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/mc_rg_name_cluster_name_centralus/providers/microsoft.network/publicipaddresses/10b28abb-ea42-4475-b647-6b6480bd39ad,57,2.23,2.23
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/gammaray/providers/microsoft.network/publicipaddresses/raygunpip,57,2.23,2.23
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/mc_analyticsengine_analyticsengine_eastus/providers/microsoft.network/publicipaddresses/c63be8cb-a601-4ff3-bcdc-429394ce58d3,57,2.225,2.225
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/mc_akstestingrg_eatestcluster3_eastus/providers/microsoft.network/publicipaddresses/kubernetes-a3ddf41d8a51d448393da6d60574b9ae,57,2.225,2.225
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/mc_aksccmextensibilitypoc_test-cluster-1_eastus/providers/microsoft.network/publicipaddresses/kubernetes-a7a8b7206c31642f6878a1f81646d0f6,57,2.225,2.225
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/mc_aksccmextensibilitypoc_test-cluster-1_eastus/providers/microsoft.network/publicipaddresses/kubernetes-a137d8769e1a44119ab3df2d5533d187,57,2.225,2.225
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/mc_aksccmextensibilitypoc_test-cluster-1_eastus/providers/microsoft.network/publicipaddresses/kubernetes-a17c5cdffc3e040b1b3968bca8858faa,57,2.225,2.225
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/mc_aksccmextensibilitypoc_test-cluster-1_eastus/providers/microsoft.network/publicipaddresses/kubernetes-a95a178c1d21c49dda416cf73a408865,57,2.225,2.225
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/mc_aksccmextensibilitypoc_test-cluster-2_eastus/providers/microsoft.network/publicipaddresses/kubernetes-a5d8f4fdff5924a1fb229524fb52f0c1,57,2.225,2.225
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/mc_aksccmextensibilitypoc_test-cluster-2_eastus/providers/microsoft.network/publicipaddresses/kubernetes-a1146d860bfb849eb987f830ccbdb870,57,2.225,2.225
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/mc_aksccmextensibilitypoc_test-cluster-2_eastus/providers/microsoft.network/publicipaddresses/60db8bea-92e4-47fe-b5c4-c3e66a50720b,57,2.225,2.225
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/mc_aksccmextensibilitypoc_test-cluster-1_eastus/providers/microsoft.network/publicipaddresses/dd5733d8-34fe-49bb-9df4-291998179ee7,57,2.225,2.225
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/adamhourlyexporttest/providers/microsoft.network/publicipaddresses/sameercatest-ip,57,2.225,2.225
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/mc_petsupply-rg_petsupply-1_eastus/providers/microsoft.network/publicipaddresses/42c31adb-a44c-404a-a6d5-67a2373d29ce,57,2.225,2.225
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/mc_petsupply-rg_petsupply-1_eastus/providers/microsoft.network/publicipaddresses/kubernetes-aee1d3f71e6e54d899a276b8aff46c25,57,2.225,2.225
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/mc_petsupply-rg_petsupply-1_eastus/providers/microsoft.network/publicipaddresses/kubernetes-a481b4c65e1fd478caf93ba52d583516,57,2.225,2.225
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/mc_petsupply-rg_petsupply-1_eastus/providers/microsoft.network/publicipaddresses/kubernetes-aff071052c1a44a09bcf54cbcb889682,57,2.225,2.225
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/mc_analyticsengine_analyticsengine_eastus/providers/microsoft.compute/virtualmachinescalesets/aks-secretagent-37798712-vmss/virtualmachines/2/networkinterfaces/aks-secretagent-37798712-vmss/ipconfigurations/ipconfig1/publicipaddresses/pub1,57,2.225,2.225
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/mc_analyticsengine_analyticsengine_eastus/providers/microsoft.network/publicipaddresses/ingress-appgateway-appgwpip,57,2.225,2.225
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/mc_fl_petsupply-rg_petsupply-fleet_eastus/providers/microsoft.network/publicipaddresses/53b2f65b-edad-4d32-93bb-6f93272e1038,57,2.225,2.225
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/mc_aksccmextensibilitypoc_test-cluster-2_eastus/providers/microsoft.network/publicipaddresses/kubernetes-abaddf1723ba04b278318e17976c7b22,57,2.225,2.225
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/mc_akstestingrg_eatestcluster3_eastus/providers/microsoft.network/publicipaddresses/kubernetes-a590efc86fbe94758849907e370cd06b,57,2.225,2.225
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/mc_analyticsengine_analyticsengine_eastus/providers/microsoft.compute/virtualmachinescalesets/aks-secretagent-37798712-vmss/virtualmachines/1/networkinterfaces/aks-secretagent-37798712-vmss/ipconfigurations/ipconfig1/publicipaddresses/pub1,57,2.225,2.225
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/mc_analyticsengine_analyticsengine_eastus/providers/microsoft.compute/virtualmachinescalesets/aks-secretagent-37798712-vmss/virtualmachines/0/networkinterfaces/aks-secretagent-37798712-vmss/ipconfigurations/ipconfig1/publicipaddresses/pub1,57,2.225,2.225
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/mc_aksccmextensibilitypoc_test-cluster-2_eastus/providers/microsoft.network/publicipaddresses/kubernetes-aff365d3c31e3457485c1e75cb47d0ec,57,2.225,2.225
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/mc_aksccmextensibilitypoc_test-cluster-2_eastus/providers/microsoft.network/publicipaddresses/kubernetes-abaffa0c53f2340bfae5dc1b1260084e,57,2.225,2.225
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/mc_akstestingrg_eatestcluster3_eastus/providers/microsoft.network/publicipaddresses/d3481e58-a0d1-44d6-ae3a-e31696fb8f63,57,2.225,2.225
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/SAPMON-RG-133913327CB44F/providers/Microsoft.Compute/virtualMachines/SAPMON-VM-133913327CB44F,27,2.08,2.08
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ADAMHOURLYEXPORTTEST/providers/Microsoft.Compute/disks/test_OsDisk_1_57853f803e974668aa9b5c79a79f4565,57,2.0534976,2.0534976
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/AWSCONNECTOS/providers/Microsoft.Compute/virtualMachines/JUSTINWB-TEST,9,1.88,1.88
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/AZ2DEMOVM2_GROUP/providers/Microsoft.Compute/virtualMachines/AZ2DemoVM2,24,0.0,1.8095782245
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ClancyTest/providers/Microsoft.RecoveryServices/vaults/ClancyTestRSV,57,1.802419354838205,1.802419354838205
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourcegroups/awsconnectos/providers/microsoft.network/publicipaddresses/justinwb-test-ip,19,1.796,1.796
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourcegroups/ahbtest/providers/microsoft.network/publicipaddresses/sqlahbonvm-ip,19,1.796,1.796
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourcegroups/ahbtest/providers/microsoft.network/publicipaddresses/sqlvmstandard-ip,19,1.796,1.796
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourcegroups/mar-ccm/providers/microsoft.network/publicipaddresses/mar-ccm-vm01-ip,19,1.792,1.792
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourcegroups/clancytest/providers/microsoft.network/publicipaddresses/clancytest-vnet-2-gw-publicip,57,1.792,1.792
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourcegroups/firearrow/providers/microsoft.network/publicipaddresses/ramban-ip,19,1.792,1.792
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourcegroups/acm-demo01/providers/microsoft.network/publicipaddresses/jupiterlander-ip,19,1.792,1.792
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/prequel/providers/microsoft.network/publicipaddresses/plutolander-ip,57,1.792,1.792
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourcegroups/acm-demo01/providers/microsoft.network/publicipaddresses/venuslander-ip,19,1.792,1.792
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/default-activitylogalerts/providers/microsoft.network/publicipaddresses/treyvirtualmachine-ip,57,1.788,1.788
+Resource,/subscriptions/73c0021f-a37d-433f-8baa-7450cb54eea6/resourcegroups/celticqueen/providers/microsoft.network/publicipaddresses/arcticip,19,1.788,1.788
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/DEFAULT-ACTIVITYLOGALERTS/providers/Microsoft.Compute/virtualMachines/TREYVIRTUALMACHINE,24,1.78,1.78
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/AZ2DEMOVM2_GROUP/providers/Microsoft.Compute/virtualMachines/AZ2DEMOVM2,7,1.74,1.74
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/CAPRES_TEST/providers/Microsoft.Compute/virtualMachines/AZ2DEMOVM1,7,1.74,1.74
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/AdamHourlyExportTest/providers/Microsoft.Storage/storageAccounts/adamhourlyexporttest964,561,1.6988394564,1.6988394564
+Resource,/subscriptions/73c0021f-a37d-433f-8baa-7450cb54eea6/resourceGroups/Gekko/providers/Microsoft.Storage/storageAccounts/gekkodiag236,185,1.670599702,1.670599702
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourcegroups/win-test/providers/microsoft.network/publicipaddresses/windows-test-ip,19,1.6128,1.6128
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/ACM-DEMO01/providers/Microsoft.Compute/virtualMachines/VENUSLANDER,8,1.6,1.6
+Resource,/subscriptions/73c0021f-a37d-433f-8baa-7450cb54eea6/resourceGroups/FISCALFUSION/providers/Microsoft.Compute/virtualMachines/FISCALFUSION-2,8,1.56,1.56
+Resource,/subscriptions/73c0021f-a37d-433f-8baa-7450cb54eea6/resourceGroups/FISCALFUSION/providers/Microsoft.Compute/virtualMachines/FISCALFUSION-3,8,1.56,1.56
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/providers/Microsoft.Security/pricings/Arm,57,1.527448,1.527448
+Resource,/SUBSCRIPTIONS/64E355D7-997C-491D-B0C1-8414DCCFCF42/RESOURCEGROUPS/FTK-MICFLAN-DARKSLATE2/PROVIDERS/MICROSOFT.DATAFACTORY/FACTORIES/FTK-MICFLAN-DARKSLATE2-ENGINE-5PD7GDO37OOZC/PIPELINES/MSEXPORTS_ETL_INGESTION,171,1.501499999999997,1.501499999999997
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/PREQUEL/providers/Microsoft.Compute/virtualMachines/PLUTOLANDER,21,1.44,1.44
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/fo-0824-3/providers/Microsoft.Storage/storageAccounts/fo08243store,228,1.202327008,1.202327008
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/CAPRES_TEST/providers/Microsoft.Compute/virtualMachines/AZ1-DemoVM1,21,0.0,1.17279191142
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/AdamHourlyExportTest/providers/Microsoft.Storage/storageAccounts/adamhourlyexport,618,1.1690331628000001,1.1690331628000001
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/ACM-DEMO01/providers/Microsoft.Compute/virtualMachines/JUPITERLANDER,6,1.08,1.08
+Resource,/subscriptions/ed570627-0265-4620-bb42-bae06bcfa914/resourceGroups/DYNAMICDURANGO/providers/Microsoft.Compute/disks/dyndur-cap-prod-wus-001_OsDisk_1_61653a6a1d3a4852bb426902e8b917ff,38,1.06867536,1.06867536
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/msanand-rg/providers/Microsoft.Storage/storageAccounts/msanandcloudshellstor,615,1.0578452494000001,1.0578452494000001
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/AHBTest/providers/Microsoft.Sql/managedInstances/ahbfoo,3,1.038623655913978,1.038623655913978
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/MAR-CCM/providers/Microsoft.Compute/disks/mar-ccm-vm01_OsDisk_1_d0beead4b6ff4b4088a687701d355d61,38,1.02750821,1.02750821
+Resource,/subscriptions/73c0021f-a37d-433f-8baa-7450cb54eea6/resourceGroups/FISCALFUSION/providers/Microsoft.Compute/virtualMachines/FISCALFUSION-1,6,0.98,0.98
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/mar-ccm/providers/Microsoft.Storage/storageAccounts/marccmdiag978,136,0.9556787880000001,0.9556787880000001
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/MAR-CCM/providers/Microsoft.Compute/virtualMachines/MAR-CCM-VM01,4,0.9,0.9
+Resource,/subscriptions/73c0021f-a37d-433f-8baa-7450cb54eea6/providers/Microsoft.Security/pricings/Arm,19,0.859572,0.859572
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/CAPRES_TEST/providers/Microsoft.Compute/virtualMachines/AZ1DEMOVM2,4,0.76,0.76
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/CAPRES_TEST/providers/Microsoft.Compute/virtualMachines/AZ1-DEMOVM1,4,0.76,0.76
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/justinwbtest/providers/Microsoft.Storage/storageAccounts/justinwbtest,117,0.7213996056,0.7213996056
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-micflan-darkslate2/providers/Microsoft.Storage/storageAccounts/ftkmicfland5pd7gdo37oozc,804,0.711452314,0.711452314
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/MC_AKSTESTINGRG_EATESTCLUSTER3_EASTUS/providers/Microsoft.Compute/disks/pvc-b2f0f88d-d650-44a1-9ac8-55114ae162bf,114,0.498464,0.498464
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/MC_AKSCCMEXTENSIBILITYPOC_TEST-CLUSTER-1_EASTUS/providers/Microsoft.Compute/disks/pvc-7f9b8b13-bb81-4ace-9314-5569cda3e36b,114,0.49669240000000003,0.49669240000000003
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/MC_AKSCCMEXTENSIBILITYPOC_TEST-CLUSTER-2_EASTUS/providers/Microsoft.Compute/disks/pvc-01f51d74-b183-4fef-8b01-79d0cc281d58,114,0.481792,0.481792
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/MC_AKSCCMEXTENSIBILITYPOC_TEST-CLUSTER-1_EASTUS/providers/Microsoft.Compute/disks/pvc-f6e434a5-d2fc-4861-8091-b6fc35271fcd,114,0.47119160000000004,0.47119160000000004
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/MC_AKSCCMEXTENSIBILITYPOC_TEST-CLUSTER-1_EASTUS/providers/Microsoft.Compute/disks/pvc-ce11a08b-fe88-42df-8b88-5151819181d9,114,0.4695732,0.4695732
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/MC_AKSCCMEXTENSIBILITYPOC_TEST-CLUSTER-1_EASTUS/providers/Microsoft.Compute/disks/pvc-7450b2e3-1034-4ebe-9577-dbbe68cabc4e,114,0.4606696,0.4606696
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/MC_AKSCCMEXTENSIBILITYPOC_TEST-CLUSTER-2_EASTUS/providers/Microsoft.Compute/disks/pvc-eed6b366-8a47-4a31-a5d6-ec419c650481,114,0.4594108,0.4594108
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/CostManagementExports/providers/Microsoft.Storage/storageAccounts/azurecostdata,118,0.4491947016,0.4491947016
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/MC_AKSCCMEXTENSIBILITYPOC_TEST-CLUSTER-1_EASTUS/providers/Microsoft.Compute/disks/pvc-c6c6bfac-699d-4211-bd08-f22e63930694,114,0.4478994,0.4478994
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/CAPRES_TEST/providers/Microsoft.Compute/virtualMachines/AZ1DEMOVM3,3,0.42,0.42
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/CAPRES_TEST/providers/Microsoft.Compute/virtualMachines/AZ1DemoVM2,17,0.0,0.41348993204
+Resource,/SUBSCRIPTIONS/1CAAA5A3-2B66-438E-8AB4-BCE37D518C5D/RESOURCEGROUPS/COSTMANAGEMENTEXPORTS/PROVIDERS/MICROSOFT.LOGIC/WORKFLOWS/COSTDEMO,54,0.397788074415918,0.397788074415918
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/MC_PETSUPPLY-RG_PETSUPPLY-1_EASTUS/providers/Microsoft.Compute/disks/pvc-4ad8f6e7-0826-4bb2-b6f5-113fcc159047,57,0.3733632,0.3733632
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/MC_PETSUPPLY-RG_PETSUPPLY-2_WESTUS/providers/Microsoft.Compute/disks/pvc-fcd7d3c2-c578-407d-8fe5-3eccff23f9c9,57,0.3733632,0.3733632
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/MC_AKSCCMEXTENSIBILITYPOC_TEST-CLUSTER-1_EASTUS/providers/Microsoft.Compute/disks/pvc-a630dee8-f1f7-4016-82c8-62945aadf278,57,0.3725298,0.3725298
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/MC_AKSCCMEXTENSIBILITYPOC_TEST-CLUSTER-1_EASTUS/providers/Microsoft.Compute/disks/pvc-9fc66894-7125-4395-9a89-71d44b37c063,57,0.3725298,0.3725298
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/MC_AKSCCMEXTENSIBILITYPOC_TEST-CLUSTER-2_EASTUS/providers/Microsoft.Compute/disks/pvc-77aba409-1c0d-4e98-bd4d-28dfeda1f22a,57,0.3725298,0.3725298
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ClassicLab/providers/Microsoft.ClassicStorage/storageAccounts/classiclab1980,171,0.31265877599999997,0.31265877599999997
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/petsupply-rg/providers/Microsoft.Network/dnsZones/demo.sabbour.me,141,0.302273268817213,0.302273268817213
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/MC_FL_PETSUPPLY-RG_PETSUPPLY-FLEET_EASTUS/providers/Microsoft.Compute/disks/aks-agentpool-263177aks-agentpool-2631779OS__1_2e9745ed70ac47dc9a1ee09f0245ac0d,3,0.30114909,0.30114909
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/clancytest/providers/Microsoft.Network/privateDnsZones/privatelink.file.core.windows.net,57,0.301075268817213,0.301075268817213
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/test_azurelighthouse/providers/Microsoft.Network/privateDnsZones/privatelink.afs.azure.net,57,0.30040322580646,0.30040322580646
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/test_azurelighthouse/providers/Microsoft.Network/privateDnsZones/privatelink.file.core.windows.net,57,0.30040322580646,0.30040322580646
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/MC_AKSCCMEXTENSIBILITYPOC_TEST-CLUSTER-1_EASTUS/providers/Microsoft.Compute/disks/pvc-7af80795-f06b-4cfb-b12a-a1947513a8ae,114,0.23045580000000002,0.23045580000000002
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/MC_AKSCCMEXTENSIBILITYPOC_TEST-CLUSTER-2_EASTUS/providers/Microsoft.Compute/disks/pvc-c826ffdf-000f-46de-bbec-0f2729045af8,114,0.2278619999999999,0.2278619999999999
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/MC_AKSCCMEXTENSIBILITYPOC_TEST-CLUSTER-2_EASTUS/providers/Microsoft.Compute/disks/pvc-a572a659-e548-4103-98ca-6e2a26e67b47,114,0.2278617999999998,0.2278617999999998
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/MC_AKSCCMEXTENSIBILITYPOC_TEST-CLUSTER-2_EASTUS/providers/Microsoft.Compute/disks/pvc-6d7a8d8a-289b-4697-a8b4-6201c4052f62,114,0.2278608,0.2278608
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/MC_AKSCCMEXTENSIBILITYPOC_TEST-CLUSTER-2_EASTUS/providers/Microsoft.Compute/disks/pvc-25dc6fb0-4e9b-41bc-adb5-8f4c2c3efd53,114,0.2273848,0.2273848
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/MC_AKSCCMEXTENSIBILITYPOC_TEST-CLUSTER-2_EASTUS/providers/Microsoft.Compute/disks/pvc-002601c8-2eda-41de-b7fc-2aecc222594b,114,0.2273838,0.2273838
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/MC_AKSCCMEXTENSIBILITYPOC_TEST-CLUSTER-1_EASTUS/providers/Microsoft.Compute/disks/pvc-64fa73d6-cfeb-4623-bec6-1bbbda981493,114,0.22737680000000002,0.22737680000000002
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/MC_AKSCCMEXTENSIBILITYPOC_TEST-CLUSTER-1_EASTUS/providers/Microsoft.Compute/disks/pvc-27108635-d1e2-4104-9375-441123e51fa2,114,0.22737380000000001,0.22737380000000001
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/MC_AKSCCMEXTENSIBILITYPOC_TEST-CLUSTER-1_EASTUS/providers/Microsoft.Compute/disks/pvc-84a230c3-3ea4-43f5-9b38-c5f3c2a6d946,114,0.22737300000000002,0.22737300000000002
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/MC_AKSCCMEXTENSIBILITYPOC_TEST-CLUSTER-1_EASTUS/providers/Microsoft.Compute/disks/pvc-cf675ad5-5a17-46cb-a1db-6e70262fab34,114,0.2273728,0.2273728
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/MC_AKSCCMEXTENSIBILITYPOC_TEST-CLUSTER-1_EASTUS/providers/Microsoft.Compute/disks/pvc-c00c4012-9e69-4e57-9925-6c3d6a7f7c8a,114,0.22737220000000002,0.22737220000000002
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/MC_AKSCCMEXTENSIBILITYPOC_TEST-CLUSTER-2_EASTUS/providers/Microsoft.Compute/disks/pvc-4c7d9f2b-3c08-4167-a8f7-1c9c63a760da,114,0.22723590000000002,0.22723590000000002
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/mynewresourcegroup/providers/Microsoft.Storage/storageAccounts/mynewresourcegroup424,136,0.216000315,0.216000315
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/CAPRES_TEST/providers/Microsoft.Compute/virtualMachines/AZ1DemoVM3,15,0.0,0.20275993203999998
+Resource,/subscriptions/c9965926-e1b7-4bb1-87f0-f0f62ccb9ebb/resourceGroups/Haven/providers/Microsoft.Storage/storageAccounts/havenexports,112,0.19276459799999998,0.19276459799999998
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ClancyTest/providers/Microsoft.Storage/storageAccounts/clistorageterm,501,0.188424648,0.188424648
+Resource,/subscriptions/73c0021f-a37d-433f-8baa-7450cb54eea6/resourceGroups/cloud-shell-storage-westus/providers/Microsoft.Storage/storageAccounts/cs41003200082685d93,165,0.18775719200000002,0.18775719200000002
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/AHBTest/providers/Microsoft.Storage/storageAccounts/psstorage1003,117,0.18743116,0.18743116
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/MC_AKSCCMEXTENSIBILITYPOC_TEST-CLUSTER-1_EASTUS/providers/Microsoft.Compute/disks/pvc-9f7ef2ec-0267-4340-8d30-d449435e7f62,57,0.18709830000000002,0.18709830000000002
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/cloud-shell-storage-westus/providers/Microsoft.Storage/storageAccounts/cs4100320002e3581eb,117,0.187014744,0.187014744
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/MC_AKSCCMEXTENSIBILITYPOC_TEST-CLUSTER-1_EASTUS/providers/Microsoft.Compute/disks/pvc-62d01442-990f-4d09-b03d-060d4e8b86b1,57,0.1866816,0.1866816
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/MC_AKSCCMEXTENSIBILITYPOC_TEST-CLUSTER-2_EASTUS/providers/Microsoft.Compute/disks/pvc-f6425347-125b-4cc4-9dfc-dc0809e48068,57,0.1866816,0.1866816
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/cloud-shell-storage-southcentralus/providers/Microsoft.Storage/storageAccounts/cs71caaa5a32b66x438ex8ab,120,0.186500763,0.186500763
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/MC_AKSCCMEXTENSIBILITYPOC_TEST-CLUSTER-2_EASTUS/providers/Microsoft.Compute/disks/pvc-3467cf69-b810-4ae5-aa6b-1b65977e4831,57,0.1862649,0.1862649
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/mc_analyticsengine_analyticsengine_eastus/providers/microsoft.compute/virtualmachinescalesets/aks-agentpool-42850074-vmss,516,0.181793974905277,0.181793974905277
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/acm-demo01/providers/Microsoft.Storage/storageAccounts/acmdemo01diag,136,0.1642268052,0.1642268052
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/JJExportTest/providers/Microsoft.Storage/storageAccounts/jjteststorage27jul,294,0.16255500039999998,0.16255500039999998
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/petsupply-rg/providers/Microsoft.KeyVault/vaults/petsupply,57,0.15232,0.15232
+Resource,/subscriptions/ed570627-0265-4620-bb42-bae06bcfa914/resourceGroups/ftk-micflan-TemplateDeployment/providers/Microsoft.KeyVault/vaults/finopshub-ggecwj5veqe5s,19,0.15164,0.15164
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/CostManagementExports/providers/Microsoft.Storage/storageAccounts/costmanagementexports,196,0.147078965,0.147078965
+Resource,/SUBSCRIPTIONS/64E355D7-997C-491D-B0C1-8414DCCFCF42/RESOURCEGROUPS/FINOPSHUBSHACK/PROVIDERS/MICROSOFT.SYNAPSE/WORKSPACES/FINOPSHUBS-SYNPASE,114,0.143545833333331,0.143545833333331
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/mar-ccm/providers/Microsoft.Storage/storageAccounts/marccmdisks524,136,0.126232335,0.126232335
+Resource,/subscriptions/73c0021f-a37d-433f-8baa-7450cb54eea6/resourceGroups/CelticQueen/providers/Microsoft.Storage/storageAccounts/ticketml5717045975,186,0.1261583072,0.1261583072
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/JJExportTest/providers/Microsoft.Storage/storageAccounts/jjtestexportstorageamrtz,486,0.1194213723,0.1194213723
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/AdamHourlyExportTest/providers/Microsoft.Storage/storageAccounts/adamhourlyexporttestdiag,453,0.1044735569,0.1044735569
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/DevOps/providers/Microsoft.Storage/storageAccounts/eaexportssa1,684,0.0999445412,0.0999445412
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/mc_analyticsengine_analyticsengine_eastus/providers/microsoft.compute/virtualmachinescalesets/aks-secretagent-37798712-vmss,513,0.098900851737703,0.098900851737703
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ClancyTest/providers/Microsoft.Storage/storageAccounts/clancyteststorageaccount,558,0.095393745,0.095393745
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/mtdben/providers/Microsoft.Storage/storageAccounts/mtdben,504,0.0876579484,0.0876579484
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/mc_rg_name_cluster_name_centralus/providers/microsoft.compute/virtualmachinescalesets/aks-agentpool-41981281-vmss,171,0.086755372099579,0.086755372099579
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/DevTestLab/providers/Microsoft.Storage/storageAccounts/zmltestplaygro9850617263,618,0.084312798,0.084312798
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/default-activitylogalerts/providers/microsoft.compute/virtualmachines/treyvirtualmachine,168,0.0743242426216589,0.0743242426216589
+Resource,/subscriptions/586f1d47-9dd9-43d5-b196-6e28f8405ff8/resourceGroups/BillingData/providers/Microsoft.Storage/storageAccounts/treybilling,90,0.0726698262,0.0726698262
+Resource,/subscriptions/586f1d47-9dd9-43d5-b196-6e28f8405ff8/providers/Microsoft.Security/pricings/Arm,19,0.070076,0.070076
+Resource,/SUBSCRIPTIONS/64E355D7-997C-491D-B0C1-8414DCCFCF42/RESOURCEGROUPS/FTK-MICFLAN-DARKSLATE2/PROVIDERS/MICROSOFT.DATAFACTORY/FACTORIES/FTK-MICFLAN-DARKSLATE2-ENGINE-5PD7GDO37OOZC/PIPELINES/CONFIG_EXPORTDATA,114,0.06825,0.06825
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/default-storage-brazilsouth/providers/Microsoft.ClassicStorage/storageAccounts/storsimplez952bqh8z8,95,0.063988038,0.063988038
+Resource,/SUBSCRIPTIONS/64E355D7-997C-491D-B0C1-8414DCCFCF42/RESOURCEGROUPS/FTK-MICFLAN-DARKSLATE2/PROVIDERS/MICROSOFT.DATAFACTORY/FACTORIES/FTK-MICFLAN-DARKSLATE2-ENGINE-5PD7GDO37OOZC/PIPELINES/MSEXPORTS_EXECUTEETL,57,0.049,0.049
+Resource,/SUBSCRIPTIONS/64E355D7-997C-491D-B0C1-8414DCCFCF42/RESOURCEGROUPS/FTK-MICFLAN-DARKSLATE2/PROVIDERS/MICROSOFT.DATAFACTORY/FACTORIES/FTK-MICFLAN-DARKSLATE2-ENGINE-5PD7GDO37OOZC/TRIGGERS/MSEXPORTS_FILEADDED,57,0.049,0.049
+Resource,/subscriptions/73c0021f-a37d-433f-8baa-7450cb54eea6/resourceGroups/SampleExports/providers/Microsoft.Storage/storageAccounts/sampleexports,184,0.0485112974,0.0485112974
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/saar-test/providers/Microsoft.Storage/storageAccounts/saartest,174,0.0440573118,0.0440573118
+Resource,/subscriptions/f3326bfd-5406-4136-a835-f64ccbfd9050/resourceGroups/MSDigital-hub/providers/Microsoft.KeyVault/vaults/msdigital-lnaan4tpv6uhe,6,0.04352,0.04352
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/0075c0c157074b2898c36cba,522,0.042052428999999995,0.042052428999999995
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/JJExportTest/providers/Microsoft.Storage/storageAccounts/jjtestexportstorage,528,0.0399389838,0.0399389838
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/CapRes_Test/providers/Microsoft.Compute/capacityReservationGroups/OnDemadCapRes_Test_USSouthCentralZonal/capacityReservations/CR_Dv3_AZ2,4,0.0,0.033542739897999996
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourcegroups/acm-demo01/providers/microsoft.compute/virtualmachines/jupiterlander,49,0.031731725449677,0.031731725449677
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/mmohammad-test/providers/Microsoft.Storage/storageAccounts/mmohammadexport,117,0.0316435557,0.0316435557
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourcegroups/mar-ccm/providers/microsoft.compute/virtualmachines/mar-ccm-vm01,54,0.029359587904069,0.029359587904069
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourcegroups/capres_test/providers/microsoft.compute/virtualmachines/az1demovm2,48,0.024440759224815,0.024440759224815
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourcegroups/az2demovm2_group/providers/microsoft.compute/virtualmachines/az2demovm2,51,0.023755692801443,0.023755692801443
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/adamhourlyexporttest/providers/microsoft.compute/virtualmachines/sameercatest,147,0.023397212157027,0.023397212157027
+Resource,/subscriptions/710625ca-2ae6-40da-90b9-2aa1eedd32d1/providers/Microsoft.Security/pricings/Arm,19,0.021240000000000002,0.021240000000000002
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/prequel/providers/microsoft.compute/virtualmachines/plutolander,138,0.021090257208793,0.021090257208793
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/FireArrow/providers/Microsoft.Storage/storageAccounts/firearrowdiag,136,0.020485259999999998,0.020485259999999998
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/AWSConnectos/providers/Microsoft.Storage/storageAccounts/onnectosdiag,136,0.020381328,0.020381328
+Resource,/subscriptions/ed570627-0265-4620-bb42-bae06bcfa914/resourcegroups/defaultresourcegroup-wus/providers/microsoft.operationalinsights/workspaces/defaultworkspace-ed570627-0265-4620-bb42-bae06bcfa914-wus,19,0.02007433376,0.02007433376
+Resource,/subscriptions/ed570627-0265-4620-bb42-bae06bcfa914/resourceGroups/PeskyPassenger/providers/Microsoft.Storage/storageAccounts/peskypassengerdiag,131,0.019821697200000002,0.019821697200000002
+Resource,/subscriptions/73c0021f-a37d-433f-8baa-7450cb54eea6/resourceGroups/Exportsv2PBI/providers/Microsoft.Storage/storageAccounts/exportsv2pbi,205,0.0193555152,0.0193555152
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourcegroups/firearrow/providers/microsoft.compute/virtualmachines/ramban,47,0.019227792846037,0.019227792846037
+Resource,/SUBSCRIPTIONS/64E355D7-997C-491D-B0C1-8414DCCFCF42/RESOURCEGROUPS/FTK-MICFLAN-DARKSLATE2/PROVIDERS/MICROSOFT.DATAFACTORY/FACTORIES/FTK-MICFLAN-DARKSLATE2-ENGINE-5PD7GDO37OOZC/TRIGGERS/CONFIG_DAILYSCHEDULE,57,0.019,0.019
+Resource,/subscriptions/018ff1c8-0bf8-4026-80e7-ce4a6f977f11/resourcegroups/bandersdocstest_group/providers/microsoft.compute/virtualmachines/bandersdocstest,57,0.0176249451590689,0.0176249451590689
+Resource,/subscriptions/018ff1c8-0bf8-4026-80e7-ce4a6f977f11/providers/Microsoft.Security/pricings/Arm,19,0.01728,0.01728
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourcegroups/capres_test/providers/microsoft.compute/virtualmachines/az2demovm1,48,0.016758145182394,0.016758145182394
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourcegroups/awsconnectos/providers/microsoft.compute/virtualmachines/justinwb-test,38,0.016320332607252,0.016320332607252
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourcegroups/capres_test/providers/microsoft.compute/virtualmachines/az1demovm3,45,0.014646734145467001,0.014646734145467001
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/AWSConnectors/providers/Microsoft.Storage/storageAccounts/abcd678,405,0.0142965242,0.0142965242
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourcegroups/capres_test/providers/microsoft.compute/virtualmachines/az1-demovm1,44,0.014225196087732,0.014225196087732
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/mc_akstestingrg_eatestcluster3_eastus/providers/microsoft.compute/virtualmachinescalesets/aks-nodepool1-10340976-vmss,123,0.014148392179981,0.014148392179981
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/mc_aksccmextensibilitypoc_test-cluster-2_eastus/providers/microsoft.compute/virtualmachinescalesets/aks-agentpool-37660393-vmss,579,0.012549799812958,0.012549799812958
+Resource,/subscriptions/e98fff73-a41f-4746-a887-e0423ff6c2f4/providers/Microsoft.Security/pricings/Arm,19,0.011588,0.011588
+Resource,/subscriptions/586f1d47-9dd9-43d5-b196-6e28f8405ff8/resourceGroups/CostManagementDemo/providers/Microsoft.Storage/storageAccounts/testbugbash2,129,0.0103395,0.0103395
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourcegroups/ahbtest/providers/microsoft.compute/virtualmachines/sqlahbonvm,57,0.0100348245101009,0.0100348245101009
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourcegroups/ahbtest/providers/microsoft.compute/virtualmachines/sqlvmstandard,57,0.009781661736781,0.009781661736781
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/mc_aksccmextensibilitypoc_test-cluster-1_eastus/providers/microsoft.compute/virtualmachinescalesets/aks-nodepool1-22030218-vmss,171,0.009426626853643,0.009426626853643
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/dd6ae93744ac4a8c81c3440e,522,0.0086382868,0.0086382868
+Resource,/subscriptions/018ff1c8-0bf8-4026-80e7-ce4a6f977f11/resourceGroups/rg-vlacmdemo-001/providers/Microsoft.Storage/storageAccounts/savlacmdemo001,249,0.007189021,0.007189021
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/mc_aksccmextensibilitypoc_test-cluster-1_eastus/providers/microsoft.compute/virtualmachinescalesets/aks-agentpool-35929937-vmss,399,0.0060333437630938,0.0060333437630938
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-demo/providers/Microsoft.Storage/storageAccounts/hubdemodiyptxvhvnxm6,276,0.006009522,0.006009522
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-fabric/providers/Microsoft.Storage/storageAccounts/finopsonfabric,228,0.00552334,0.00552334
+Resource,/subscriptions/73c0021f-a37d-433f-8baa-7450cb54eea6/resourceGroups/ftk-Fabric/providers/Microsoft.Storage/storageAccounts/finopsfabric,75,0.004303358,0.004303358
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/NicoTest/providers/Microsoft.Storage/storageAccounts/finopsfocusnte,333,0.0040423937,0.0040423937
+Resource,/subscriptions/586f1d47-9dd9-43d5-b196-6e28f8405ff8/resourceGroups/FinOps-Toolkit-Demo/providers/Microsoft.Storage/storageAccounts/finopshubdej33rzckeakmum,59,0.004034857,0.004034857
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-micflan-desktop-gcc4urd/providers/Microsoft.Storage/storageAccounts/ftkmicflandvqq6vyb6snj5o,204,0.00394053,0.00394053
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/levelup-1/providers/Microsoft.Storage/storageAccounts/finopshubb3ue6oezvljho,228,0.00365177,0.00365177
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/DevTestLab/providers/Microsoft.Storage/storageAccounts/teststorageaccount123455,558,0.003310134,0.003310134
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ClancyTest/providers/Microsoft.Storage/storageAccounts/storsimple1200,564,0.003289269,0.003289269
+Resource,/subscriptions/73c0021f-a37d-433f-8baa-7450cb54eea6/resourceGroups/CelticQueen/providers/Microsoft.Storage/storageAccounts/testtestet,184,0.0032692018,0.0032692018
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ClancyTest/providers/Microsoft.Storage/storageAccounts/azfilessstest,615,0.0032660000000000002,0.0032660000000000002
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/DevTestLab/providers/Microsoft.Storage/storageAccounts/aexampledtl578,615,0.0025126280000000003,0.0025126280000000003
+Resource,/subscriptions/ed570627-0265-4620-bb42-bae06bcfa914/resourceGroups/databricks-rg-PeskyData-s6taefbli5c5e/providers/Microsoft.Storage/storageAccounts/dbstoragewp6hglwvvrad2,56,0.0024904,0.0024904
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ClancyTest/providers/Microsoft.Storage/storageAccounts/test1200storageaccount,558,0.002455672,0.002455672
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/AHBTest/providers/Microsoft.Storage/storageAccounts/sqlvacql6okc5pdyua,129,0.0022539586,0.0022539586
+Resource,/subscriptions/73c0021f-a37d-433f-8baa-7450cb54eea6/resourceGroups/databricks-rg-FiscalInsights-wuxozk633kt2y/providers/Microsoft.Storage/storageAccounts/dbstorage3unincytdrtbu,56,0.0021388,0.0021388
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ClassicLab/providers/Microsoft.Storage/storageAccounts/anewtest3860,447,0.00212567,0.00212567
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ClancyTest/providers/Microsoft.Storage/storageAccounts/clancyteststgeacct2,444,0.00211762,0.00211762
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/mmohammad-rg/providers/Microsoft.Storage/storageAccounts/mmohammadexporttest,468,0.00208812,0.00208812
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ZFinOps/providers/Microsoft.Storage/storageAccounts/zfinopswkspace1358387457,561,0.0020608936,0.0020608936
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/MC_aksccmextensibilitypoc_test-cluster-2_eastus/providers/Microsoft.Storage/storageAccounts/stgcostagent202209101,504,0.002050697,0.002050697
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/7349d24c43a24dd8916cf1ef,537,0.002000436,0.002000436
+Resource,/SUBSCRIPTIONS/64E355D7-997C-491D-B0C1-8414DCCFCF42/RESOURCEGROUPS/FTK-MICFLAN-DARKSLATE2/PROVIDERS/MICROSOFT.DATAFACTORY/FACTORIES/FTK-MICFLAN-DARKSLATE2-ENGINE-5PD7GDO37OOZC/TRIGGERS/CONFIG_MONTHLYSCHEDULE,6,0.002,0.002
+Resource,/subscriptions/710625ca-2ae6-40da-90b9-2aa1eedd32d1/resourceGroups/AutCostReport/providers/Microsoft.Storage/storageAccounts/costreportautomdemo,191,0.0019877088,0.0019877088
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/6cd0ea76f11945d3a22babf1,525,0.001893203,0.001893203
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/7009f85a5646423d9a6a998e,525,0.001887315,0.001887315
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/fab2092f18714c7d8f423e8b,528,0.001886444,0.001886444
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/b290e55e89414cb8b53e48d1,528,0.001886286,0.001886286
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/24bedf4f88eb48ddb1bc3f72,525,0.00188329,0.00188329
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/820d5d562a924a6c8ecc0548,531,0.001883181,0.001883181
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/fc7e7b299aee41298a052aee,525,0.001882731,0.001882731
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/af279ab91ff84e4ab042c5a8,528,0.001882236,0.001882236
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/3470cbc02b794335a14652bc,525,0.001879853,0.001879853
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/62e99de3a740490aa61beb0f,525,0.001879142,0.001879142
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/eeacb023a55c49218279f154,528,0.001878987,0.001878987
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/7bc4d7c0bec94d8895b9ff83,528,0.001876871,0.001876871
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/e9ec50446c8249fda95ad4bb,528,0.001876223,0.001876223
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/436a27c9f0ab42418d1b7dd4,528,0.0018761070000000001,0.0018761070000000001
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/9c0b9dd593d3445c8d38de33,528,0.00187553,0.00187553
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/822caa6fe19f4642a557bdbc,528,0.001875071,0.001875071
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/8bf413edd3104ec390098815,525,0.001874234,0.001874234
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/1a4e365b001647afba686539,525,0.00187408,0.00187408
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/9a65f8a0e4b643aface0efa2,528,0.001872551,0.001872551
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/1f218c7e1b7341b9bdf612bd,525,0.001872444,0.001872444
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/b4d539b412f3489f9042540f,525,0.001871606,0.001871606
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/7849b3c6f49c461abda85240,525,0.0018689450000000001,0.0018689450000000001
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/baae4a88f8a746f4a148c9ea,525,0.00186743,0.00186743
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/a118059a34ad421f87ab0a87,525,0.0018615699999999999,0.0018615699999999999
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/57eef9339dc341cfb41842f0,528,0.001859906,0.001859906
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/d798a281f5e24ee4b97e0efe,528,0.0018058,0.0018058
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/d10dce5c2146431e8a0948f4,525,0.001798249,0.001798249
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/FinOpsHubProto/providers/Microsoft.Storage/storageAccounts/finopshubprotostorage,171,0.00179694,0.00179694
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/fo-0919-a/providers/Microsoft.Storage/storageAccounts/fo0919astore,171,0.00179694,0.00179694
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/fo-0824-x4/providers/Microsoft.Storage/storageAccounts/fo0824x4store,171,0.001796758,0.001796758
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/fo-0824-x5/providers/Microsoft.Storage/storageAccounts/fo0824x5store,171,0.001796758,0.001796758
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/cb8ce05694334123b336af37,522,0.001789301,0.001789301
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/cc32b516fd1c49d8b2cc66aa,522,0.0017774940000000001,0.0017774940000000001
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/052f70ef6440416fb2500d30,525,0.001750516,0.001750516
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/TEST_AZURELIGHTHOUSE/providers/Microsoft.Storage/storageAccounts/azurelighthousetorage,345,0.001594236,0.001594236
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/lu-demo/providers/Microsoft.Storage/storageAccounts/finopshub7qmlkaldum6bm,171,0.0015704900000000001,0.0015704900000000001
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/pulkit-test-rg/providers/Microsoft.Storage/storageAccounts/exportfirewallstorage,432,0.0014326522,0.0014326522
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-fabric/providers/Microsoft.Storage/storageAccounts/finopsonfab4l5fm33tor65i,171,0.0013571219999999999,0.0013571219999999999
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-fabric/providers/Microsoft.Storage/storageAccounts/fabrichubgbitgf335nypo,171,0.00135694,0.00135694
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/JJTestRG2/providers/Microsoft.Storage/storageAccounts/jjteststorageexp,297,0.0013151880000000001,0.0013151880000000001
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/FinOpsHubsHack/providers/Microsoft.Storage/storageAccounts/testing123hfo,354,0.001206904,0.001206904
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/FinOpsHubsHack/providers/Microsoft.Storage/storageAccounts/finopshubsadlsgen2/providers/Microsoft.EventGrid/extensionTopics/default,57,0.0011886,0.0011886
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ClancyTest/providers/Microsoft.Storage/storageAccounts/azurefilestesttc,282,0.0011595590000000001,0.0011595590000000001
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/mtdben/providers/Microsoft.Storage/storageAccounts/justintest,291,0.001157717,0.001157717
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/f13b2d06490f46a496ec17d7,414,0.001122896,0.001122896
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/cloud-shell-storage-westus/providers/Microsoft.Storage/storageAccounts/cs410033fff80d3c535,501,0.001122595,0.001122595
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/DevTestLab/providers/Microsoft.Storage/storageAccounts/uxintegrationtests,303,0.0011152108,0.0011152108
+Resource,/subscriptions/73c0021f-a37d-433f-8baa-7450cb54eea6/resourceGroups/ftk-micflan-tagsybresource/providers/Microsoft.Storage/storageAccounts/ftktagsbyrep3rjj2hdvbhtg,55,0.0010816859999999999,0.0010816859999999999
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/DevTestLab/providers/Microsoft.Storage/storageAccounts/ccmuxintegrationtets,288,0.001074775,0.001074775
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/finops-toolkit-test/providers/Microsoft.Storage/storageAccounts/finopstoolkitteststore,168,0.00106489,0.00106489
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/AHBTest/providers/Microsoft.Storage/storageAccounts/shalintest,117,0.0010366703,0.0010366703
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ClassicLab/providers/Microsoft.Storage/storageAccounts/atestakka9386,225,0.001028352,0.001028352
+Resource,/providers/Microsoft.BillingBenefits/savingsPlanOrders/802a9e8b-e860-4d5f-b63b-c5bdf7ee2446/savingsPlans/09ff8291-64ac-45fb-afed-b9b39dbd88d7,19,0.0,0.0009999999999999
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/storsimple-metadataconfig-backup-rg/providers/Microsoft.Storage/storageAccounts/1caaa5a32b66438e8ab4bce,117,0.000992573,0.000992573
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/0a7ac6d28d29485e96d53641,480,0.000986556,0.000986556
+Resource,/subscriptions/ed570627-0265-4620-bb42-bae06bcfa914/resourceGroups/ftk-micflan-TemplateDeployment/providers/Microsoft.Storage/storageAccounts/finopshubggecwj5veqe5s,36,0.000985177,0.000985177
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/bcfbbf8ccd3244cab94ad015,480,0.000979263,0.000979263
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/2b7e6ef8d799420f9aafb807,468,0.000977975,0.000977975
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/f568e41379b24728879d1e0a,483,0.00097772,0.00097772
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/bf96f1fe7b274d3995f59c98,480,0.000974237,0.000974237
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/be5c83f2707347489f745b9f,447,0.000974097,0.000974097
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/2104c345151246c2a6685916,480,0.000973761,0.000973761
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/ff46c564e119466092addeb3,462,0.0009712189999999999,0.0009712189999999999
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/4f2233b96e254eba9f56a75e,447,0.00097118,0.00097118
+Resource,/subscriptions/586f1d47-9dd9-43d5-b196-6e28f8405ff8/resourceGroups/SaturnDemoa3cd/providers/microsoft.insights/components/SaturnDemo,1,0.000970352432821,0.000970352432821
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/securitydata/providers/Microsoft.Storage/storageAccounts/1c2052westus,117,0.0009683544000000001,0.0009683544000000001
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/48d236d9d470464e8259af92,462,0.000967001,0.000967001
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/3223d7a559f941d19791d431,465,0.0009666950000000001,0.0009666950000000001
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/a32e62bbff4e481a838b7176,462,0.000965281,0.000965281
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/2b50ff71f429489d8b930794,429,0.00096257,0.00096257
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/734f4ef9db9642c5a4fd2c2f,444,0.000959454,0.000959454
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/13620e1c10cb40f7b7f62ed9,429,0.000956011,0.000956011
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/6c049102cd944511a804e5a5,426,0.0009554370000000001,0.0009554370000000001
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/1ac3455e702d4a309847a7c4,411,0.000951587,0.000951587
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/c61be7f78a8e43d585d734ff,480,0.000950609,0.000950609
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/fo0919/providers/Microsoft.Storage/storageAccounts/fo0919store,168,0.00094894,0.00094894
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/413e589c407a42508336d0d0,420,0.000947871,0.000947871
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/fo-demo-220919-2136/providers/Microsoft.Storage/storageAccounts/fodemo2209192136store,168,0.00094694,0.00094694
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/00c445c7bcb147d1b2fe1295,423,0.000942973,0.000942973
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/46a0358e717c47d6bebdd8f9,408,0.000942681,0.000942681
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/da46a3ed18f74973a38b5a15,462,0.000941604,0.000941604
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/e7fa76e46bc84f6eb53a5d3b,408,0.000932521,0.000932521
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/a99e006795234dc7ad0933b9,423,0.000927269,0.000927269
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/729b55e712c146d493e01f3d,405,0.000908688,0.000908688
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/66612697b6884550a405a170,393,0.000901787,0.000901787
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/ffa734acb2c74dee8f786981,393,0.000898207,0.000898207
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/568c8f2bf9fc414191d8008b,390,0.000897992,0.000897992
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/4980bcb729bf4bc9b54ba9bc,393,0.000897929,0.000897929
+Resource,/subscriptions/73c0021f-a37d-433f-8baa-7450cb54eea6/resourceGroups/Leap/providers/Microsoft.Storage/storageAccounts/leapdiag851,147,0.000889152,0.000889152
+Resource,/subscriptions/73c0021f-a37d-433f-8baa-7450cb54eea6/resourceGroups/Gekko/providers/Microsoft.Storage/storageAccounts/gekkodiag864,147,0.0008885400000000001,0.0008885400000000001
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/984e52e25e864624a8873820,393,0.000886645,0.000886645
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/ac40aa9fad264d149552ac27,393,0.00088584,0.00088584
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/CostManagementExports/providers/Microsoft.Storage/storageAccounts/internaldebug20190530,136,0.0008809794,0.0008809794
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/myrg/providers/Microsoft.Storage/storageAccounts/myaccountname,124,0.000868402,0.000868402
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/acm-demo01/providers/Microsoft.Storage/storageAccounts/raphyclassicstorage1,117,0.000863254,0.000863254
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/ce481e68ae5f47f6b2f0e331,423,0.000857711,0.000857711
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/cc1ea0929c734fb7862c4e6d,372,0.000801012,0.000801012
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/1b0ea5c1edf6493ca4415237,273,0.000800675,0.000800675
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/70b76f563c184629a31d70cd,276,0.000797986,0.000797986
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/5514d95c39a74bd48244367e,273,0.000797086,0.000797086
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/45c7df8bcfa547e29728c4d0,273,0.000796451,0.000796451
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/39142dd2b6114d26953f03d5,273,0.000796082,0.000796082
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/315f0684291a4416bfdd9b65,276,0.000796076,0.000796076
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/05e68e0d49014ce99ac68058,273,0.000795761,0.000795761
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/dd14aadfdace488f8838868c,273,0.000795211,0.000795211
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/06cf0fbfc6cd418c8b653b2e,270,0.000795122,0.000795122
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/25c9484e1c754df0adc74eb0,273,0.0007949330000000001,0.0007949330000000001
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/b6aaeb27fda941b98dbc7d82,276,0.000794905,0.000794905
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/2ed7606038dc45469f54c922,276,0.0007946,0.0007946
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/5532fdca017b4b428d4fc889,270,0.000794494,0.000794494
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/4c2743becdae4ee6a35a4702,270,0.000794359,0.000794359
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/afaa70b06c164e218ce3b0ce,273,0.000794221,0.000794221
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/1d2ca1c4cc4d4139897ee545,273,0.000794186,0.000794186
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/14e61b700a11422fac5b79ec,273,0.000793787,0.000793787
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/983068e8c2c2439aa2abe052,273,0.000793681,0.000793681
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/71c42241fb6e43b29980e754,270,0.000793321,0.000793321
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/e56aace7f3a74e6787ef5411,276,0.000793261,0.000793261
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/b22a3e61687e4ef998a9921d,270,0.000793186,0.000793186
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/9f0d49ffeb434f4d82de06ed,273,0.000793006,0.000793006
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/3e4851da27274c02946361a6,276,0.0007928810000000001,0.0007928810000000001
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/1267501a9cf54d44b3c6c6f9,276,0.000792769,0.000792769
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/28d43c2dc8b24d3fbe41f1e2,273,0.000792651,0.000792651
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/1b855416aa3546698bbe9438,270,0.000792467,0.000792467
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/559cca918b124640a9740f19,270,0.000792071,0.000792071
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/f66a2e1537074456bbc5b92f,270,0.000792034,0.000792034
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/8c8f29d726e14e06a80b6082,273,0.000791971,0.000791971
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/b2378f512dd941f3888fd32e,273,0.00079162,0.00079162
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/37d8501fab544ccda8fd53cc,273,0.000791405,0.000791405
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/90908b92bde148c694823b46,276,0.000791152,0.000791152
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/e2b22e20eab748199b306bf8,273,0.000790972,0.000790972
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/631cb546470a4652b9a4a38f,273,0.000790879,0.000790879
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/ee2823e4613b41b3824ea7e1,270,0.000790855,0.000790855
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/1314be66b0614f41afe1490a,276,0.000790847,0.000790847
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/ac13855578cc442ebe81ba0a,273,0.000790612,0.000790612
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/b160ce392ba74cd1bc957a27,273,0.000790522,0.000790522
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/e95bddd79d6b4e41bc267df3,270,0.000790445,0.000790445
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/dcdf12b4c1e54e8fb6c07c42,276,0.000790414,0.000790414
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/be2b7111486c41e488f39a75,270,0.000790342,0.000790342
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/dd513ae23ffa49beb6eae87d,276,0.000790337,0.000790337
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/fe783e6da40e45a5922bb8b6,279,0.00078991,0.00078991
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/93a4c2edd22b4ff3b1e78180,270,0.000789775,0.000789775
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/a7ee01cf0c3b4dd49c1f9d7b,273,0.000789451,0.000789451
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/ade3a6d5461a46008f65e29c,270,0.000789244,0.000789244
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/bf664c235b134d2bb1e1e800,273,0.000789181,0.000789181
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/80e9608ea15f41eca4a34e73,276,0.000789127,0.000789127
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/737c2bbd3c3e44f99682690d,273,0.00078901,0.00078901
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/bdc207ee0d594727ba5a947f,273,0.000788551,0.000788551
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/9cc7f1a9099f4d029c0d5d8c,270,0.000788479,0.000788479
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/b9d8ab766b4146d7850016fc,279,0.000788371,0.000788371
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/mc_fl_petsupply-rg_petsupply-fleet_eastus/providers/microsoft.compute/virtualmachinescalesets/aks-agentpool-26317796-vmss,138,0.000787421034646,0.000787421034646
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/9997797e41be4a639a384b8a,273,0.000787309,0.000787309
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/73ac2625209f4d5e890050ab,273,0.0007873,0.0007873
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/882fce9ffe944d70bd0b41a6,276,0.000785932,0.000785932
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/e94c4351b9aa4b87b33d67c7,273,0.000783665,0.000783665
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/c29ca73675b5429eaba37b6c,273,0.0007833380000000001,0.0007833380000000001
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/DevOps/providers/Microsoft.Storage/storageAccounts/evpsdiag504,288,0.0007832172,0.0007832172
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/c304ed19ecf64cf5880cf70b,270,0.000774029,0.000774029
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/rgaugust121013/providers/Microsoft.Storage/storageAccounts/accnameaugust121013,117,0.00077176,0.00077176
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/c7efac64b021449da0b6b707,264,0.000752184,0.000752184
+Resource,/subscriptions/73c0021f-a37d-433f-8baa-7450cb54eea6/resourcegroups/fiscalfusion/providers/microsoft.compute/virtualmachines/fiscalfusion-3,38,0.000744502555577,0.000744502555577
+Resource,/subscriptions/73c0021f-a37d-433f-8baa-7450cb54eea6/resourcegroups/fiscalfusion/providers/microsoft.compute/virtualmachines/fiscalfusion-1,38,0.000744406644255,0.000744406644255
+Resource,/subscriptions/73c0021f-a37d-433f-8baa-7450cb54eea6/resourcegroups/fiscalfusion/providers/microsoft.compute/virtualmachines/fiscalfusion-2,38,0.0007436863631,0.0007436863631
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/shrrg/providers/Microsoft.Storage/storageAccounts/shrstor,98,0.00072796,0.00072796
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/shrearg/providers/Microsoft.Storage/storageAccounts/shreastor,98,0.00072796,0.00072796
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/d7939f0fb6fa4070bca89a6e,252,0.000708664,0.000708664
+Resource,/SUBSCRIPTIONS/64E355D7-997C-491D-B0C1-8414DCCFCF42/RESOURCEGROUPS/FTK-MICFLAN-DARKSLATE2/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/FTK-MICFLA-5PD7GDO37OOZC,57,0.000704,0.000704
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/ca880643e39b44949f75e5b2,246,0.0006926300000000001,0.0006926300000000001
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/cloud-shell-storage-westus/providers/Microsoft.Storage/storageAccounts/cs41003bffd801b894b,204,0.000663304,0.000663304
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourcegroups/acm-demo01/providers/microsoft.compute/virtualmachines/venuslander,38,0.000636951136403,0.000636951136403
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-micflan-0.2.1-rc.2/providers/Microsoft.Storage/storageAccounts/finopshubw7x46o36rx5be,147,0.00053386,0.00053386
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-micflan-0.2.1-rc.3/providers/Microsoft.Storage/storageAccounts/finopshubqvtd5hjzvt7y2,147,0.00053186,0.00053186
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/FinOpsOnfabric/providers/Microsoft.Storage/storageAccounts/finopsonfabn6fjqz4n2owus,147,0.0005049400000000001,0.0005049400000000001
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/hubRg/providers/Microsoft.Storage/storageAccounts/hubyzyh5y7vnkcug,159,0.000501122,0.000501122
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-test-integration/providers/Microsoft.Storage/storageAccounts/ftktestdeplwpabtl7pyrf3k,162,0.000497122,0.000497122
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-test-local/providers/Microsoft.Storage/storageAccounts/psdeployh5hc7um6xitwk,159,0.000497122,0.000497122
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-micflan-stack-0.2.1-rc.3/providers/Microsoft.Storage/storageAccounts/finopshubposmdykpq3szm,162,0.000497122,0.000497122
+Resource,/subscriptions/ed570627-0265-4620-bb42-bae06bcfa914/resourceGroups/WatchTower9/providers/Microsoft.Storage/storageAccounts/watchtower9,131,0.000416913,0.000416913
+Resource,/SUBSCRIPTIONS/64E355D7-997C-491D-B0C1-8414DCCFCF42/RESOURCEGROUPS/DEVTESTLAB/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/ZMLTESTPLAYGRO4175484200,57,0.000404,0.000404
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-micflan-darkslate2/providers/Microsoft.Storage/storageAccounts/ftkmicfland5pd7gdo37oozc/providers/Microsoft.EventGrid/extensionTopics/default,57,0.000384,0.000384
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-micflan-darkslate2/providers/Microsoft.KeyVault/vaults/ftk-micfla-5pd7gdo37oozc,57,0.000375,0.000375
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/ccmsamples/providers/Microsoft.Storage/storageAccounts/akarenmcgtest8431,117,0.000373806,0.000373806
+Resource,/SUBSCRIPTIONS/64E355D7-997C-491D-B0C1-8414DCCFCF42/RESOURCEGROUPS/ZFINOPS/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/ZFINOPSWKSPACE3903295005,57,0.000366,0.000366
+Resource,/subscriptions/f3326bfd-5406-4136-a835-f64ccbfd9050/resourceGroups/MSDigital-hub/providers/Microsoft.Storage/storageAccounts/msdigitalhulnaan4tpv6uhe,11,0.00034787200000000005,0.00034787200000000005
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/DevTestLab/providers/Microsoft.KeyVault/vaults/zmltestplaygro4175484200,57,0.000342,0.000342
+Resource,/SUBSCRIPTIONS/64E355D7-997C-491D-B0C1-8414DCCFCF42/RESOURCEGROUPS/FTK-DEMO/PROVIDERS/MICROSOFT.DATAFACTORY/FACTORIES/HUBDEMO-ENGINE-DIYPTXVHVNXM6,51,0.00033666666666700004,0.00033666666666700004
+Resource,/SUBSCRIPTIONS/73C0021F-A37D-433F-8BAA-7450CB54EEA6/RESOURCEGROUPS/CELTICQUEEN/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/TICKETML3879099403,19,0.000336,0.000336
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/default-storage-westcentralus/providers/Microsoft.ClassicStorage/storageAccounts/storsimplezc9q6r2t7f,76,0.000302848,0.000302848
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ZFinOps/providers/Microsoft.KeyVault/vaults/zfinopswkspace3903295005,57,0.000279,0.000279
+Resource,/subscriptions/299611fd-f57d-4591-a2ce-b485ba0021cd/resourceGroups/contosocgitestrg/providers/Microsoft.Storage/storageAccounts/cgiteststorageaccount,76,0.0002786488,0.0002786488
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/costmanagement-rest-rg/providers/Microsoft.Storage/storageAccounts/costmanagementrestrgdiag,98,0.00023796,0.00023796
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/Win-Test/providers/Microsoft.Storage/storageAccounts/wintestdiag565,98,0.000237672,0.000237672
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/mar-ccm/providers/Microsoft.Storage/storageAccounts/marccmdiag944,98,0.00023738400000000002,0.00023738400000000002
+Resource,/SUBSCRIPTIONS/64E355D7-997C-491D-B0C1-8414DCCFCF42/RESOURCEGROUPS/FTK-MICFLAN-DARKSLATE2/PROVIDERS/MICROSOFT.DATAFACTORY/FACTORIES/FTK-MICFLAN-DARKSLATE2-ENGINE-5PD7GDO37OOZC,45,0.00022,0.00022
+Resource,/subscriptions/73c0021f-a37d-433f-8baa-7450cb54eea6/resourceGroups/CelticQueen/providers/Microsoft.KeyVault/vaults/ticketml3879099403,19,0.00020700000000000002,0.00020700000000000002
+Resource,/subscriptions/ed570627-0265-4620-bb42-bae06bcfa914/resourcegroups/dynamicdurango/providers/microsoft.compute/virtualmachines/dyndur-cap-prod-wus-001,38,0.000174127800391,0.000174127800391
+Resource,/SUBSCRIPTIONS/64E355D7-997C-491D-B0C1-8414DCCFCF42/RESOURCEGROUPS/FTK-MICFLAN-DESKTOP-GCC4URD/PROVIDERS/MICROSOFT.DATAFACTORY/FACTORIES/FTK-MICFLAN-DESKTOP-GCC4URD-ENGINE-VQQ6VYB6SNJ5O,45,0.00015000000000000001,0.00015000000000000001
+Resource,/SUBSCRIPTIONS/64E355D7-997C-491D-B0C1-8414DCCFCF42/RESOURCEGROUPS/FO-0824-X5/PROVIDERS/MICROSOFT.DATAFACTORY/FACTORIES/FO-ORCHESTRATOR,45,0.00015000000000000001,0.00015000000000000001
+Resource,/SUBSCRIPTIONS/64E355D7-997C-491D-B0C1-8414DCCFCF42/RESOURCEGROUPS/FTK-FABRIC/PROVIDERS/MICROSOFT.DATAFACTORY/FACTORIES/FINOPSONFABRIC-ENGINE-4L5FM33TOR65I,45,0.00015000000000000001,0.00015000000000000001
+Resource,/SUBSCRIPTIONS/64E355D7-997C-491D-B0C1-8414DCCFCF42/RESOURCEGROUPS/FTK-MICFLAN-STACK-0.2.1-RC.3/PROVIDERS/MICROSOFT.DATAFACTORY/FACTORIES/FINOPS-HUB-ENGINE-POSMDYKPQ3SZM,45,0.00015000000000000001,0.00015000000000000001
+Resource,/SUBSCRIPTIONS/64E355D7-997C-491D-B0C1-8414DCCFCF42/RESOURCEGROUPS/HUBRG/PROVIDERS/MICROSOFT.DATAFACTORY/FACTORIES/HUB-ENGINE-YZYH5Y7VNKCUG,45,0.00015000000000000001,0.00015000000000000001
+Resource,/SUBSCRIPTIONS/64E355D7-997C-491D-B0C1-8414DCCFCF42/RESOURCEGROUPS/FINOPSONFABRIC/PROVIDERS/MICROSOFT.DATAFACTORY/FACTORIES/FINOPSONFABRIC-ENGINE-N6FJQZ4N2OWUS,45,0.00015000000000000001,0.00015000000000000001
+Resource,/SUBSCRIPTIONS/64E355D7-997C-491D-B0C1-8414DCCFCF42/RESOURCEGROUPS/FTK-FABRIC/PROVIDERS/MICROSOFT.DATAFACTORY/FACTORIES/FABRICHUB-ENGINE-GBITGF335NYPO,45,0.00015000000000000001,0.00015000000000000001
+Resource,/SUBSCRIPTIONS/64E355D7-997C-491D-B0C1-8414DCCFCF42/RESOURCEGROUPS/LEVELUP-1/PROVIDERS/MICROSOFT.DATAFACTORY/FACTORIES/FINOPS-HUB-ENGINE-B3UE6OEZVLJHO,45,0.00015000000000000001,0.00015000000000000001
+Resource,/SUBSCRIPTIONS/64E355D7-997C-491D-B0C1-8414DCCFCF42/RESOURCEGROUPS/LU-DEMO/PROVIDERS/MICROSOFT.DATAFACTORY/FACTORIES/FINOPS-HUB-ENGINE-7QMLKALDUM6BM,45,0.00015000000000000001,0.00015000000000000001
+Resource,/SUBSCRIPTIONS/586F1D47-9DD9-43D5-B196-6E28F8405FF8/RESOURCEGROUPS/FINOPS-TOOLKIT-DEMO/PROVIDERS/MICROSOFT.DATAFACTORY/FACTORIES/FINOPSHUBDEMO-ENGINE-J33RZCKEAKMUM,15,0.00015000000000000001,0.00015000000000000001
+Resource,/SUBSCRIPTIONS/64E355D7-997C-491D-B0C1-8414DCCFCF42/RESOURCEGROUPS/FTK-MICFLAN-0.2.1-RC.3/PROVIDERS/MICROSOFT.DATAFACTORY/FACTORIES/FINOPS-HUB-ENGINE-QVTD5HJZVT7Y2,45,0.00015000000000000001,0.00015000000000000001
+Resource,/SUBSCRIPTIONS/64E355D7-997C-491D-B0C1-8414DCCFCF42/RESOURCEGROUPS/FTK-TEST-LOCAL/PROVIDERS/MICROSOFT.DATAFACTORY/FACTORIES/PSDEPLOY-ENGINE-H5HC7UM6XITWK,45,0.00015000000000000001,0.00015000000000000001
+Resource,/SUBSCRIPTIONS/64E355D7-997C-491D-B0C1-8414DCCFCF42/RESOURCEGROUPS/FTK-TEST-INTEGRATION/PROVIDERS/MICROSOFT.DATAFACTORY/FACTORIES/FTK-TEST-DEPLOYHUB-MICFLAN-ENGINE-WPABTL7PYRF3K,45,0.00015000000000000001,0.00015000000000000001
+Resource,/SUBSCRIPTIONS/64E355D7-997C-491D-B0C1-8414DCCFCF42/RESOURCEGROUPS/FO-0919-A/PROVIDERS/MICROSOFT.DATAFACTORY/FACTORIES/FO-0919-A-ORCHESTRATOR,45,0.00015000000000000001,0.00015000000000000001
+Resource,/SUBSCRIPTIONS/64E355D7-997C-491D-B0C1-8414DCCFCF42/RESOURCEGROUPS/FO0919/PROVIDERS/MICROSOFT.DATAFACTORY/FACTORIES/FO0919-ORCHESTRATOR,45,0.00015000000000000001,0.00015000000000000001
+Resource,/SUBSCRIPTIONS/586F1D47-9DD9-43D5-B196-6E28F8405FF8/RESOURCEGROUPS/CPX-FINOPS-HUB/PROVIDERS/MICROSOFT.DATAFACTORY/FACTORIES/CPXHUB-ENGINE-XSKYVIENCOXOA,15,0.00015000000000000001,0.00015000000000000001
+Resource,/SUBSCRIPTIONS/64E355D7-997C-491D-B0C1-8414DCCFCF42/RESOURCEGROUPS/FO-DEMO-220919-2136/PROVIDERS/MICROSOFT.DATAFACTORY/FACTORIES/FO-DEMO-220919-2136-ORCHESTRATOR,45,0.00015000000000000001,0.00015000000000000001
+Resource,/SUBSCRIPTIONS/73C0021F-A37D-433F-8BAA-7450CB54EEA6/RESOURCEGROUPS/FTK-MICFLAN-TAGSYBRESOURCE/PROVIDERS/MICROSOFT.DATAFACTORY/FACTORIES/FTK-TAGSBYRESOURCEFIX-ENGINE-P3RJJ2HDVBHTG,15,0.00015000000000000001,0.00015000000000000001
+Resource,/SUBSCRIPTIONS/ED570627-0265-4620-BB42-BAE06BCFA914/RESOURCEGROUPS/FTK-MICFLAN-TEMPLATEDEPLOYMENT/PROVIDERS/MICROSOFT.DATAFACTORY/FACTORIES/FINOPSHUB-ENGINE-GGECWJ5VEQE5S,15,0.00015000000000000001,0.00015000000000000001
+Resource,/SUBSCRIPTIONS/64E355D7-997C-491D-B0C1-8414DCCFCF42/RESOURCEGROUPS/FTK-MICFLAN-0.2.1-RC.2/PROVIDERS/MICROSOFT.DATAFACTORY/FACTORIES/FINOPS-HUB-ENGINE-W7X46O36RX5BE,45,0.00015000000000000001,0.00015000000000000001
+Resource,/SUBSCRIPTIONS/64E355D7-997C-491D-B0C1-8414DCCFCF42/RESOURCEGROUPS/FTK-MICFLAN-DESKTOP-GCC4URD/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/FTK-MICFLA-VQQ6VYB6SNJ5O,48,0.000144,0.000144
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/ModernGTM/providers/Microsoft.Storage/storageAccounts/moderngtmdiag603,79,0.000139644,0.000139644
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-integration-tests/providers/Microsoft.Storage/storageAccounts/psxtest1231533,87,0.000125446,0.000125446
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/TreyNetwork/providers/Microsoft.Storage/storageAccounts/storshrew/providers/Microsoft.EventGrid/extensionTopics/default,57,0.0001008,0.0001008
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourcegroups/webscreener/providers/microsoft.web/sites/webscreener,84,9.8136e-05,9.8136e-05
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-int-CostExports/providers/Microsoft.Storage/storageAccounts/pstest1231533,54,8.998099999999999e-05,8.998099999999999e-05
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/aksexportsrg/providers/Microsoft.Storage/storageAccounts/aksexportssa/providers/Microsoft.EventGrid/extensionTopics/default,57,8.64e-05,8.64e-05
+Resource,/SUBSCRIPTIONS/64E355D7-997C-491D-B0C1-8414DCCFCF42/RESOURCEGROUPS/FTK-MICFLAN-DARKSLATE2/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/FTKMICFLANDARKSLATEVAULT,48,8.2e-05,8.2e-05
+Resource,/subscriptions/299611fd-f57d-4591-a2ce-b485ba0021cd/resourcegroups/contosocgitestrg/providers/microsoft.compute/virtualmachines/cgivm1,38,6.7188318815e-05,6.7188318815e-05
+Resource,/SUBSCRIPTIONS/F3326BFD-5406-4136-A835-F64CCBFD9050/RESOURCEGROUPS/MSDIGITAL-HUB/PROVIDERS/MICROSOFT.DATAFACTORY/FACTORIES/MSDIGITAL-HUB-ENGINE-LNAAN4TPV6UHE,5,6.000000000000001e-05,6.000000000000001e-05
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourceGroups/AnalyticsEngine/providers/Microsoft.Storage/storageAccounts/sqlvazrcgtstlsqjag/providers/Microsoft.EventGrid/extensionTopics/default,30,4.86e-05,4.86e-05
+Resource,/SUBSCRIPTIONS/64E355D7-997C-491D-B0C1-8414DCCFCF42/RESOURCEGROUPS/FTK-DEMO/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/HUBDEMO-VA-DIYPTXVHVNXM6,48,4.4e-05,4.4e-05
+Resource,/subscriptions/73C0021F-A37D-433F-8BAA-7450CB54EEA6/resourceGroups/azureapp-auto-alerts-3db208-jojoh_microsoft_com/providers/microsoft.insights/actionGroups/azureapp-auto,2,4e-05,4e-05
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourcegroups/clancytest/providers/microsoft.insights/actiongroups/clancytestactiongroup2,6,4e-05,4e-05
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/servicebus/providers/Microsoft.ServiceBus/namespaces/testbillingsb,57,3.9099999999999995e-05,3.9099999999999995e-05
+Resource,/SUBSCRIPTIONS/64E355D7-997C-491D-B0C1-8414DCCFCF42/RESOURCEGROUPS/FINOPSHUBSHACK/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/FINOPSHUBS-KEYVALUT,48,3.6e-05,3.6e-05
+Resource,/SUBSCRIPTIONS/64E355D7-997C-491D-B0C1-8414DCCFCF42/RESOURCEGROUPS/DEVTESTLAB/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/EXAMPLEDTLF9229819,48,3.6e-05,3.6e-05
+Resource,/SUBSCRIPTIONS/64E355D7-997C-491D-B0C1-8414DCCFCF42/RESOURCEGROUPS/CLASSICLAB/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/TESTAKKA8E363086,48,3.6e-05,3.6e-05
+Resource,/SUBSCRIPTIONS/64E355D7-997C-491D-B0C1-8414DCCFCF42/RESOURCEGROUPS/DEVTESTLAB/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/EXAMPLEDTL5413,48,3.6e-05,3.6e-05
+Resource,/SUBSCRIPTIONS/64E355D7-997C-491D-B0C1-8414DCCFCF42/RESOURCEGROUPS/DEVTESTLAB/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/EXAMPLEDTL8E365313,48,3.6e-05,3.6e-05
+Resource,/SUBSCRIPTIONS/64E355D7-997C-491D-B0C1-8414DCCFCF42/RESOURCEGROUPS/CLASSICLAB/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/TESTAKKA9827,48,3.6e-05,3.6e-05
+Resource,/SUBSCRIPTIONS/64E355D7-997C-491D-B0C1-8414DCCFCF42/RESOURCEGROUPS/FTK-MICFLAN-0.2.1-RC.2/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/FINOPS-HUB-W7X46O36RX5BE,48,3.6e-05,3.6e-05
+Resource,/SUBSCRIPTIONS/64E355D7-997C-491D-B0C1-8414DCCFCF42/RESOURCEGROUPS/FINOPSONFABRIC/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/FINOPSONFA-N6FJQZ4N2OWUS,48,3.6e-05,3.6e-05
+Resource,/SUBSCRIPTIONS/64E355D7-997C-491D-B0C1-8414DCCFCF42/RESOURCEGROUPS/FTK-FABRIC/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/FINOPSONFA-4L5FM33TOR65I,48,3.6e-05,3.6e-05
+Resource,/SUBSCRIPTIONS/64E355D7-997C-491D-B0C1-8414DCCFCF42/RESOURCEGROUPS/FTK-MICFLAN-STACK-0.2.1-RC.3/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/FINOPS-HUB-POSMDYKPQ3SZM,48,3.6e-05,3.6e-05
+Resource,/SUBSCRIPTIONS/64E355D7-997C-491D-B0C1-8414DCCFCF42/RESOURCEGROUPS/FTK-TEST-INTEGRATION/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/FTK-TEST-D-WPABTL7PYRF3K,48,3.6e-05,3.6e-05
+Resource,/SUBSCRIPTIONS/586F1D47-9DD9-43D5-B196-6E28F8405FF8/RESOURCEGROUPS/FINOPS-TOOLKIT-DEMO/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/FINOPSHUBD-J33RZCKEAKMUM,15,3.6e-05,3.6e-05
+Resource,/SUBSCRIPTIONS/586F1D47-9DD9-43D5-B196-6E28F8405FF8/RESOURCEGROUPS/CPX-FINOPS-HUB/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/CPXHUB-VAU-XSKYVIENCOXOA,15,3.6e-05,3.6e-05
+Resource,/SUBSCRIPTIONS/64E355D7-997C-491D-B0C1-8414DCCFCF42/RESOURCEGROUPS/FTK-MICFLAN-0.2.1-RC.3/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/FINOPS-HUB-QVTD5HJZVT7Y2,48,3.6e-05,3.6e-05
+Resource,/SUBSCRIPTIONS/73C0021F-A37D-433F-8BAA-7450CB54EEA6/RESOURCEGROUPS/FTK-MICFLAN-TAGSYBRESOURCE/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/FTK-TAGSBY-P3RJJ2HDVBHTG,15,3.6e-05,3.6e-05
+Resource,/SUBSCRIPTIONS/64E355D7-997C-491D-B0C1-8414DCCFCF42/RESOURCEGROUPS/CLASSICLAB/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/NEWTEST3406,48,3.6e-05,3.6e-05
+Resource,/SUBSCRIPTIONS/73C0021F-A37D-433F-8BAA-7450CB54EEA6/RESOURCEGROUPS/CELTICQUEEN/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/FOOTESTVAULT,15,3.6e-05,3.6e-05
+Resource,/SUBSCRIPTIONS/64E355D7-997C-491D-B0C1-8414DCCFCF42/RESOURCEGROUPS/LU-DEMO/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/FINOPS-HUB-7QMLKALDUM6BM,45,2.9999999999999997e-05,2.9999999999999997e-05
+Resource,/SUBSCRIPTIONS/64E355D7-997C-491D-B0C1-8414DCCFCF42/RESOURCEGROUPS/LEVELUP-1/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/FINOPS-HUB-B3UE6OEZVLJHO,45,2.9999999999999997e-05,2.9999999999999997e-05
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ftk-micflan-darkslate2/providers/Microsoft.KeyVault/vaults/ftkmicflandarkslatevault,6,2.3999999999999997e-05,2.3999999999999997e-05
+Resource,/subscriptions/64E355D7-997C-491D-B0C1-8414DCCFCF42/resourceGroups/CumminRG/providers/microsoft.insights/actionGroups/Cummins,3,2e-05,2e-05
+Resource,/subscriptions/64E355D7-997C-491D-B0C1-8414DCCFCF42/resourceGroups/AdamHourlyExportTest/providers/microsoft.insights/actionGroups/AdamNewAG,3,2e-05,2e-05
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/sapmon-rg-133913327cb44f/providers/microsoft.compute/virtualmachines/sapmon-vm-133913327cb44f,57,1.0395236314e-05,1.0395236314e-05
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourcegroups/defaultresourcegroup-wus2/providers/microsoft.operationalinsights/workspaces/defaultworkspace-1caaa5a3-2b66-438e-8ab4-bce37d518c5d-wus2,18,0.0,0.0
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourcegroups/defaultresourcegroup-wus/providers/microsoft.operationalinsights/workspaces/defaultworkspace-1caaa5a3-2b66-438e-8ab4-bce37d518c5d-wus,18,0.0,0.0
+Resource,/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourcegroups/defaultresourcegroup-scus/providers/microsoft.operationalinsights/workspaces/defaultworkspace-1caaa5a3-2b66-438e-8ab4-bce37d518c5d-scus,18,0.0,0.0
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/minorenigma/providers/microsoft.web/sites/minorenigma,57,0.0,0.0
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourcegroups/example-dtl-dtlwebmysql-186455/providers/microsoft.web/sites/umq-umqoi3,57,0.0,0.0
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourcegroups/webscreener/providers/microsoft.web/sites/webscreener/slots/uat,57,0.0,0.0
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourcegroups/appsvc_rg_linux_centralus/providers/microsoft.web/sites/contosotest222,57,0.0,0.0
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourcegroups/example-dtl-dtlweb-128359/providers/microsoft.web/sites/a7q-a7q5gy,57,0.0,0.0
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourcegroups/testakka-akkaweb-613139/providers/microsoft.web/sites/tfs-tfs4sn,57,0.0,0.0
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourcegroups/webscreener/providers/microsoft.web/sites/webscreener/slots/dev,57,0.0,0.0
+Resource,/subscriptions/73c0021f-a37d-433f-8baa-7450cb54eea6/resourceGroups/celticqueen/providers/Microsoft.AppConfiguration/configurationStores/mustangconfig,19,0.0,0.0
+Resource,/subscriptions/73c0021f-a37d-433f-8baa-7450cb54eea6/resourcegroups/defaultresourcegroup-eus/providers/microsoft.operationalinsights/workspaces/defaultworkspace-73c0021f-a37d-433f-8baa-7450cb54eea6-eus,18,0.0,0.0
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/mistytower/providers/microsoft.web/sites/mistytower,57,0.0,0.0
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/defaultresourcegroup-wus/providers/microsoft.operationalinsights/workspaces/defaultworkspace-9ec51cfd-5ca7-4d76-8101-dd0a4abc5674-wus,54,0.0,0.0
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/defaultresourcegroup-eus/providers/microsoft.operationalinsights/workspaces/defaultworkspace-9ec51cfd-5ca7-4d76-8101-dd0a4abc5674-eus,54,0.0,0.0
+Resource,/providers/Microsoft.Capacity/reservationOrders/76a36095-1eca-48ac-a578-c4ce775edeaa/reservations/,1,20.64,0.0
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/defaultresourcegroup-sea/providers/microsoft.operationalinsights/workspaces/defaultworkspace-9ec51cfd-5ca7-4d76-8101-dd0a4abc5674-sea,54,0.0,0.0
+Resource,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/ClancyTest/providers/Microsoft.StorageSync/storageSyncServices/AFSYNCTEST,57,0.0,0.0
+Resource,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/foothold/providers/microsoft.web/sites/foothold,57,0.0,0.0
+Resource,/subscriptions/ed570627-0265-4620-bb42-bae06bcfa914/resourcegroups/watchtower9/providers/microsoft.web/sites/watchtower9,19,0.0,0.0
+Service/Product,Fabric Capacity - Available Capacity Usage - CU - US West 2,19,20550.1654328125,20550.1654328125
+Service/Product,SQL Database Single/Elastic Pool Business Critical - SQL License - vCore,113,1507.125,1507.125
+Service/Product,SQL Database Single/Elastic Pool Business Critical - Compute Gen5 - 1 vCore - vCore - US West 2,57,1355.232,1355.232
+Service/Product,SSIS Standard D-series v3 VM - D8 v3 AHB,19,1032.7,1032.7
+Service/Product,Azure App Service Isolated Plan - Stamp Fee - US West,19,692.16,692.16
+Service/Product,SQL Server Enterprise - 1-4 vCPU VM License,20,665.9750295,665.9750295
+Service/Product,Azure App Service Isolated Plan - Stamp Fee - US South Central,57,640.192,640.192
+Service/Product,Azure Synapse Analytics Data Explorer - 1 vCore - vCore - Preview - US East 2,114,585.076857675,585.076857675
+Service/Product,VPN Gateway - VpnGw3 - Gateway,19,560.0,560.0
+Service/Product,Premium SSD Managed Disks - P30 LRS - US West 2,190,458.44733952,458.44733952
+Service/Product,Virtual Machines Dv2/DSv2 Series - D2 v2/DS2 v2 - US East,732,259.665944728,396.453980728
+Service/Product,Premium SSD Managed Disks - P30 LRS - US West,76,336.45002495999995,336.45002495999995
+Service/Product,SQL Database SingleDB/Elastic Pool Hyperscale - Compute Gen5 - 1 vCore - vCore - US West 2,19,325.86544000000004,325.86544000000004
+Service/Product,SQL Database Single/Elastic Pool General Purpose - Compute Gen5 - 1 vCore - vCore - US East,114,271.168,271.168
+Service/Product,SQL Managed Instance General Purpose - Compute Gen5 - 1 vCore- vCore - US West 2,20,271.168,271.168
+Service/Product,Azure App Service Isolated Plan - I2 - US South Central,57,268.8,268.8
+Service/Product,Virtual Machines Dv2/DSv2 Series - D12 v2/DS12 v2 - US West 2,39,267.002022547,267.002022547
+Service/Product,SQL Database Single/Elastic Pool General Purpose - SQL License - vCore,160,261.3384,261.3384
+Service/Product,Virtual Machines Dv2/DSv2 Series - D4 v2/DS4 v2 - US West,85,0.0,245.8163093964004
+Service/Product,Premium SSD Managed Disks - P10 LRS - US East,975,208.31303871,208.31303871
+Service/Product,General Block Blob v2 Hierarchical Namespace - Hot RA-GRS - Data Stored - US East 2,57,208.0454735061,208.0454735061
+Service/Product,Virtual Machines Dv3/DSv3 Series - D8 v3/D8s v3 - CA Central,21,198.453217464,198.453217464
+Service/Product,Azure Kubernetes Service - Standard Uptime SLA,228,179.13816559677593,179.13816559677593
+Service/Product,Microsoft Defender for Servers - Standard P2 Node,769,179.07999999999998,179.07999999999998
+Service/Product,Fabric Capacity - Available Capacity Usage - CU - US West Central,57,178.79999999999998,178.79999999999998
+Service/Product,SQL Server Standard - 1-4 vCPU VM License,19,176.79999999999998,176.79999999999998
+Service/Product,SQL Database SingleDB/Elastic Pool Hyperscale - SQL License - vCore,37,168.00300000000001,168.00300000000001
+Service/Product,Microsoft Defender for Containers - Standard vCore vCore Pack,342,167.59210000000002,167.59210000000002
+Service/Product,Virtual Machines Dv3/DSv3 Series - D2 v3/D2s v3 - US South Central,231,45.6298568,159.20872055375
+Service/Product,Load Balancer - Standard Included LB Rules and Outbound Rules,4603,156.44999305555555,156.44999305555555
+Service/Product,Virtual Machines Dv3/DSv3 Series - D2 v3/D2s v3 - US East,85,128.337616992,153.94780425074399
+Service/Product,Azure Database for MySQL Flexible Server General Purpose Ddsv4 Series Compute - 1 vCore - vCore - US East,57,152.19,152.19
+Service/Product,Virtual Machines BS Series - B2ms - US East,247,148.32814433493334,148.32914433493332
+Service/Product,SQL Managed Instance General Purpose - SQL License - vCore,39,146.916,146.916
+Service/Product,SQL Database Single/Elastic Pool General Purpose - Compute Gen5 - 1 vCore - vCore - US West 2,19,135.584,135.584
+Service/Product,Azure App Service Isolated Plan - Front End,57,134.4,134.4
+Service/Product,Premium SSD Managed Disks - P20 LRS - UK West,114,110.50025597999999,110.50025597999999
+Service/Product,Standard HDD Managed Disks - S50 - LRS - Disk - FR Central,57,98.11362624,98.11362624
+Service/Product,IP Addresses - Standard IPv4 Static Public IP,1957,95.905,95.905
+Service/Product,Application Gateway Standard v2 - Fixed Cost - US East,57,89.6,89.6
+Service/Product,Virtual Machines Dsv4 Series - D4s v4 - US East,69,85.68320486399999,85.68320486399999
+Service/Product,VPN Gateway - VpnGw1 - Gateway,57,85.11999999999999,85.11999999999999
+Service/Product,Log Analytics - Pay-as-you-go Data Analyzed,54,84.5939215999,84.5939215999
+Service/Product,Virtual Machines Dv3/DSv3 Series - D4 v3/D4s v3 - AP East,20,0.0,81.213910038902
+Service/Product,Azure App Service Standard Plan - S1 - Dev/Test,171,80.52,80.52
+Service/Product,ExpressRoute - Premium - Metered Data - 50 Mbps Circuit - Zone 1,19,78.21333333333308,78.21333333333308
+Service/Product,Premium Functions - vCPU Duration - US Central,58,77.32497632311978,77.32997632311978
+Service/Product,Virtual Machines BS Series - B4ms - US East,66,74.179889464,74.179889464
+Service/Product,Application Gateway Standard v2 - Capacity Units - US East,57,71.67999999999999,71.67999999999999
+Service/Product,Virtual Machines Dv2/DSv2 Series - D11 v2/DS11 v2 - US East 2,1341,66.603,66.603
+Service/Product,Virtual Machines Dv2/DSv2 Series - D2 v2/DS2 v2 - US Central,61,65.25745359597101,65.25845359597102
+Service/Product,Azure Synapse Analytics Serverless Apache Spark Pool - Memory Optimized - vCore - US East 2 - Promo,57,64.57055262,64.57055262
+Service/Product,Microsoft Defender for SQL - Standard Node,323,62.923387096774256,62.923387096774256
+Service/Product,Premium SSD Managed Disks - P10 LRS - US West,95,61.3249056,61.3249056
+Service/Product,Microsoft Defender for Storage - Standard Node,570,59.897999999999996,59.897999999999996
+Service/Product,Virtual Machines BS Series - B2s - US East,272,54.679940844440644,55.114940844440646
+Service/Product,Microsoft Defender for App Service - Standard Node,342,53.66,53.66
+Service/Product,Log Analytics - Pay-as-you-go Data Retention,54,46.91828949681436,46.91828949681436
+Service/Product,Azure AI Search - Basic Unit,19,45.248,45.248
+Service/Product,Premium SSD Managed Disks - P10 LRS - US West 2,114,44.57956608,44.57956608
+Service/Product,Virtual Machines BS Series - B2ms - US West,20,44.3390952512,44.3390952512
+Service/Product,Container Instances - Standard vCPU Duration - US East 2,57,36.12609308186553,36.12609308186553
+Service/Product,Azure Database for MySQL Flexible Server Burstable BS Series Compute - B2S - US Central,57,34.27064,34.27064
+Service/Product,API Management - Developer Unit,19,29.4784,29.4784
+Service/Product,Load Balancer - Standard Overage LB Rules and Outbound Rules,228,26.9,26.9
+Service/Product,Virtual Machines A Series - A1 - US North Central,20,26.75900112,26.75900112
+Service/Product,Premium Page Blob - P10 LRS - Disk - US Central,57,24.52996224,24.52996224
+Service/Product,Premium SSD Managed Disks - P10 LRS - US Central,114,24.52996224,24.52996224
+Service/Product,Premium SSD Managed Disks - P4 LRS - US South Central,152,23.8885776,23.8885776
+Service/Product,SQL Database Single/Elastic Pool General Purpose - Storage - Data Stored - US West 2,19,22.455141129032263,22.455141129032263
+Service/Product,IP Addresses - Basic IPv4 Dynamic Public IP,285,21.508,21.508
+Service/Product,Tables - LRS Data Stored,8511,19.49001246,19.49001246
+Service/Product,Premium Functions - Memory Duration - US Central,58,19.237998811555023,19.242998811555022
+Service/Product,Premium SSD Managed Disks - P4 LRS - US East,171,16.41882729,16.41882729
+Service/Product,SQL Database Single/Elastic Pool Business Critical - Storage - Data Stored - US West 2,57,15.975672043010759,15.975672043010759
+Service/Product,IP Addresses - Standard IPv4 Static Public IP - Dev/Test,4239,15.635,15.635
+Service/Product,SQL Managed Instance General Purpose - Storage - Data Stored - US West 2,20,15.476774193548387,15.476774193548387
+Service/Product,Premium SSD Managed Disks - P10 LRS - UK West,57,14.868078240000001,14.868078240000001
+Service/Product,Premium SSD Managed Disks - P10 LRS - FR Central,57,14.801850720000001,14.801850720000001
+Service/Product,Standard HDD Managed Disks - S20 - LRS - Disk - US West,57,13.54063872,13.54063872
+Service/Product,Virtual Network Private Link - Standard Private Endpoint,171,13.41,13.41
+Service/Product,Premium SSD Managed Disks - P4 LRS - US West,152,13.110173730000001,13.110173730000001
+Service/Product,Premium Page Blob - P10 LRS - Disk - US North Central,19,12.26498112,12.26498112
+Service/Product,Premium SSD Managed Disks - P10 LRS - AP Southeast,57,12.23760393,12.23760393
+Service/Product,Premium SSD Managed Disks - P10 LRS - US East 2,1335,11.0764416,11.0764416
+Service/Product,Azure Load Testing - Standard Load Testing Resource - US East,3,10.0,10.0
+Service/Product,Microsoft Defender for Resource Manager - Per node Std Node,95,9.246,9.246
+Service/Product,SQL Database Single Basic - DTU,171,8.962333333333333,8.962333333333333
+Service/Product,Container Instances - Standard Memory Duration - US East 2,57,8.951178240794277,8.951178240794277
+Service/Product,Log Analytics - Pay-as-you-go Data Ingestion,57,8.7930448057,8.7930448057
+Service/Product,Insight and Analytics - Standard Node,18,8.70967741935483,8.70967741935483
+Service/Product,Virtual Machines BS Series - B2s - US Central,20,0.0,8.323168252460924
+Service/Product,Standard HDD Managed Disks - S10 - LRS - Disk - US Central,114,7.31791872,7.31791872
+Service/Product,Az DB for MySQL Flexible Server Storage - Data Stored - US East,57,6.893817204301078,6.893817204301078
+Service/Product,Standard SSD Managed Disks - E10 - LRS - Disk - UK West,19,6.585860159999999,6.585860159999999
+Service/Product,Azure Synapse Analytics Storage - Standard ZRS - Data Stored - Preview - US East 2,96,6.3150972233000005,6.3150972233000005
+Service/Product,Container Registry - Basic - Registry Units,114,6.19596610983234,6.19596610983234
+Service/Product,Standard SSD Managed Disks - E10 - LRS - Disk - US Central,57,5.9738112,5.9738112
+Service/Product,Azure App Service Shared Plan - Preview - UK South,19,5.811,5.811
+Service/Product,Premium SSD Managed Disks - P6 LRS - US East 2,1335,5.736014399999999,5.736014399999999
+Service/Product,SQL Database Single/Elastic Pool General Purpose - Storage - Data Stored - US East,114,5.7356559139784835,5.7356559139784835
+Service/Product,IP Addresses - Basic IPv4 Dynamic Public IP - Dev/Test,114,5.376,5.376
+Service/Product,Microsoft Defender for MySQL - Standard Node,36,5.3629032258064555,5.3629032258064555
+Service/Product,Standard SSD Managed Disks - E2 - LRS - Disk - US East,684,4.4786916,4.4786916
+Service/Product,Virtual Machines DSv3 Series - D2s v3 Spot Hours - US West,22,4.4495005899999995,4.4495005899999995
+Service/Product,Azure Data Lake Storage Gen2 Hierarchical Namespace - Hot RA-GRS - Data Stored - US East 2,57,4.0536179676,4.0536179676
+Service/Product,Premium SSD Managed Disks - P4 LRS - UK West,19,3.9612335400000003,3.9612335400000003
+Service/Product,Standard HDD Managed Disks - S10 - LRS - Disk - US West,57,3.65895936,3.65895936
+Service/Product,Premium SSD Managed Disks - P4 LRS - AP East,57,3.6091775999999998,3.6091775999999998
+Service/Product,Virtual Machines BS Series - B1s - US South Central,78,20.64,3.59862
+Service/Product,Premium SSD Managed Disks - P4 LRS - CA Central,19,3.2929300799999996,3.2929300799999996
+Service/Product,Premium SSD Managed Disks - P4 LRS - KR Central,19,3.27937344,3.27937344
+Service/Product,Premium SSD Managed Disks - P4 LRS - US Central,19,3.27937344,3.27937344
+Service/Product,Tables - LRS Data Stored - KR Central,19,3.177984942,3.177984942
+Service/Product,Load Balancer - Standard Data Processed,1854,3.137259729811933,3.137259729811933
+Service/Product,Backup - Azure VM - Protected Instances - AP Southeast,57,3.01075268816896,3.01075268816896
+Service/Product,Backup - Azure VM - Protected Instances - KR Central,19,3.0040322580614403,3.0040322580614403
+Service/Product,Premium SSD Managed Disks - P4 LRS - US West 2,57,2.9935728000000004,2.9935728000000004
+Service/Product,Standard SSD Managed Disks - E6 - LRS - Disk - US Central,57,2.9869056,2.9869056
+Service/Product,Premium SSD Managed Disks - P4 LRS - US East 2,57,2.9869056,2.9869056
+Service/Product,Standard SSD Managed Disks - E1 - LRS - Disk - US East,912,2.9864889000000003,2.9864889000000003
+Service/Product,Premium ADLS Gen2 Hierarchical Namespace - LRS - Data Stored - US West,209,2.9544260849999997,2.9544260849999997
+Service/Product,Microsoft Defender for Resource Manager - Standard Events,152,2.507204,2.507204
+Service/Product,SQL Database SingleDB Hyperscale - Storage - Data Stored - US West 2,19,2.3924731182795678,2.3924731182795678
+Service/Product,Azure Database for MySQL Single Server General Purpose - Storage - Data Stored - US East,21,2.334005376344087,2.334005376344087
+Service/Product,Standard HDD Managed Disks - S6 - LRS - Disk - UK West,57,2.0534976,2.0534976
+Service/Product,Standard HDD Managed Disks - S6 - LRS - Disk - US East 2,1338,1.858482,1.858482
+Service/Product,Files - LRS - Write Operations,171,1.8035115,1.8035115
+Service/Product,Backup - Azure Files - Protected Instances - US Central,57,1.802419354838205,1.802419354838205
+Service/Product,Tables - LRS Data Stored - UK West,57,1.6935363984,1.6935363984
+Service/Product,IP Addresses - Basic IPv4 Static Public IP,19,1.6128,1.6128
+Service/Product,Az DB for MySQL Flexible Server Storage - Data Stored - US Central,57,1.56209677419354,1.56209677419354
+Service/Product,Fabric Capacity - KQL Database Capacity Usage - CU - US West 2,19,1.5145671875,1.5145671875
+Service/Product,Premium Block Blob v2 Hierarchical Namespace - LRS - Data Stored - US West 2,152,1.37134545,1.37134545
+Service/Product,Files - LRS Data Stored,266,1.30508928,1.30508928
+Service/Product,Standard SSD Managed Disks - E4 - LRS - Disk Operations,1140,1.2911049999999997,1.2911049999999997
+Service/Product,Standard Page Blob - LRS Data Stored,133,1.28452095,1.28452095
+Service/Product,Tiered Block Blob - Hot RA-GRS - Data Stored - US East 2,76,1.2081638016,1.2081638016
+Service/Product,Tiered Block Blob - Hot LRS - Data Stored - US East,665,1.1930499277,1.1930499277
+Service/Product,General Block Blob - LRS Data Stored - KR Central,19,1.0277788751999999,1.0277788751999999
+Service/Product,Standard HDD Managed Disks - S4 - LRS - Disk - US West,19,0.9520761600000001,0.9520761600000001
+Service/Product,Standard HDD Managed Disks - S4 - LRS - Disk - US North Central,19,0.9520761600000001,0.9520761600000001
+Service/Product,Azure DNS - Private Zone,171,0.901881720430133,0.901881720430133
+Service/Product,Tiered Block Blob - Hot LRS - Data Stored - AP Southeast,57,0.8689321984,0.8689321984
+Service/Product,Azure Data Factory v2 - Cloud - Orchestration Activity Runs,291,0.844,0.844
+Service/Product,Azure Data Factory v2 - Cloud - Data Movement,57,0.833333333333331,0.833333333333331
+Service/Product,Backup - GRS Data Stored - AP Southeast,57,0.56306286568588,0.56306286568588
+Service/Product,Premium Block Blob v2 Hierarchical Namespace - LRS - Data Stored - US West,57,0.56104698,0.56104698
+Service/Product,Bandwidth Inter-Region - Inter Continent Data Transfer Out - NAM or EU To Any - Intercontinental,874,0.501617287362117,0.501617287362117
+Service/Product,Tiered Block Blob - Hot LRS - Data Stored - US East 2,76,0.4486011712,0.4486011712
+Service/Product,Logic Apps - Consumption Data Retention,18,0.392838074415918,0.392838074415918
+Service/Product,Standard SSD Managed Disks - E2 - LRS - Disk - US West,57,0.3733632,0.3733632
+Service/Product,Microsoft Defender for Key Vault - Per node Std Node,82,0.34748,0.34748
+Service/Product,Rtn Preference: MGN - Standard Data Transfer Out,2953,0.302246231491105,0.302246231491105
+Service/Product,Azure DNS - Public Zone,57,0.301075268817213,0.301075268817213
+Service/Product,Microsoft Defender for Storage - Standard Transactions,17441,0.279102,0.279102
+Service/Product,General Block Blob - LRS Data Stored,171,0.23565333119999998,0.23565333119999998
+Service/Product,Standard HDD Managed Disks - S4 - LRS - Disk Operations,1379,0.22510125,0.22510125
+Service/Product,Files - Read Operations,241,0.1803651,0.1803651
+Service/Product,Files - Protocol Operations,171,0.18033375000000001,0.18033375000000001
+Service/Product,Backup - GRS Data Stored - KR Central,19,0.170797221949967,0.170797221949967
+Service/Product,General Block Blob v2 Hierarchical Namespace - Hot LRS - Data Stored - US East,57,0.1614615444,0.1614615444
+Service/Product,Azure Synapse Analytics Pipelines - Azure Hosted IR - Orchestration Activity Runs,57,0.14200000000000002,0.14200000000000002
+Service/Product,Tiered Block Blob - Hot LRS - Data Stored - US Central,114,0.1380524496,0.1380524496
+Service/Product,Tiered Block Blob - Cool LRS - Data Stored - US East 2,19,0.13556281,0.13556281
+Service/Product,Microsoft Defender for Storage - Malware Scanning Data Ingested,144,0.133765122480698,0.133765122480698
+Service/Product,Tiered Block Blob - Hot LRS - Data Stored - CA Central,38,0.120518068,0.120518068
+Service/Product,Tiered Block Blob - Hot RA-GRS - Data Stored - US North Central,57,0.0959663392,0.0959663392
+Service/Product,Files v2 - Cool LRS - Data Stored - US Central,57,0.093125745,0.093125745
+Service/Product,General Block Blob - Read Operations,907,0.074228508,0.074228508
+Service/Product,General Block Blob - GRS Data Stored - BR South,19,0.06298677,0.06298677
+Service/Product,Bandwidth Inter-Region - Intra Continent Data Transfer Out - North America,7572,0.0564647266170391,0.0564647266170391
+Service/Product,Tiered Block Blob - LRS - List and Create Container Operations - US East,6091,0.04012,0.04012
+Service/Product,Rtn Preference: MGN - Standard Data Transfer Out - AU East,57,0.0396044562757,0.0396044562757
+Service/Product,Bandwidth Inter-Region - Intra Continent Data Transfer Out - Asia,57,0.034642523378135,0.034642523378135
+Service/Product,Premium ADLS Gen2 Hierarchical Namespace - LRS - Iterative Read Operations - US West 2,19,0.02829252,0.02829252
+Service/Product,Tiered Block Blob - Hot LRS - Data Stored - CA East,57,0.0268624544,0.0268624544
+Service/Product,Azure Data Lake Storage Gen2 Hierarchical Namespace - Hot GRS - Iterative Read Operations - US East 2,57,0.022802,0.022802
+Service/Product,Tables - Batch Write Operations,10268,0.020289888,0.020289888
+Service/Product,Log Analytics - Pay-as-you-go Data Ingestion - US West,19,0.02007433376,0.02007433376
+Service/Product,Storage - Bandwidth - Geo-Replication v2 Data Transfer - US East 2,57,0.01862878,0.01862878
+Service/Product,General Block Blob v2 Hierarchical Namespace - Hot RA-GRS - Data Stored - US West 2,19,0.0164887092,0.0164887092
+Service/Product,Files - List Operations,5323,0.0161625,0.0161625
+Service/Product,Azure Data Lake Storage Gen2 Hierarchical Namespace - Hot GRS - Write Operations - US East 2,57,0.013364000000000001,0.013364000000000001
+Service/Product,Tiered Block Blob - All Other Operations - US East,8208,0.0126748,0.0126748
+Service/Product,Tiered Block Blob - Hot LRS - Data Stored - US West,57,0.0117492122,0.0117492122
+Service/Product,Azure Data Factory v2 - Cloud - Pipeline Activity,117,0.011583333333333,0.011583333333333
+Service/Product,Premium Block Blob v2 Hierarchical Namespace - LRS - List and Create Container Operations - US West 2,634,0.0099775,0.0099775
+Service/Product,Premium Block Blob v2 Hierarchical Namespace - LRS - List and Create Container Operations - US West,321,0.0084669,0.0084669
+Service/Product,Standard Page Blob - Disk Read Operations,114,0.007749,0.007749
+Service/Product,Tiered Block Blob - LRS - List and Create Container Operations - US Central,465,0.0061400000000000005,0.0061400000000000005
+Service/Product,Premium Block Blob v2 Hierarchical Namespace - LRS - Data Stored - US East,57,0.005376000000000001,0.005376000000000001
+Service/Product,Premium ADLS Gen2 Hierarchical Namespace - LRS - All Other Operations - US West,57,0.005044071,0.005044071
+Service/Product,Tiered Block Blob - GRS - List and Create Container Operations - US East 2,91,0.00489,0.00489
+Service/Product,Tiered Block Blob - LRS - List and Create Container Operations - US West,310,0.004829,0.004829
+Service/Product,Logic Apps - Consumption Standard Connector Actions,18,0.0045000000000000005,0.0045000000000000005
+Service/Product,General Block Blob - LRS Data Stored - UK West,57,0.004114432,0.004114432
+Service/Product,Standard Page Blob - Disk Write Operations,114,0.0038745,0.0038745
+Service/Product,Files - LRS Data Stored - CA Central,19,0.003776256,0.003776256
+Service/Product,Azure Data Factory v2 - Cloud - Read Write Operations,892,0.0035900000000000003,0.0035900000000000003
+Service/Product,General Block Blob v2 Hierarchical Namespace - Hot RA-GRS - Data Stored - US West,19,0.003528448,0.003528448
+Service/Product,Tiered Block Blob - GRS - List and Create Container Operations - US Central,76,0.0034100000000000003,0.0034100000000000003
+Service/Product,General Block Blob v2 Hierarchical Namespace - Hot GRS - Write Operations - US East 2,57,0.003393,0.003393
+Service/Product,Premium ADLS Gen2 Hierarchical Namespace - LRS - Read Operations - US West,57,0.003325821,0.003325821
+Service/Product,Tiered Block Blob - Cool - Data Retrieval - US East 2,19,0.00329479,0.00329479
+Service/Product,Microsoft Defender for Key Vault - Standard Transactions,1108,0.002752,0.002752
+Service/Product,Tables - GRS - Batch Write Operations,722,0.002437416,0.002437416
+Service/Product,Tiered Block Blob - GRS - List and Create Container Operations - US West 2,111,0.00234,0.00234
+Service/Product,Queues v2 - LRS - Class 1 Operations - US East,3367,0.0020252,0.0020252
+Service/Product,Tiered Block Blob - GRS - List and Create Container Operations - US West,90,0.002013,0.002013
+Service/Product,Azure Data Lake Storage Gen2 Hierarchical Namespace - Hot GRS - Iterative Read Operations - US West,19,0.0019448,0.0019448
+Service/Product,Tiered Block Blob - Index Tags - US East,114,0.0019413,0.0019413
+Service/Product,Tiered Block Blob - LRS - List and Create Container Operations - US West 2,52,0.00192,0.00192
+Service/Product,Tiered Block Blob - GRS - List and Create Container Operations - US North Central,57,0.00186,0.00186
+Service/Product,Tiered Block Blob - LRS - List and Create Container Operations - CA Central,38,0.0018535,0.0018535
+Service/Product,Tiered Block Blob - LRS - List and Create Container Operations - US East 2,102,0.001845,0.001845
+Service/Product,Tiered Block Blob - GRS - List and Create Container Operations - EU West,57,0.0018144,0.0018144
+Service/Product,Event Grid - Standard Operations,258,0.0018084,0.0018084
+Service/Product,Tables - RA-GRS Data Stored,177,0.001768725,0.001768725
+Service/Product,Azure Data Lake Storage Gen2 Hierarchical Namespace - Hot - Iterative Read Operations - UK West,24,0.00174876,0.00174876
+Service/Product,Azure Data Lake Storage Gen2 Hierarchical Namespace - Hot GRS - Iterative Read Operations - US West 2,19,0.001742,0.001742
+Service/Product,Azure Synapse Analytics Pipelines - Azure Hosted IR - External Pipeline Activity,57,0.001545833333331,0.001545833333331
+Service/Product,Azure Data Lake Storage Gen2 Hierarchical Namespace - Hot - Other Operations - US East 2,57,0.0014508,0.0014508
+Service/Product,Tiered Block Blob - Hot LRS - Data Stored - US West 2,38,0.0014081249,0.0014081249
+Service/Product,Premium Block Blob v2 Hierarchical Namespace - LRS - List and Create Container Operations - US East,184,0.0013195,0.0013195
+Service/Product,General Block Blob - GRS Data Stored,57,0.0013016640000000001,0.0013016640000000001
+Service/Product,Key Vault - Operations,196,0.001227,0.001227
+Service/Product,Azure DNS - Public Queries,84,0.001198,0.001198
+Service/Product,Tiered Block Blob - LRS - List and Create Container Operations - CA East,57,0.001177,0.001177
+Service/Product,Premium ADLS Gen2 Hierarchical Namespace - LRS - Iterative Read Operations - US West,44,0.00103008,0.00103008
+Service/Product,Unassigned,19,0.0,0.0009999999999999
+Service/Product,Log Analytics - Pay-as-you-go Data Ingestion - US South Central,1,0.000970352432821,0.000970352432821
+Service/Product,Azure Data Lake Storage Gen2 Hierarchical Namespace - Hot - Iterative Read Operations - US East,108,0.0009425,0.0009425
+Service/Product,OneLake - OneLake Cache Data Stored - US West 2,19,0.000879145380006,0.000879145380006
+Service/Product,Tiered Block Blob - LRS - List and Create Container Operations - AP Southeast,57,0.00084,0.00084
+Service/Product,General Block Blob v2 Hierarchical Namespace - Hot LRS - Data Stored - UK West,21,0.0008053323,0.0008053323
+Service/Product,Tiered Block Blob - Hot LRS - Write Operations - US East,114,0.000755,0.000755
+Service/Product,Tiered Block Blob - All Other Operations - US Central,550,0.0007484,0.0007484
+Service/Product,Azure Data Lake Storage Gen2 Hierarchical Namespace - Hot - Read Operations - US East 2,57,0.0007191599999999999,0.0007191599999999999
+Service/Product,Tiered Block Blob - All Other Operations - CA East,57,0.00068992,0.00068992
+Service/Product,Tiered Block Blob - Index Tags - CA East,57,0.000687528,0.000687528
+Service/Product,Tiered Block Blob - Cool - Read Operations - US East 2,19,0.000684,0.000684
+Service/Product,Tiered Block Blob - GRS - List and Create Container Operations - US East,54,0.00068,0.00068
+Service/Product,Tiered Block Blob - All Other Operations - US West,454,0.00066396,0.00066396
+Service/Product,Premium ADLS Gen2 Hierarchical Namespace - LRS - MetaData Storage - US West,57,0.00052533,0.00052533
+Service/Product,Tables - Read Operations,6169,0.000518148,0.000518148
+Service/Product,Tiered Block Blob - All Other Operations - US East 2,209,0.0005147999999999999,0.0005147999999999999
+Service/Product,Tiered Block Blob - Hot LRS - Write Operations - US West,54,0.0005059999999999999,0.0005059999999999999
+Service/Product,Standard Page Blob v2 - LRS Data Stored - US Central,57,0.00050175,0.00050175
+Service/Product,Logic Apps - Consumption Built-in Actions,18,0.00045000000000000004,0.00045000000000000004
+Service/Product,Tables - GRS Data Stored - BR South,19,0.000449196,0.000449196
+Service/Product,Premium Block Blob v2 Hierarchical Namespace - LRS - Write Operations - US West,57,0.00042328,0.00042328
+Service/Product,Azure Data Lake Storage Gen2 Hierarchical Namespace - Hot - Read Operations - UK West,6,0.00036722,0.00036722
+Service/Product,Bandwidth Inter-Region - Inter Continent Data Transfer Out - LATAM To Any - Intercontinental,19,0.00035759999999999996,0.00035759999999999996
+Service/Product,Premium Block Blob v2 Hierarchical Namespace - LRS - All Other Operations - US West 2,664,0.000354172,0.000354172
+Service/Product,General Block Blob v2 Hierarchical Namespace - Hot - Write Operations - UK West,21,0.0003388,0.0003388
+Service/Product,Premium Block Blob v2 Hierarchical Namespace - LRS - Write Operations - US West 2,18,0.00032832,0.00032832
+Service/Product,Premium Block Blob v2 Hierarchical Namespace - LRS - All Other Operations - US West,341,0.000286296,0.000286296
+Service/Product,Queues v2 - LRS - Class 1 Operations - US Central,339,0.00027319999999999997,0.00027319999999999997
+Service/Product,Tiered Block Blob - Hot LRS - Write Operations - CA East,57,0.000264,0.000264
+Service/Product,Premium Block Blob v2 Hierarchical Namespace - LRS - List and Create Container Operations - US Central,66,0.0002496,0.0002496
+Service/Product,Tiered Block Blob - All Other Operations - US West 2,170,0.00023799999999999998,0.00023799999999999998
+Service/Product,Queues v2 - LRS - Class 1 Operations - US West,210,0.0002284,0.0002284
+Service/Product,General Block Blob v2 Hierarchical Namespace - Hot - Other Operations - US East 2,57,0.000218,0.000218
+Service/Product,Tables - GRS - Batch Write Operations - NO East,19,0.00021494880000000002,0.00021494880000000002
+Service/Product,Premium ADLS Gen2 Hierarchical Namespace - LRS - Write Operations - US West,57,0.00021312,0.00021312
+Service/Product,Tiered Block Blob - Hot LRS - Write Operations - US West 2,9,0.00021,0.00021
+Service/Product,Azure Data Lake Storage Gen2 Hierarchical Namespace - Hot RA-GRS - Index - US East 2,57,0.00020272980000000002,0.00020272980000000002
+Service/Product,Tiered Block Blob - Hot GRS - Write Operations - US North Central,54,0.00018,0.00018
+Service/Product,General Block Blob v2 Hierarchical Namespace - Hot - Other Operations - US East,114,0.00017,0.00017
+Service/Product,Tables - LRS Data Stored - FR Central,57,0.0001694992,0.0001694992
+Service/Product,Tables - LRS Data Stored - CA East,57,0.000167,0.000167
+Service/Product,Queues v2 - GRS - Class 1 Operations - US West 2,72,0.0001616,0.0001616
+Service/Product,Tables - GRS Data Stored,19,0.00016128,0.00016128
+Service/Product,Queues v2 - GRS - Class 1 Operations - US West,72,0.0001608,0.0001608
+Service/Product,Premium Block Blob v2 Hierarchical Namespace - LRS - All Other Operations - US East,302,0.000159796,0.000159796
+Service/Product,General Block Blob v2 Hierarchical Namespace - Hot - Other Operations - UK West,24,0.0001512,0.0001512
+Service/Product,Queues v2 - GRS - Class 1 Operations - US East 2,69,0.0001472,0.0001472
+Service/Product,Tiered Block Blob - All Other Operations - US North Central,57,0.0001416,0.0001416
+Service/Product,Queues v2 - LRS - Class 1 Operations - US East 2,99,0.0001404,0.0001404
+Service/Product,Files - GRS Data Stored,57,0.0001344,0.0001344
+Service/Product,Premium ADLS Gen2 Hierarchical Namespace - LRS - Data Stored - US East,57,0.0001344,0.0001344
+Service/Product,General Block Blob - List and Create Container Operations,851,0.00012704399999999999,0.00012704399999999999
+Service/Product,Tiered Block Blob - Hot RA-GRS - Data Stored - US West,57,0.0001180032,0.0001180032
+Service/Product,Standard Page Blob - LRS Data Stored - UK West,36,0.00011725559999999999,0.00011725559999999999
+Service/Product,Queues v2 - LRS - Class 1 Operations - US West 2,48,0.0001076,0.0001076
+Service/Product,Bandwidth Inter-Region - Intra Continent Data Transfer Out - Europe,91,8.994e-05,8.994e-05
+Service/Product,Tiered Block Blob - All Other Operations - EU West,57,8.643000000000001e-05,8.643000000000001e-05
+Service/Product,Queues - LRS - Class 1 Operations,678,8.5428e-05,8.5428e-05
+Service/Product,Tiered Block Blob - Hot - Read Operations - US East,87,8.12e-05,8.12e-05
+Service/Product,Queues v2 - LRS - Class 1 Operations - CA Central,36,8.12e-05,8.12e-05
+Service/Product,Bandwidth Inter-Region - Inter Continent Data Transfer Out - ASIA To Any - Intercontinental,108,8.09429678239e-05,8.09429678239e-05
+Service/Product,Queues v2 - GRS - Class 1 Operations - US North Central,54,7.999999999999999e-05,7.999999999999999e-05
+Service/Product,Queues v2 - GRS - Class 1 Operations - US Central,54,7.999999999999999e-05,7.999999999999999e-05
+Service/Product,Queues v2 - GRS - Class 1 Operations - EU West,54,7.999999999999999e-05,7.999999999999999e-05
+Service/Product,General Block Blob v2 Hierarchical Namespace - Hot - Other Operations - US West,19,7.68e-05,7.68e-05
+Service/Product,Tiered Block Blob - All Other Operations - AP Southeast,57,7.48e-05,7.48e-05
+Service/Product,Premium Block Blob v2 Hierarchical Namespace - LRS - All Other Operations - US Central,114,7.412e-05,7.412e-05
+Service/Product,Azure Monitor - Notifications Push Notification,5,6.000000000000001e-05,6.000000000000001e-05
+Service/Product,Azure Monitor - Emails,9,6.000000000000001e-05,6.000000000000001e-05
+Service/Product,Tiered Block Blob - All Other Operations - CA Central,38,4.8400000000000004e-05,4.8400000000000004e-05
+Service/Product,Queues v2 - LRS - Class 1 Operations - CA East,54,4.04e-05,4.04e-05
+Service/Product,Azure Data Lake Storage Gen2 Hierarchical Namespace - Hot - Other Operations - UK West,6,4.0326e-05,4.0326e-05
+Service/Product,Queues v2 - LRS - Class 1 Operations - AP Southeast,54,3.9999999999999996e-05,3.9999999999999996e-05
+Service/Product,Service Bus - Basic Messaging Operations,57,3.9099999999999995e-05,3.9099999999999995e-05
+Service/Product,Tiered Block Blob - Hot - Read Operations - CA East,57,3.872e-05,3.872e-05
+Service/Product,Tiered Block Blob - Cool LRS - Write Operations - US East 2,2,2e-05,2e-05
+Service/Product,Tiered Block Blob - All Other Operations - NO East,19,1.8920000000000002e-05,1.8920000000000002e-05
+Service/Product,General Block Blob v2 Hierarchical Namespace - Hot - Other Operations - US West 2,17,9e-06,9e-06
+Service/Product,Tiered Block Blob - Hot - Read Operations - US East 2,21,8.4e-06,8.4e-06
+Service/Product,Tiered Block Blob - Hot - Read Operations - US Central,57,7.6e-06,7.6e-06
+Service/Product,General Block Blob v2 Hierarchical Namespace - Hot - Read Operations - US West,3,7.2e-06,7.2e-06
+Service/Product,Tiered Block Blob - Archive LRS - Data Stored - US Central,57,6.258e-06,6.258e-06
+Service/Product,Premium Block Blob v2 Hierarchical Namespace - LRS - Read Operations - US West,57,4.977e-06,4.977e-06
+Service/Product,General Block Blob v2 Hierarchical Namespace - Hot - Read Operations - UK West,9,4.8e-06,4.8e-06
+Service/Product,Tiered Block Blob - Hot - Read Operations - CA Central,3,3.96e-06,3.96e-06
+Service/Product,Queues - GRS - Class 1 Operations,54,3.6e-06,3.6e-06
+Service/Product,Standard Page Blob v2 - LRS Data Stored - UK West,3,2.529e-06,2.529e-06
+Service/Product,General Block Blob - Write Operations,54,2.484e-06,2.484e-06
+Service/Product,Tables - Write Operations,13,4.32e-07,4.32e-07
+Service/Product,Azure App Service Free Plan - F1,494,0.0,0.0
+Service/Product,File Sync - Standard Server - Free - US Central,57,0.0,0.0
+Service/Product,General Block Blob v2 Hierarchical Namespace - Delete Operations - UK West,24,0.0,0.0
+Service/Product,Azure App Service Free Plan - Linux - F1,114,0.0,0.0
+Service/Product,Microsoft Defender for Storage - Free Transactions,1338,0.0,0.0
+Service/Product,Microsoft Defender for MySQL - Standard Trial Node,81,0.0,0.0
+Service/Product,Microsoft Defender CSPM - Trial - Nodes,67,0.0,0.0
+Service/Product,Insight and Analytics - Standard Data Included per Node,252,0.0,0.0
+Service/Product,Files - Delete Operations,54,0.0,0.0
+Service/Product,Storage - Bandwidth - Geo-Replication Data Transfer - US East,57,0.0,0.0
+Service/Product,Storage - Bandwidth - Geo-Replication Data Transfer - NO East,19,0.0,0.0
+Service/Product,Storage - Bandwidth - Geo-Replication Data Transfer - US East 2,133,0.0,0.0
+Service/Product,Storage - Bandwidth - Geo-Replication Data Transfer - US West 2,133,0.0,0.0
+Service/Product,Storage - Bandwidth - Geo-Replication Data Transfer - US Central,57,0.0,0.0
+Service/Product,Storage - Bandwidth - Geo-Replication Data Transfer - EU West,57,0.0,0.0
+Service/Product,Storage - Bandwidth - Geo-Replication Data Transfer - BR South,19,0.0,0.0
+Service/Product,Storage - Bandwidth - Geo-Replication Data Transfer - US North Central,57,0.0,0.0
+Service/Product,Storage - Bandwidth - Geo-Replication Data Transfer - US West Central,19,0.0,0.0
+Service/Product,Rtn Preference: MGN - Standard Data Transfer In,47,0.0,0.0
+Service/Product,SQL Managed Instance General Purpose - SQL License - Azure Hybrid Benefit - Standard Edition - Preview,127,0.0,0.0
+Service/Product,SQL Managed Instance Business Critical - SQL License - Azure Hybrid Benefit - Enterprise Edition - Preview,94,0.0,0.0
+Service/Product,Storage - Bandwidth - Geo-Replication Data Transfer - US West,190,0.0,0.0
+Service/Product,Azure Data Lake Storage Gen2 Hierarchical Namespace - Delete Operations,78,0.0,0.0
+Service/Product,App Configuration - Free Instance - US West,19,0.0,0.0
+Region,westus2,5902,26325.603811343888,26325.603811343888
+Region,EastUS,70347,2428.7495809734737,2591.5838042322175
+Region,WestUS,9352,2284.89952085419,2530.7158302505904
+Region,SouthCentralUS,1938,1298.7055806911937,1395.243064444944
+Region,EastUS2,27376,1102.8040974547998,1102.8040974547998
+Region,CentralUS,9480,574.2428776291148,582.5770458815757
+Region,canadaeast,1020,570.0925881345544,570.0925881345544
+Region,canadacentral,493,204.11456774831882,204.11456774831882
+Region,westcentralus,152,178.800302848,178.800302848
+Region,ukwest,1495,141.38551416529998,141.38551416529998
+Region,francecentral,402,112.9162601772,112.9162601772
+Region,eastasia,1055,20.422014931621657,101.63592497052366
+Region,uksouth,93,90.4049216869,90.4049216869
+Region,NorthCentralUs,1176,54.66087208710407,54.66087208710407
+Region,southeastasia,1506,21.15898195585484,21.15898195585484
+Region,All Regions,1667,12.960110989247346,12.960110989247346
+Region,koreacentral,205,10.660224485211407,10.660224485211407
+Region,northeurope,672,6.0406324548,6.0406324548
+Region,USSouth,57,3.584,3.584
+Region,uswest,19,3.584,3.584
+Region,brazilsouth,95,0.063988038,0.063988038
+Region,westeurope,558,0.003310134,0.003310134
+Region,Unassigned,19,0.0,0.0009999999999999
+Region,eastus2euap,117,0.000992573,0.000992573
+Region,norwayeast,76,0.0002786488,0.0002786488

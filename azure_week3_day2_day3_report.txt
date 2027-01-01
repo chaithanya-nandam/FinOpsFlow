@@ -1,0 +1,225 @@
+
+==========================================
+FINOPSFLOW WEEK 3 DAY 2 AND DAY 3
+AZURE ANALYTICS AND COST ALLOCATION
+==========================================
+
+=== DATASET INFORMATION ===
+Records: 135272
+Columns: 49
+
+=== COST VALIDATION ===
+BilledCost: 35445.859030004576
+EffectiveCost: 36040.596124704825
+BilledCost Difference: 0.0
+EffectiveCost Difference: 0.0
+Cost Validation: PASSED
+
+=== PREPARING ANALYTICS FIELDS ===
+Analytics Fields: PREPARED
+
+==========================================
+DAY 2 - AZURE COST ANALYTICS
+==========================================
+
+=== SERVICE/PRODUCT COST ANALYSIS ===
+                                                                                AnalysisService  Records   BilledCost  EffectiveCost
+                                    Fabric Capacity - Available Capacity Usage - CU - US West 2       19 20550.165433   20550.165433
+                       SQL Database Single/Elastic Pool Business Critical - SQL License - vCore      113  1507.125000    1507.125000
+SQL Database Single/Elastic Pool Business Critical - Compute Gen5 - 1 vCore - vCore - US West 2       57  1355.232000    1355.232000
+                                                       SSIS Standard D-series v3 VM - D8 v3 AHB       19  1032.700000    1032.700000
+                                          Azure App Service Isolated Plan - Stamp Fee - US West       19   692.160000     692.160000
+                                                    SQL Server Enterprise - 1-4 vCPU VM License       20   665.975030     665.975030
+                                 Azure App Service Isolated Plan - Stamp Fee - US South Central       57   640.192000     640.192000
+                  Azure Synapse Analytics Data Explorer - 1 vCore - vCore - Preview - US East 2      114   585.076858     585.076858
+                                                                 VPN Gateway - VpnGw3 - Gateway       19   560.000000     560.000000
+                                                Premium SSD Managed Disks - P30 LRS - US West 2      190   458.447340     458.447340
+
+=== RESOURCE COST ANALYSIS ===
+                                                                                                                                                      AnalysisResource  Records   BilledCost  EffectiveCost
+                                          /subscriptions/c9965926-e1b7-4bb1-87f0-f0f62ccb9ebb/resourceGroups/Haven/providers/Microsoft.Fabric/capacities/havencapacity       57 20551.680879   20551.680879
+                              /subscriptions/1CAAA5A3-2B66-438E-8AB4-BCE37D518C5D/resourceGroups/AHBTest/providers/Microsoft.Sql/servers/ahbtest2/databases/ahbtestfoo       99  1196.666909    1196.666909
+                                /subscriptions/1CAAA5A3-2B66-438E-8AB4-BCE37D518C5D/resourceGroups/AHBTest/providers/Microsoft.Sql/servers/ahbtest1/elasticPools/AHBEp      108  1179.880159    1179.880159
+                                        /SUBSCRIPTIONS/1CAAA5A3-2B66-438E-8AB4-BCE37D518C5D/RESOURCEGROUPS/AHBTEST/PROVIDERS/MICROSOFT.DATAFACTORY/FACTORIES/AHBTEST02       33  1032.700140    1032.700140
+                                     /subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/AHBTEST/providers/Microsoft.Compute/virtualMachines/SQLAHBonVM       40   799.324052     799.324052
+   /subscriptions/ed570627-0265-4620-bb42-bae06bcfa914/resourcegroups/watchdog/providers/microsoft.web/hostingenvironments/watchdogenv/monthlystampfee_for_watchdogenv       19   692.160000     692.160000
+/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourcegroups/webscreener/providers/microsoft.web/hostingenvironments/screenerenv/monthlystampfee_for_screenerenv       57   640.192000     640.192000
+   /subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/FinOpsHubsHack/providers/Microsoft.Synapse/workspaces/finopshubs-synpase/kustoPools/finopshack22      666   636.194624     636.194624
+                          /subscriptions/73c0021f-a37d-433f-8baa-7450cb54eea6/resourcegroups/celticqueen/providers/microsoft.network/virtualnetworkgateways/arcticring       19   560.000000     560.000000
+                                     /subscriptions/1CAAA5A3-2B66-438E-8AB4-BCE37D518C5D/resourceGroups/AHBTest/providers/Microsoft.Sql/servers/ahbtest1/databases/foo      114   501.785605     501.785605
+
+=== SUBSCRIPTION COST ANALYSIS ===
+                AnalysisSubscription  Records    BilledCost  EffectiveCost
+c9965926-e1b7-4bb1-87f0-f0f62ccb9ebb      169  2.055187e+04   20551.873644
+1caaa5a3-2b66-438e-8ab4-bce37d518c5d     6669  6.870524e+03    7104.422491
+64e355d7-997c-491d-b0c1-8414dccfcf42   101874  3.324524e+03    3324.524001
+ed570627-0265-4620-bb42-bae06bcfa914     8058  3.245697e+03    3225.056563
+73c0021f-a37d-433f-8baa-7450cb54eea6     2385  1.178330e+03    1178.330403
+9ec51cfd-5ca7-4d76-8101-dd0a4abc5674    14762 -3.888451e-15     381.477448
+299611fd-f57d-4591-a2ce-b485ba0021cd      173  2.039865e+02     203.986493
+018ff1c8-0bf8-4026-80e7-ce4a6f977f11      441  5.884788e+01      58.847883
+586f1d47-9dd9-43d5-b196-6e28f8405ff8      452  8.913155e+00       8.913155
+f3326bfd-5406-4136-a835-f64ccbfd9050       41  3.128228e+00       3.128228
+
+=== REGION COST ANALYSIS ===
+AnalysisRegion  Records   BilledCost  EffectiveCost
+       westus2     5902 26325.603811   26325.603811
+        EastUS    70347  2428.749581    2591.583804
+        WestUS     9352  2284.899521    2530.715830
+SouthCentralUS     1938  1298.705581    1395.243064
+       EastUS2    27376  1102.804097    1102.804097
+     CentralUS     9480   574.242878     582.577046
+    canadaeast     1020   570.092588     570.092588
+ canadacentral      493   204.114568     204.114568
+ westcentralus      152   178.800303     178.800303
+        ukwest     1495   141.385514     141.385514
+
+=== DAILY COST ANALYSIS ===
+AnalysisDate  Records  BilledCost  EffectiveCost
+  2024-06-10     6779 1935.656994    1948.364344
+  2024-06-13     6696 1904.986220    1938.462543
+  2024-06-17     7207 1905.013782    1938.435884
+  2024-06-16     7239 1904.970270    1938.403216
+  2024-06-06     7304 1904.961667    1938.385869
+  2024-06-11     7276 1904.952814    1938.364072
+  2024-06-09     7792 1904.920156    1938.352321
+  2024-06-12     7771 1904.918623    1938.342590
+  2024-06-03     6989 1904.873045    1938.300299
+  2024-06-05     7108 1904.891794    1938.254164
+  2024-06-14     7396 1904.731959    1938.197437
+  2024-06-07     7697 1904.641874    1938.134192
+  2024-06-04     7342 1904.673862    1938.063433
+  2024-06-08     6764 1904.590855    1937.991450
+  2024-06-02     6894 1904.400802    1937.822905
+  2024-06-01     6022 1904.404825    1937.781625
+  2024-06-15     7347 1903.591169    1937.011844
+  2024-06-18     6891 1903.002858    1935.703908
+  2024-06-19     6758 1131.675461    1146.224031
+
+=== PRICING CATEGORY COST ANALYSIS ===
+PricingCategory  Records   BilledCost  EffectiveCost
+       Standard   134547 35420.769529   35420.769529
+      Committed      703    20.640000     615.377095
+        Dynamic       22     4.449501       4.449501
+
+=== CHARGE CATEGORY COST ANALYSIS ===
+ChargeCategory  Records  BilledCost  EffectiveCost
+         Usage   135271 35425.21903   36040.596125
+      Purchase        1    20.64000       0.000000
+
+Day 2 Analytics: COMPLETED
+
+==========================================
+DAY 3 - AZURE COST ALLOCATION
+==========================================
+
+=== SUBSCRIPTION COST ALLOCATION ===
+                AnalysisSubscription  Records    BilledCost  EffectiveCost
+c9965926-e1b7-4bb1-87f0-f0f62ccb9ebb      169  2.055187e+04   20551.873644
+1caaa5a3-2b66-438e-8ab4-bce37d518c5d     6669  6.870524e+03    7104.422491
+64e355d7-997c-491d-b0c1-8414dccfcf42   101874  3.324524e+03    3324.524001
+ed570627-0265-4620-bb42-bae06bcfa914     8058  3.245697e+03    3225.056563
+73c0021f-a37d-433f-8baa-7450cb54eea6     2385  1.178330e+03    1178.330403
+9ec51cfd-5ca7-4d76-8101-dd0a4abc5674    14762 -3.888451e-15     381.477448
+299611fd-f57d-4591-a2ce-b485ba0021cd      173  2.039865e+02     203.986493
+018ff1c8-0bf8-4026-80e7-ce4a6f977f11      441  5.884788e+01      58.847883
+586f1d47-9dd9-43d5-b196-6e28f8405ff8      452  8.913155e+00       8.913155
+f3326bfd-5406-4136-a835-f64ccbfd9050       41  3.128228e+00       3.128228
+
+=== RESOURCE COST ALLOCATION ===
+                                                                                                                                                      AnalysisResource  Records   BilledCost  EffectiveCost
+                                          /subscriptions/c9965926-e1b7-4bb1-87f0-f0f62ccb9ebb/resourceGroups/Haven/providers/Microsoft.Fabric/capacities/havencapacity       57 20551.680879   20551.680879
+                              /subscriptions/1CAAA5A3-2B66-438E-8AB4-BCE37D518C5D/resourceGroups/AHBTest/providers/Microsoft.Sql/servers/ahbtest2/databases/ahbtestfoo       99  1196.666909    1196.666909
+                                /subscriptions/1CAAA5A3-2B66-438E-8AB4-BCE37D518C5D/resourceGroups/AHBTest/providers/Microsoft.Sql/servers/ahbtest1/elasticPools/AHBEp      108  1179.880159    1179.880159
+                                        /SUBSCRIPTIONS/1CAAA5A3-2B66-438E-8AB4-BCE37D518C5D/RESOURCEGROUPS/AHBTEST/PROVIDERS/MICROSOFT.DATAFACTORY/FACTORIES/AHBTEST02       33  1032.700140    1032.700140
+                                     /subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourceGroups/AHBTEST/providers/Microsoft.Compute/virtualMachines/SQLAHBonVM       40   799.324052     799.324052
+   /subscriptions/ed570627-0265-4620-bb42-bae06bcfa914/resourcegroups/watchdog/providers/microsoft.web/hostingenvironments/watchdogenv/monthlystampfee_for_watchdogenv       19   692.160000     692.160000
+/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourcegroups/webscreener/providers/microsoft.web/hostingenvironments/screenerenv/monthlystampfee_for_screenerenv       57   640.192000     640.192000
+   /subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourceGroups/FinOpsHubsHack/providers/Microsoft.Synapse/workspaces/finopshubs-synpase/kustoPools/finopshack22      666   636.194624     636.194624
+                          /subscriptions/73c0021f-a37d-433f-8baa-7450cb54eea6/resourcegroups/celticqueen/providers/microsoft.network/virtualnetworkgateways/arcticring       19   560.000000     560.000000
+                                     /subscriptions/1CAAA5A3-2B66-438E-8AB4-BCE37D518C5D/resourceGroups/AHBTest/providers/Microsoft.Sql/servers/ahbtest1/databases/foo      114   501.785605     501.785605
+
+=== SERVICE/PRODUCT COST ALLOCATION ===
+                                                                                AnalysisService  Records   BilledCost  EffectiveCost
+                                    Fabric Capacity - Available Capacity Usage - CU - US West 2       19 20550.165433   20550.165433
+                       SQL Database Single/Elastic Pool Business Critical - SQL License - vCore      113  1507.125000    1507.125000
+SQL Database Single/Elastic Pool Business Critical - Compute Gen5 - 1 vCore - vCore - US West 2       57  1355.232000    1355.232000
+                                                       SSIS Standard D-series v3 VM - D8 v3 AHB       19  1032.700000    1032.700000
+                                          Azure App Service Isolated Plan - Stamp Fee - US West       19   692.160000     692.160000
+                                                    SQL Server Enterprise - 1-4 vCPU VM License       20   665.975030     665.975030
+                                 Azure App Service Isolated Plan - Stamp Fee - US South Central       57   640.192000     640.192000
+                  Azure Synapse Analytics Data Explorer - 1 vCore - vCore - Preview - US East 2      114   585.076858     585.076858
+                                                                 VPN Gateway - VpnGw3 - Gateway       19   560.000000     560.000000
+                                                Premium SSD Managed Disks - P30 LRS - US West 2      190   458.447340     458.447340
+
+=== REGION COST ALLOCATION ===
+AnalysisRegion  Records   BilledCost  EffectiveCost
+       westus2     5902 26325.603811   26325.603811
+        EastUS    70347  2428.749581    2591.583804
+        WestUS     9352  2284.899521    2530.715830
+SouthCentralUS     1938  1298.705581    1395.243064
+       EastUS2    27376  1102.804097    1102.804097
+     CentralUS     9480   574.242878     582.577046
+    canadaeast     1020   570.092588     570.092588
+ canadacentral      493   204.114568     204.114568
+ westcentralus      152   178.800303     178.800303
+        ukwest     1495   141.385514     141.385514
+
+=== ALLOCATION RECONCILIATION ===
+Subscription: PASSED
+Resource: PASSED
+Service/Product: PASSED
+Region: PASSED
+
+=== COMMITMENT DISCOUNT ANALYSIS ===
+
+=== RESERVATION AND SAVINGS PLAN COSTS ===
+CommitmentDiscountType CommitmentDiscountStatus  Records  BilledCost  EffectiveCost
+           Reservation                     Used      617         0.0     614.929095
+          Savings Plan                   Unused       19         0.0       0.001000
+          Savings Plan                     Used       66         0.0       0.447000
+Used Commitment Records: 683
+Unused Commitment Records: 19
+Used Commitment EffectiveCost: 615.376095
+Unused Commitment EffectiveCost: 0.001000
+Unused Share of Commitment EffectiveCost: 0.0002%
+
+=== COST PER CONSUMED UNIT ===
+
+=== UNIT COST ANALYSIS ===
+                                                                                AnalysisService ConsumedUnit  UsageQuantity  EffectiveCost  Records  CostPerConsumedUnit
+                                    Fabric Capacity - Available Capacity Usage - CU - US West 2       1 Hour  114167.585738   20550.165433       19             0.180000
+                       SQL Database Single/Elastic Pool Business Critical - SQL License - vCore       1 Hour    4019.000000    1507.125000      113             0.375000
+SQL Database Single/Elastic Pool Business Critical - Compute Gen5 - 1 vCore - vCore - US West 2       1 Hour    4458.000000    1355.232000       57             0.304000
+                                 Azure App Service Isolated Plan - Stamp Fee - US South Central       1 Hour     896.000000    1280.384000       38             1.429000
+                  Azure Synapse Analytics Data Explorer - 1 vCore - vCore - Preview - US East 2       1 Hour    5343.167650    1170.153715       76             0.219000
+                                                       SSIS Standard D-series v3 VM - D8 v3 AHB       1 Hour     898.000000    1032.700000       19             1.150000
+                                          Azure App Service Isolated Plan - Stamp Fee - US West       1 Hour     448.000000     692.160000       19             1.545000
+                                                    SQL Server Enterprise - 1-4 vCPU VM License       1 Hour     443.983353     665.975030       20             1.500000
+                                      Virtual Machines Dv2/DSv2 Series - D2 v2/DS2 v2 - US East       1 Hour    5776.067736     656.119925      549             0.113593
+                                                Premium SSD Managed Disks - P30 LRS - US West 2      1/Month       4.972620     611.035546      152           122.880000
+Unit Cost Analysis: COMPLETED
+Cost per user: NOT CALCULATED (user-count data unavailable).
+
+==========================================
+WEEK 3 DAY 2 AND DAY 3 FINAL SUMMARY
+==========================================
+Azure Records: 135272
+BilledCost: 35445.859030
+EffectiveCost: 36040.596125
+Analytics Rows: 1131
+Allocation Rows: 1107
+Commitment Summary Rows: 3
+
+Day 2 Azure Cost Analytics: COMPLETED
+Day 3 Azure Cost Allocation: COMPLETED
+Day 3 Commitment Analysis: COMPLETED
+FOCUS 1.0 Compliance: NOT FULLY VERIFIED
+
+Generated Files:
+C:\Users\hp\OneDrive\Desktop\Finopsflow\data\processed\azure\azure_week3_day2_analytics.csv
+C:\Users\hp\OneDrive\Desktop\Finopsflow\data\processed\azure\azure_week3_day3_allocation.csv
+C:\Users\hp\OneDrive\Desktop\Finopsflow\data\processed\azure\azure_week3_day3_commitments.csv
+C:\Users\hp\OneDrive\Desktop\Finopsflow\data\processed\azure\azure_week3_day2_day3_report.txt
+
+WEEK 3 DAY 2 AND DAY 3 PIPELINE COMPLETED

@@ -1,0 +1,11 @@
+Category,ServiceName,ResourceId,BilledCost,EffectiveCost,Recommendation,Priority
+High-Cost Service,Amazon Elastic Compute Cloud,N/A,364.691525,496.165499,"Review service usage, billing details, and available cost optimization options.",High
+High-Cost Resource,Amazon Elastic Compute Cloud,i-09676b3839354c8ae,0.0,111.469406,"Review resource configuration, instance type, workload demand, and utilization before considering any changes.",High
+High-Cost Resource,Amazon Elastic Compute Cloud,i-011dcab7fe91424d6,69.0432,69.0432,"Review resource configuration, instance type, workload demand, and utilization before considering any changes.",High
+High-Cost Resource,Amazon Elastic Compute Cloud,i-08607d9bc435cb38f,68.8692,68.975271,"Review resource configuration, instance type, workload demand, and utilization before considering any changes.",High
+High-Cost Resource,Amazon Elastic Compute Cloud,i-02d3229d6696ee169,4.4892,43.84163,"Review resource configuration, instance type, workload demand, and utilization before considering any changes.",High
+High-Cost Service,Amazon QuickSight,N/A,40.580645,40.580645,"Review service usage, billing details, and available cost optimization options.",High
+High-Cost Resource,Amazon Elastic Compute Cloud,i-0cb7906f6529b583f,0.0,38.283725,"Review resource configuration, instance type, workload demand, and utilization before considering any changes.",High
+High-Cost Resource,Amazon Elastic Compute Cloud,i-0f6a57f12c94805ff,0.0,38.283725,"Review resource configuration, instance type, workload demand, and utilization before considering any changes.",High
+Commitment Allocation,Multiple,Multiple,0.0,230.895531,Review Reserved Instance usage and allocation. Check commitment utilization and suitability.,Medium
+Spot Usage,Amazon EC2,Multiple,25.685003,25.685003,Review whether Spot workloads are suitable for interruption-tolerant applications.,Medium
